@@ -1,15 +1,15 @@
 [
  {
   "as_of": "2026-12-14",
-  "matched": 68,
-  "scanned": 291,
-  "confluence": 6,
+  "matched": 129,
+  "scanned": 531,
+  "confluence": 9,
   "counts": {
-   "breakout_20d": 10,
-   "bull_flag": 12,
-   "reclaim_ma20": 6,
-   "oversold": 40,
-   "oversold_bounce": 6
+   "breakout_20d": 21,
+   "bull_flag": 26,
+   "reclaim_ma20": 18,
+   "oversold": 61,
+   "oversold_bounce": 12
   }
  },
  {
