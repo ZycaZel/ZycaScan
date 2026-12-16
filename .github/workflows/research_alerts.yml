@@ -32,6 +32,8 @@ jobs:
         run: python scripts/sec_watch.py || echo "SEC watch failed; the digest will warn."
       - name: Measure price reactions to earnings releases
         run: python scripts/earnings_reactions.py || echo "Earnings reactions failed."
+      - name: Score ZycaScan setups that are 20 trading days old (Research Deck's Strategy lab reads this)
+        run: python scripts/signal_stats.py || echo "Setup scoring failed."
       - name: Post the daily digest
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
