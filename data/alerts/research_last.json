@@ -1,0 +1,330 @@
+{
+ "date": "2026-12-16",
+ "price_date": "2026-12-16",
+ "fresh": {
+  "AAOI": "current",
+  "AAON": "current",
+  "AAPL": "current",
+  "ABBV": "current",
+  "ABCL": "current",
+  "AEHR": "current",
+  "AEVA": "current",
+  "ALB": "current",
+  "ALMU": "current",
+  "ALOY": "current",
+  "AMD": "current",
+  "AMKR": "current",
+  "AMPG": "current",
+  "AMPX": "current",
+  "AMTM": "current",
+  "AMZN": "current",
+  "APLD": "current",
+  "APP": "current",
+  "ARM": "current",
+  "ARQQ": "current",
+  "ASTS": "current",
+  "AVAV": "current",
+  "AVGO": "current",
+  "AVPT": "current",
+  "AXTI": "current",
+  "BAC": "current",
+  "BB": "current",
+  "BE": "current",
+  "BFLY": "current",
+  "BLDP": "current",
+  "BLZE": "current",
+  "BMNR": "current",
+  "BRK-B": "current",
+  "BRUN": "current",
+  "BWEN": "current",
+  "CBRS": "current",
+  "CIFR": "current",
+  "COHR": "current",
+  "COST": "current",
+  "CRDO": "current",
+  "CSCO": "current",
+  "CVX": "current",
+  "DGXX": "current",
+  "ERII": "current",
+  "FCEL": "current",
+  "FLNC": "current",
+  "FLY": "current",
+  "FPS": "current",
+  "FRMI": "current",
+  "GE": "current",
+  "GLW": "current",
+  "GOOGL": "current",
+  "HD": "current",
+  "HOOD": "current",
+  "HTZ": "current",
+  "HYLN": "current",
+  "IAM": "current",
+  "IBRX": "current",
+  "INDI": "current",
+  "INFQ": "current",
+  "INOD": "current",
+  "IPWR": "current",
+  "IREN": "current",
+  "JNJ": "current",
+  "JPM": "current",
+  "KEEL": "current",
+  "KO": "current",
+  "LAES": "current",
+  "LEU": "current",
+  "LLY": "current",
+  "LMT": "current",
+  "LPTH": "current",
+  "LRCX": "current",
+  "LSCC": "current",
+  "LUNR": "current",
+  "LWLG": "current",
+  "MA": "current",
+  "META": "current",
+  "MNTS": "current",
+  "MOD": "current",
+  "MOG-A": "current",
+  "MP": "current",
+  "MRAM": "current",
+  "MRK": "current",
+  "MRVL": "current",
+  "MSFT": "current",
+  "MU": "current",
+  "MXL": "current",
+  "NAUT": "current",
+  "NBIS": "current",
+  "NOK": "current",
+  "NOW": "current",
+  "NUAI": "current",
+  "NUVB": "current",
+  "NVDA": "current",
+  "NVO": "current",
+  "NVTS": "current",
+  "ONDS": "current",
+  "ORCL": "current",
+  "OSCR": "current",
+  "OUST": "current",
+  "P": "current",
+  "PENG": "current",
+  "PG": "current",
+  "PL": "current",
+  "PLTR": "current",
+  "POET": "current",
+  "POWI": "current",
+  "PRME": "current",
+  "QMCO": "current",
+  "QSI": "current",
+  "QUCY": "current",
+  "RBRK": "current",
+  "RKLB": "current",
+  "SATL": "current",
+  "SCCO": "current",
+  "SE": "current",
+  "SHAZ": "current",
+  "SILC": "current",
+  "SKYQ": "current",
+  "SLS": "current",
+  "SNOW": "current",
+  "STX": "current",
+  "TE": "current",
+  "TRT": "current",
+  "TSLA": "current",
+  "UAMY": "current",
+  "UMAC": "current",
+  "USAR": "current",
+  "UUUU": "current",
+  "V": "current",
+  "VELO": "current",
+  "VICR": "current",
+  "VPG": "current",
+  "VRT": "current",
+  "VST": "current",
+  "WMT": "current",
+  "WULF": "current",
+  "WYFI": "current",
+  "XE": "current",
+  "XOM": "current",
+  "ZETA": "current"
+ },
+ "reminded": [],
+ "changed": {
+  "AEHR": [
+   "grow"
+  ],
+  "AMKR": [
+   "grow"
+  ],
+  "AMPX": [
+   "grow"
+  ],
+  "AMZN": [
+   "fina"
+  ],
+  "APLD": [
+   "grow",
+   "reas"
+  ],
+  "APP": [
+   "grow"
+  ],
+  "ASTS": [
+   "grow"
+  ],
+  "AVGO": [
+   "grow"
+  ],
+  "AXTI": [
+   "grow"
+  ],
+  "BB": [
+   "grow"
+  ],
+  "BE": [
+   "grow"
+  ],
+  "BFLY": [
+   "grow"
+  ],
+  "BLDP": [
+   "grow"
+  ],
+  "BLZE": [
+   "grow"
+  ],
+  "BMNR": [
+   "fina"
+  ],
+  "BRUN": [
+   "grow"
+  ],
+  "CBRS": [
+   "grow"
+  ],
+  "CVX": [
+   "grow"
+  ],
+  "ERII": [
+   "grow"
+  ],
+  "FCEL": [
+   "grow"
+  ],
+  "FLY": [
+   "grow"
+  ],
+  "FPS": [
+   "grow"
+  ],
+  "GOOGL": [
+   "grow"
+  ],
+  "HOOD": [
+   "grow"
+  ],
+  "IBRX": [
+   "grow"
+  ],
+  "INDI": [
+   "grow"
+  ],
+  "INOD": [
+   "grow"
+  ],
+  "IREN": [
+   "grow"
+  ],
+  "LEU": [
+   "grow"
+  ],
+  "LMT": [
+   "grow"
+  ],
+  "LPTH": [
+   "grow"
+  ],
+  "LRCX": [
+   "grow"
+  ],
+  "LSCC": [
+   "grow"
+  ],
+  "MA": [
+   "grow"
+  ],
+  "META": [
+   "grow"
+  ],
+  "MP": [
+   "grow"
+  ],
+  "MRK": [
+   "grow"
+  ],
+  "MRVL": [
+   "grow"
+  ],
+  "MU": [
+   "grow"
+  ],
+  "MXL": [
+   "grow"
+  ],
+  "NBIS": [
+   "grow"
+  ],
+  "NOW": [
+   "grow"
+  ],
+  "ONDS": [
+   "grow"
+  ],
+  "OSCR": [
+   "grow"
+  ],
+  "OUST": [
+   "grow"
+  ],
+  "PG": [
+   "grow"
+  ],
+  "PLTR": [
+   "grow"
+  ],
+  "RBRK": [
+   "grow"
+  ],
+  "SE": [
+   "grow"
+  ],
+  "SILC": [
+   "grow"
+  ],
+  "STX": [
+   "grow"
+  ],
+  "UUUU": [
+   "grow"
+  ],
+  "V": [
+   "grow"
+  ],
+  "VELO": [
+   "grow"
+  ],
+  "VICR": [
+   "grow"
+  ],
+  "WMT": [
+   "grow"
+  ],
+  "WULF": [
+   "grow"
+  ],
+  "XE": [
+   "grow"
+  ],
+  "ZETA": [
+   "grow",
+   "reas"
+  ]
+ }
+}
