@@ -397,8 +397,31 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-16-AXS-orb",
+   "s": "AXS",
+   "type": "orb",
+   "n": "Axis Capital Holdings Limited",
+   "set": [
+    "oversold",
+    "oversold_bounce"
+   ],
+   "why": "2+ setups",
+   "bar": "11:20 AM",
+   "bar_end": "11:25",
+   "at": "2026-12-16T11:20",
+   "at_utc": "2026-12-16T16:25:00Z",
+   "close": 98.75,
+   "level": 98.39,
+   "over": 0.37,
+   "vol": 3.88,
+   "last": 98.75,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-16T16:05:14Z",
+ "checked_at": "2026-12-16T16:25:17Z",
  "failed": []
 }
