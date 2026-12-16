@@ -198,8 +198,54 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-16-M-orb",
+   "s": "M",
+   "type": "orb",
+   "n": "Macy's Inc",
+   "set": [
+    "oversold",
+    "oversold_bounce"
+   ],
+   "why": "2+ setups",
+   "bar": "9:45 AM",
+   "bar_end": "09:50",
+   "at": "2026-12-16T09:45",
+   "at_utc": "2026-12-16T14:50:00Z",
+   "close": 17.7,
+   "level": 17.57,
+   "over": 0.74,
+   "vol": 1.81,
+   "last": 17.72,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-16-MMED-20d",
+   "s": "MMED",
+   "type": "20d",
+   "n": "MiniMed Group, Inc.",
+   "set": [
+    "breakout_20d",
+    "bull_flag"
+   ],
+   "why": "2+ setups",
+   "bar": "9:50 AM",
+   "bar_end": "09:55",
+   "at": "2026-12-16T09:50",
+   "at_utc": "2026-12-16T14:55:00Z",
+   "close": 20.51,
+   "level": 20.32,
+   "over": 0.94,
+   "vol": 1.72,
+   "last": 20.51,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-16T14:45:15Z",
+ "checked_at": "2026-12-16T14:55:14Z",
  "failed": []
 }
