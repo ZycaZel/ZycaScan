@@ -751,8 +751,31 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-16-PRU-orb",
+   "s": "PRU",
+   "type": "orb",
+   "n": "Prudential Financial, Inc.",
+   "set": [
+    "oversold",
+    "oversold_bounce"
+   ],
+   "why": "2+ setups",
+   "bar": "2:00 PM",
+   "bar_end": "14:05",
+   "at": "2026-12-16T14:00",
+   "at_utc": "2026-12-16T19:05:00Z",
+   "close": 103.97,
+   "level": 103.79,
+   "over": 0.17,
+   "vol": 1.51,
+   "last": 103.97,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-16T18:55:14Z",
+ "checked_at": "2026-12-16T19:05:15Z",
  "failed": []
 }
