@@ -352,8 +352,30 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-16-XERS-20d",
+   "s": "XERS",
+   "type": "20d",
+   "n": "Xeris Biopharma Holdings, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "10:45 AM",
+   "bar_end": "10:50",
+   "at": "2026-12-16T10:45",
+   "at_utc": "2026-12-16T15:50:00Z",
+   "close": 20.4,
+   "level": 19.32,
+   "over": 5.56,
+   "vol": 3.17,
+   "last": 20.36,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-16T15:45:15Z",
+ "checked_at": "2026-12-16T15:58:34Z",
  "failed": []
 }
