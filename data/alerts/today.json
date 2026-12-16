@@ -574,8 +574,31 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-16-MMED-orb",
+   "s": "MMED",
+   "type": "orb",
+   "n": "MiniMed Group, Inc.",
+   "set": [
+    "breakout_20d",
+    "bull_flag"
+   ],
+   "why": "2+ setups",
+   "bar": "12:00 PM",
+   "bar_end": "12:05",
+   "at": "2026-12-16T12:00",
+   "at_utc": "2026-12-16T17:05:00Z",
+   "close": 20.78,
+   "level": 20.64,
+   "over": 0.68,
+   "vol": 1.79,
+   "last": 20.78,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-16T17:00:16Z",
+ "checked_at": "2026-12-16T17:05:22Z",
  "failed": []
 }
