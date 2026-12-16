@@ -374,8 +374,31 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-16-QTWO-orb",
+   "s": "QTWO",
+   "type": "orb",
+   "n": "Q2 Holdings, Inc.",
+   "set": [
+    "oversold",
+    "oversold_bounce"
+   ],
+   "why": "2+ setups",
+   "bar": "11:00 AM",
+   "bar_end": "11:05",
+   "at": "2026-12-16T11:00",
+   "at_utc": "2026-12-16T16:05:00Z",
+   "close": 57.6,
+   "level": 57.26,
+   "over": 0.59,
+   "vol": 6.01,
+   "last": 57.6,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-16T15:58:34Z",
+ "checked_at": "2026-12-16T16:05:14Z",
  "failed": []
 }
