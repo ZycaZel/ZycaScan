@@ -212,6 +212,10 @@ def main():
     fl.sort(key=lambda f: ({"high": 0, "watch": 1}.get(f["flag"], 2), f["sym"]))
     fil_lines = ["%s**%s** %s %s: %s" % ("⚠️ " if f["flag"] == "high" else "", f["sym"], f["form"], f["date"],
                  "; ".join(f.get("labels") or []) or "filing") for f in fl]
+    # notable insider buying: open-market purchases of $100k+ not made under a pre-set plan
+    nb = [x for x in fil.get("new_buys", []) if x.get("value", 0) >= 100000 and not x.get("planned")]
+    nb.sort(key=lambda x: -x["value"])
+    ins_lines = ["**%s** %s (%s) bought %s on %s" % (x["sym"], x["owner"], x["role"], money(x["value"]), x["date"]) for x in nb]
     # (6) your own price levels, (7) thesis checkpoints coming due
     lvl_lines = level_hits(lib, prices) if price_date > state.get("price_date", "") else []
     due_lines, due_keys = thesis_due(theses, today, set(state.get("reminded", [])))
@@ -232,7 +236,7 @@ def main():
         lines = ["**%s** %s our %s value (%s); close %s" % (s, how, k, money(lvl), money(last)) for s, how, k, lvl, last in cr]
         fields.append({"name": "Fair-value crossings (close of %s)" % price_date, "value": "\n".join(lines)[:1000]})
 
-    for f in (chunk("Your price levels", lvl_lines), chunk("New SEC filings", fil_lines),
+    for f in (chunk("Your price levels", lvl_lines), chunk("New SEC filings", fil_lines), chunk("Insider buying ($100k+, open market)", ins_lines),
               chunk("Research out of date (needs a refresh)", stale_lines), chunk("Checklist changes with new numbers", chk_lines),
               chunk("Thesis checkpoints coming due", due_lines), chunk("⚠️ Data health", warn_lines)):
         if f:

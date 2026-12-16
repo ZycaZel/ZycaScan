@@ -1,0 +1,37 @@
+name: Research Deck weekly recap
+
+on:
+  schedule:
+    # Sunday 13:00 UTC (8 pm in Thailand, 8 am in New York). Sends at most once per week.
+    - cron: "0 13 * * 0"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write   # saves data/alerts/weekly_last.json
+
+concurrency:
+  group: zycascan-weekly
+  cancel-in-progress: false
+
+jobs:
+  recap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Post the weekly recap
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: python scripts/weekly_recap.py
+      - name: Save state
+        run: |
+          git add data/alerts/weekly_last.json 2>/dev/null || exit 0
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "zycascan-bot"
+          git config user.email "zycascan-bot@users.noreply.github.com"
+          git commit -m "Weekly recap $(date -u +%Y-%m-%d)"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
+          exit 1

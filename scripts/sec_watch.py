@@ -10,7 +10,10 @@ secret), never in the code: this repository is public. Without it the script exi
 Writes data/research/filings.json with each stock's filings from the last --days days:
 8-K (with plain-English item labels), 10-Q, 10-K, foreign 6-K / 20-F / 40-F, late-filing
 notices (NT 10-Q / NT 10-K), share registrations and prospectuses (S-1, S-3, 424B),
-and 13D activist stakes. 'new' lists accession numbers first seen in this run.
+and 13D activist stakes. 'new' lists filings first seen in this run.
+Form 4 insider filings from the last --insider-days days are read once each (cached in
+the file) and summarised per stock: open-market buys (code P) and sales (code S), with
+whether sales were pre-planned under a 10b5-1 plan. 'new_buys' lists new open-market buys.
 Uses data.sec.gov's public JSON (at most about 8 requests a second). Standard library only.
 """
 import argparse
@@ -21,6 +24,7 @@ import os
 import time
 import urllib.error
 import urllib.request
+import xml.etree.ElementTree as ET
 
 from common import DATA, log, parse_now, read_json, to_eastern, write_json
 
@@ -91,10 +95,71 @@ def flag(form, items):
     return "normal"
 
 
+def get_text(url, agent):
+    req = urllib.request.Request(url, headers={"User-Agent": agent, "Accept-Encoding": "gzip"})
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                raw = r.read()
+                if r.headers.get("Content-Encoding") == "gzip":
+                    raw = gzip.decompress(raw)
+                return raw.decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            e.close()
+            if e.code in (429, 503):
+                time.sleep(2 + attempt * 3)
+                continue
+            raise
+    raise RuntimeError("SEC kept refusing %s" % url)
+
+
+def parse_form4(xml):
+    """Open-market purchases (code P) and sales (code S) from a Form 4 XML document."""
+    root = ET.fromstring(xml)
+    v = lambda el, path: (el.findtext(path) or "").strip()
+    owner = v(root, "reportingOwner/reportingOwnerId/rptOwnerName")
+    rel = root.find("reportingOwner/reportingOwnerRelationship")
+    role = []
+    if rel is not None:
+        if v(rel, "isDirector") in ("1", "true"):
+            role.append("Director")
+        if v(rel, "isOfficer") in ("1", "true"):
+            role.append(v(rel, "officerTitle") or "Officer")
+        if v(rel, "isTenPercentOwner") in ("1", "true"):
+            role.append("10% owner")
+    planned = v(root, "aff10b5One") in ("1", "true") or "10b5-1" in " ".join(
+        (f.text or "") for f in root.findall("footnotes/footnote"))
+    out = []
+    for tx in root.findall("nonDerivativeTable/nonDerivativeTransaction"):
+        code = v(tx, "transactionCoding/transactionCode")
+        if code not in ("P", "S"):
+            continue
+        try:
+            sh = float(v(tx, "transactionAmounts/transactionShares/value") or 0)
+            px = float(v(tx, "transactionAmounts/transactionPricePerShare/value") or 0)
+        except ValueError:
+            continue
+        out.append({"date": v(tx, "transactionDate/value")[:10], "code": code, "shares": sh, "price": px,
+                    "value": round(sh * px), "owner": owner.title(), "role": ", ".join(role) or "Insider", "planned": planned})
+    return out
+
+
+def insider_summary(trades, since):
+    tr = [x for x in trades if x["date"] >= since]
+    buys = [x for x in tr if x["code"] == "P"]
+    sells = [x for x in tr if x["code"] == "S"]
+    sv = sum(x["value"] for x in sells)
+    return {"since": since, "buy_value": sum(x["value"] for x in buys), "buy_n": len(buys), "sell_value": sv, "sell_n": len(sells),
+            "planned_sell_share": (sum(x["value"] for x in sells if x["planned"]) / sv) if sv else None,
+            "recent": sorted(tr, key=lambda x: x["date"], reverse=True)[:8]}
+
+
 def main():
     ap = argparse.ArgumentParser(description="SEC filing watch")
     ap.add_argument("--days", type=int, default=60)
     ap.add_argument("--only")
+    ap.add_argument("--insider-days", type=int, default=90)
+    ap.add_argument("--max-form4", type=int, default=40, help="Form 4 documents read per stock and run")
     a = ap.parse_args()
     agent = ua()
     if not agent:
@@ -113,6 +178,9 @@ def main():
     old = read_json(OUT) or {}
     seen = set(old.get("seen", []))
     rows, new, missing, failed = {}, [], [], []
+    ins_since = (today - datetime.timedelta(days=a.insider_days)).isoformat()
+    cache = old.get("form4") or {}   # accession -> parsed trades (so each Form 4 is read once)
+    insiders, new_buys, cur4 = {}, [], set()
     for sym in syms:
         c = cik.get(sym) or cik.get(sym.replace("-", ""))
         if not c:
@@ -127,10 +195,29 @@ def main():
             continue
         rec = (doc.get("filings") or {}).get("recent") or {}
         out = []
+        trades, read = [], 0
         for i, form in enumerate(rec.get("form", [])):
             d = rec["filingDate"][i]
+            if form == "4" and d >= ins_since:
+                acc = rec["accessionNumber"][i]
+                cur4.add(acc)
+                if acc not in cache and read < a.max_form4:
+                    doc_path = rec["primaryDocument"][i].split("/")[-1]  # drop the xsl rendering folder
+                    try:
+                        cache[acc] = parse_form4(get_text("https://www.sec.gov/Archives/edgar/data/%d/%s/%s" % (c, acc.replace("-", ""), doc_path), agent))
+                        if old:
+                            new_buys.extend(dict(x, sym=sym) for x in cache[acc] if x["code"] == "P")
+                    except Exception as e:  # noqa: BLE001
+                        log("%s Form 4 %s: %s" % (sym, acc, e))
+                        cache[acc] = []
+                    read += 1
+                    time.sleep(0.13)
+                trades.extend(cache.get(acc, []))
+                continue
             if d < since:
-                break
+                if d < ins_since:
+                    break
+                continue
             if form not in FORMS and not form.startswith("424B"):
                 continue
             items = [x.strip() for x in (rec.get("items", [""] * (i + 1))[i] or "").split(",") if x.strip()]
@@ -142,8 +229,11 @@ def main():
                 new.append(dict(f, sym=sym))
             seen.add(acc)
         rows[sym] = out
+        insiders[sym] = insider_summary(trades, ins_since)
         time.sleep(0.13)
+    keep = {k: cache[k] for k in cur4 if k in cache}  # Form 4s still in the window, so they are not fetched again
     write_json(OUT, {"asof": today.isoformat(), "since": since, "rows": rows, "new": new, "missing": missing,
+                     "insiders": insiders, "new_buys": new_buys, "form4": keep,
                      "failed": failed, "seen": sorted(seen)[-5000:],
                      "note": "Filings from SEC EDGAR. Labels are the 8-K item titles in plain English."}, compact=True)
     log("filings.json: %d stocks, %d new filings, %d not on EDGAR (%s), %d failed" % (
