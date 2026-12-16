@@ -43,6 +43,30 @@ def log(msg):
     print(msg, file=sys.stderr, flush=True)
 
 
+def last_complete_session(now_utc=None, settle_minutes=15):
+    """New York date of the latest session whose daily bar is complete
+    (the close plus a few minutes for data to settle)."""
+    now = to_eastern(now_utc or parse_now(None))
+    d = now.date()
+    s = session(d)
+    if s:
+        close = datetime.datetime.combine(d, s[1]) + datetime.timedelta(minutes=settle_minutes)
+        if now >= close:
+            return d
+    d -= datetime.timedelta(days=1)
+    while not session(d):
+        d -= datetime.timedelta(days=1)
+    return d
+
+
+def next_session(d):
+    """The next New York trading day after date d."""
+    d += datetime.timedelta(days=1)
+    while not session(d):
+        d += datetime.timedelta(days=1)
+    return d
+
+
 # ---------------------------------------------------------------- files
 
 def read_json(path, default=None):

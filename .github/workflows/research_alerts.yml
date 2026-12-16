@@ -1,0 +1,38 @@
+name: Research Deck digest
+
+on:
+  schedule:
+    # 23:05 UTC weekdays: after Research Deck saves the day's closing prices (~22:20 UTC).
+    # The script sends at most one digest per New York day, so extra runs are harmless.
+    - cron: "5 23 * * 1-5"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write   # saves data/alerts/research_last.json (what was already sent)
+
+concurrency:
+  group: zycascan-research
+  cancel-in-progress: false
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Post tomorrow's events and fair-value crossings
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: python scripts/research_alerts.py
+      - name: Save state
+        run: |
+          git add data/alerts/research_last.json 2>/dev/null || exit 0
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "zycascan-bot"
+          git config user.email "zycascan-bot@users.noreply.github.com"
+          git commit -m "Research digest $(date -u +%Y-%m-%d)"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
+          exit 1

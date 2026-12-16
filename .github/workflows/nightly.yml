@@ -36,20 +36,24 @@ jobs:
         id: guard
         run: |
           python - <<'EOF' >> "$GITHUB_OUTPUT"
-          import datetime, json, os, sys
+          import os, sys
           sys.path.insert(0, "scripts")
-          from common import parse_now, to_eastern, trading_day, read_json
-          ny = to_eastern(parse_now(None)).date()
-          ok, why = trading_day(ny)
+          from common import last_complete_session, read_json
+          # Compare with the latest COMPLETE session, not today's date: a run that
+          # GitHub starts late (the next morning) would otherwise rescan the same
+          # bars again and again until the close.
+          want = last_complete_session().isoformat()
           latest = read_json("data/latest.json") or {}
           manual = os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch"
-          if not ok and not manual:
-              print("run=false"); print("No session today (%s)." % why, file=sys.stderr)
-          elif latest.get("as_of") == ny.isoformat() and not manual:
-              print("run=false"); print("Already published the %s scan." % ny, file=sys.stderr)
+          if (latest.get("as_of") or "") >= want and not manual:
+              print("run=false"); print("Already published the %s scan." % want, file=sys.stderr)
           else:
-              print("run=true")
+              print("run=true"); print("Scanning for the %s session." % want, file=sys.stderr)
           EOF
+
+      - name: Sync the alert list with Research Deck stances
+        if: steps.guard.outputs.run == 'true'
+        run: python scripts/sync_watchlist.py || echo "Sync skipped; keeping the current list."
 
       - name: Scan every US-listed stock
         if: steps.guard.outputs.run == 'true'

@@ -25,9 +25,33 @@ All links are relative, so the same files also work on Vercel, Netlify or Cloudf
 | `.github/workflows/nightly.yml` | weekdays 21:30 UTC (+ backup 23:30) | scan all US stocks → `build_data.py` → `build_levels.py` → Discord summary → commit `data/` → redeploy Pages |
 | `.github/workflows/breakouts.yml` | every 5 min, 13:00–21:55 UTC weekdays | `breakout_watch.py`: 5-minute closes above the 20-day high or the opening range with ≥1.5× slot volume → Discord, once per ticker per trigger → commit `data/alerts/today.json` (the site reads it straight from the repo, so no redeploy) |
 | `.github/workflows/pages.yml` | every push to `main`, and after each nightly commit | deploys the site to GitHub Pages |
+| `.github/workflows/research_alerts.yml` | weekdays 23:05 UTC | `research_alerts.py`: one Discord digest a day from [Research Deck](https://github.com/ZycaZel/Research-Deck): earnings and high-impact events on the next trading day, and stocks whose close crossed the DCF bear, base or bull value |
 
 Both scripts know New York time, DST, NYSE holidays and early closes, and exit
 immediately outside the session.
+
+**Late or skipped runs.** GitHub often starts scheduled jobs late (sometimes by
+hours) or drops them. The nightly guard compares the published scan with the
+latest *complete* session, so a late run does the missing scan once and repeat
+runs do nothing. For on-time runs, Research Deck's Cloudflare Worker can start
+these workflows on its own schedule (see *Cloudflare trigger* below).
+
+### Alert list sync
+
+`scripts/sync_watchlist.py` runs before each nightly scan and adds every ticker
+with a **bull** or **watch** stance in Research Deck's public library below a
+marker line in `data/alerts/watchlist.txt`. Your own lines above the marker are
+kept. Only public stances are used, never portfolio positions.
+
+### Cloudflare trigger
+
+The `research-deck` Worker has cron triggers that call GitHub's
+`workflow_dispatch` for `breakouts.yml` (every 5 minutes in the session),
+`nightly.yml` and `research_alerts.yml`. It needs one secret in Cloudflare
+(Workers & Pages → research-deck → Settings → Variables and Secrets):
+`GH_DISPATCH_TOKEN`, a fine-grained GitHub token limited to **ZycaZel/ZycaScan**
+with **Actions: Read and write**. Without it the Worker does nothing and the
+GitHub schedules keep working as before.
 
 ### Breakout rules
 
