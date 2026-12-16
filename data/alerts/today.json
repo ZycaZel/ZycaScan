@@ -483,8 +483,99 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-16-LSCC-orb",
+   "s": "LSCC",
+   "type": "orb",
+   "n": "Lattice Semiconductor Corporation",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "your list",
+   "bar": "11:55 AM",
+   "bar_end": "12:00",
+   "at": "2026-12-16T11:55",
+   "at_utc": "2026-12-16T17:00:00Z",
+   "close": 169.31,
+   "level": 168.4,
+   "over": 0.54,
+   "vol": 1.67,
+   "last": 169.31,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-16-HBAN-orb",
+   "s": "HBAN",
+   "type": "orb",
+   "n": "Huntington Bancshares Incorporated",
+   "set": [
+    "oversold",
+    "oversold_bounce"
+   ],
+   "why": "2+ setups",
+   "bar": "11:55 AM",
+   "bar_end": "12:00",
+   "at": "2026-12-16T11:55",
+   "at_utc": "2026-12-16T17:00:00Z",
+   "close": 12.72,
+   "level": 12.67,
+   "over": 0.39,
+   "vol": 1.57,
+   "last": 12.72,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-16-VRDN-20d",
+   "s": "VRDN",
+   "type": "20d",
+   "n": "Viridian Therapeutics, Inc.",
+   "set": [
+    "breakout_20d",
+    "bull_flag"
+   ],
+   "why": "2+ setups",
+   "bar": "11:55 AM",
+   "bar_end": "12:00",
+   "at": "2026-12-16T11:55",
+   "at_utc": "2026-12-16T17:00:00Z",
+   "close": 40.36,
+   "level": 40.22,
+   "over": 0.35,
+   "vol": 2.71,
+   "last": 40.36,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-16-VRDN-orb",
+   "s": "VRDN",
+   "type": "orb",
+   "n": "Viridian Therapeutics, Inc.",
+   "set": [
+    "breakout_20d",
+    "bull_flag"
+   ],
+   "why": "2+ setups",
+   "bar": "11:55 AM",
+   "bar_end": "12:00",
+   "at": "2026-12-16T11:55",
+   "at_utc": "2026-12-16T17:00:00Z",
+   "close": 40.36,
+   "level": 40.19,
+   "over": 0.42,
+   "vol": 2.71,
+   "last": 40.36,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-16T16:55:13Z",
+ "checked_at": "2026-12-16T17:00:16Z",
  "failed": []
 }
