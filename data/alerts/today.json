@@ -44,8 +44,118 @@
    "gap": true,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-16-LSCC-20d",
+   "s": "LSCC",
+   "type": "20d",
+   "n": "Lattice Semiconductor Corporation",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "your list",
+   "bar": "9:35 AM",
+   "bar_end": "09:40",
+   "at": "2026-12-16T09:35",
+   "at_utc": "2026-12-16T14:40:00Z",
+   "close": 167.24,
+   "level": 163.19,
+   "over": 2.48,
+   "vol": 1.99,
+   "last": 167.24,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-16-MANE-20d",
+   "s": "MANE",
+   "type": "20d",
+   "n": "Veradermics, Incorporated",
+   "set": [
+    "bull_flag"
+   ],
+   "why": "bull flag",
+   "bar": "9:35 AM",
+   "bar_end": "09:40",
+   "at": "2026-12-16T09:35",
+   "at_utc": "2026-12-16T14:40:00Z",
+   "close": 146.88,
+   "level": 138.25,
+   "over": 6.24,
+   "vol": 2.91,
+   "last": 146.88,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-16-KEYS-20d",
+   "s": "KEYS",
+   "type": "20d",
+   "n": "Keysight Technologies Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "9:35 AM",
+   "bar_end": "09:40",
+   "at": "2026-12-16T09:35",
+   "at_utc": "2026-12-16T14:40:00Z",
+   "close": 315.62,
+   "level": 310.67,
+   "over": 1.59,
+   "vol": 1.53,
+   "last": 315.62,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-16-LIFE-20d",
+   "s": "LIFE",
+   "type": "20d",
+   "n": "Ethos Technologies Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "9:35 AM",
+   "bar_end": "09:40",
+   "at": "2026-12-16T09:35",
+   "at_utc": "2026-12-16T14:40:00Z",
+   "close": 40.12,
+   "level": 39.74,
+   "over": 0.94,
+   "vol": 4.87,
+   "last": 40.12,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-16-TVTX-20d",
+   "s": "TVTX",
+   "type": "20d",
+   "n": "Travere Therapeutics, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "9:35 AM",
+   "bar_end": "09:40",
+   "at": "2026-12-16T09:35",
+   "at_utc": "2026-12-16T14:40:00Z",
+   "close": 59.09,
+   "level": 58.65,
+   "over": 0.75,
+   "vol": 3.09,
+   "last": 59.09,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-16T14:35:16Z",
+ "checked_at": "2026-12-16T14:40:16Z",
  "failed": []
 }
