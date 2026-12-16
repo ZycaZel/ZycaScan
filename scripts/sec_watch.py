@@ -1,0 +1,154 @@
+#!/usr/bin/env python3
+"""Watch SEC EDGAR for new filings by the Research Deck stocks.
+
+    SEC_CONTACT="you@example.com" python scripts/sec_watch.py [--days 60] [--only NVDA,QMCO]
+
+The SEC asks automated tools to identify themselves with a contact email in the
+User-Agent header. Set it in the SEC_CONTACT environment variable (a GitHub Actions
+secret), never in the code: this repository is public. Without it the script exits.
+
+Writes data/research/filings.json with each stock's filings from the last --days days:
+8-K (with plain-English item labels), 10-Q, 10-K, foreign 6-K / 20-F / 40-F, late-filing
+notices (NT 10-Q / NT 10-K), share registrations and prospectuses (S-1, S-3, 424B),
+and 13D activist stakes. 'new' lists accession numbers first seen in this run.
+Uses data.sec.gov's public JSON (at most about 8 requests a second). Standard library only.
+"""
+import argparse
+import datetime
+import gzip
+import json
+import os
+import time
+import urllib.error
+import urllib.request
+
+from common import DATA, log, parse_now, read_json, to_eastern, write_json
+
+OUT = os.path.join(DATA, "research", "filings.json")
+SRC = os.environ.get("RESEARCH_DECK_RAW", "https://raw.githubusercontent.com/ZycaZel/Research-Deck/main")
+ITEMS = {
+    "1.01": "Material agreement", "1.02": "Material agreement ended", "1.03": "Bankruptcy",
+    "1.05": "Cybersecurity incident", "2.01": "Acquisition or sale completed", "2.02": "Results of operations",
+    "2.03": "New debt or obligation", "2.04": "Debt acceleration", "2.05": "Restructuring or exit costs",
+    "2.06": "Impairment", "3.01": "Delisting notice or listing transfer", "3.02": "Unregistered share sale",
+    "3.03": "Change to shareholder rights", "4.01": "Auditor change", "4.02": "Prior financials no longer reliable",
+    "5.01": "Change of control", "5.02": "Director or officer change", "5.03": "Charter or bylaw change",
+    "5.07": "Shareholder vote results", "7.01": "Regulation FD disclosure", "8.01": "Other events",
+    "9.01": "Financial statements and exhibits",
+}
+HIGH_ITEMS = {"1.03", "1.05", "2.04", "2.06", "3.01", "4.01", "4.02", "5.01", "5.02"}
+FORMS = {"8-K", "8-K/A", "10-Q", "10-Q/A", "10-K", "10-K/A", "6-K", "20-F", "40-F", "NT 10-Q", "NT 10-K",
+         "S-1", "S-3", "S-3ASR", "SC 13D", "SC 13D/A"}
+HIGH_FORMS = {"NT 10-Q", "NT 10-K", "10-K/A", "10-Q/A", "8-K/A"}
+DILUTION_FORMS = {"S-1", "S-3", "S-3ASR"}
+
+
+def ua():
+    contact = os.environ.get("SEC_CONTACT", "").strip()
+    return ("ResearchDeck personal research tool %s" % contact) if contact else ""
+
+
+def get(url, agent):
+    req = urllib.request.Request(url, headers={"User-Agent": agent, "Accept-Encoding": "gzip", "Accept": "application/json"})
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                raw = r.read()
+                if r.headers.get("Content-Encoding") == "gzip":
+                    raw = gzip.decompress(raw)
+                return json.loads(raw.decode("utf-8"))
+        except urllib.error.HTTPError as e:
+            e.close()
+            if e.code in (429, 503):
+                time.sleep(2 + attempt * 3)
+                continue
+            raise
+    raise RuntimeError("SEC kept refusing %s" % url)
+
+
+def label(form, items):
+    labels = [ITEMS.get(i, "Item " + i) for i in items if i != "9.01"]
+    if form in ("10-Q", "10-K", "20-F", "40-F"):
+        labels.insert(0, "Quarterly report" if form == "10-Q" else "Annual report")
+    elif form.startswith("NT "):
+        labels.insert(0, "Late filing notice")
+    elif form in DILUTION_FORMS:
+        labels.insert(0, "Share registration (possible new shares)")
+    elif form.startswith("424B"):
+        labels.insert(0, "Prospectus (share or debt sale)")
+    elif form.startswith("SC 13D"):
+        labels.insert(0, "Activist or large stake (13D)")
+    elif form == "6-K":
+        labels.insert(0, "Foreign issuer report")
+    return labels
+
+
+def flag(form, items):
+    if form in HIGH_FORMS or any(i in HIGH_ITEMS for i in items):
+        return "high"
+    if form in DILUTION_FORMS or form.startswith("424B") or form.startswith("SC 13D") or "3.02" in items:
+        return "watch"
+    return "normal"
+
+
+def main():
+    ap = argparse.ArgumentParser(description="SEC filing watch")
+    ap.add_argument("--days", type=int, default=60)
+    ap.add_argument("--only")
+    a = ap.parse_args()
+    agent = ua()
+    if not agent:
+        log("SEC_CONTACT is not set; skipping the SEC filing watch.")
+        return
+    today = to_eastern(parse_now(None)).date()
+    since = (today - datetime.timedelta(days=a.days)).isoformat()
+    req = urllib.request.Request(SRC + "/data/scores.json", headers={"User-Agent": "research-deck"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        scores = json.load(r)
+    syms = a.only.upper().split(",") if a.only else sorted(scores["rows"])
+    tickers = get("https://www.sec.gov/files/company_tickers.json", agent)
+    cik = {}
+    for v in tickers.values():
+        cik.setdefault(str(v["ticker"]).upper().replace(".", "-"), int(v["cik_str"]))
+    old = read_json(OUT) or {}
+    seen = set(old.get("seen", []))
+    rows, new, missing, failed = {}, [], [], []
+    for sym in syms:
+        c = cik.get(sym) or cik.get(sym.replace("-", ""))
+        if not c:
+            missing.append(sym)
+            continue
+        try:
+            doc = get("https://data.sec.gov/submissions/CIK%010d.json" % c, agent)
+        except Exception as e:  # noqa: BLE001
+            log("%s: %s" % (sym, e))
+            failed.append(sym)
+            rows[sym] = (old.get("rows") or {}).get(sym, [])
+            continue
+        rec = (doc.get("filings") or {}).get("recent") or {}
+        out = []
+        for i, form in enumerate(rec.get("form", [])):
+            d = rec["filingDate"][i]
+            if d < since:
+                break
+            if form not in FORMS and not form.startswith("424B"):
+                continue
+            items = [x.strip() for x in (rec.get("items", [""] * (i + 1))[i] or "").split(",") if x.strip()]
+            acc = rec["accessionNumber"][i]
+            url = "https://www.sec.gov/Archives/edgar/data/%d/%s/%s" % (c, acc.replace("-", ""), rec["primaryDocument"][i])
+            f = {"date": d, "form": form, "items": items, "labels": label(form, items), "flag": flag(form, items), "url": url, "acc": acc}
+            out.append(f)
+            if acc not in seen and old:
+                new.append(dict(f, sym=sym))
+            seen.add(acc)
+        rows[sym] = out
+        time.sleep(0.13)
+    write_json(OUT, {"asof": today.isoformat(), "since": since, "rows": rows, "new": new, "missing": missing,
+                     "failed": failed, "seen": sorted(seen)[-5000:],
+                     "note": "Filings from SEC EDGAR. Labels are the 8-K item titles in plain English."}, compact=True)
+    log("filings.json: %d stocks, %d new filings, %d not on EDGAR (%s), %d failed" % (
+        len(rows), len(new), len(missing), ", ".join(missing), len(failed)))
+
+
+if __name__ == "__main__":
+    main()

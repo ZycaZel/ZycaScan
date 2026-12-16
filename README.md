@@ -25,7 +25,7 @@ All links are relative, so the same files also work on Vercel, Netlify or Cloudf
 | `.github/workflows/nightly.yml` | weekdays 21:30 UTC (+ backup 23:30) | scan all US stocks → `build_data.py` → `build_levels.py` → Discord summary → commit `data/` → redeploy Pages |
 | `.github/workflows/breakouts.yml` | every 5 min, 13:00–21:55 UTC weekdays | `breakout_watch.py`: 5-minute closes above the 20-day high or the opening range with ≥1.5× slot volume → Discord, once per ticker per trigger → commit `data/alerts/today.json` (the site reads it straight from the repo, so no redeploy) |
 | `.github/workflows/pages.yml` | every push to `main`, and after each nightly commit | deploys the site to GitHub Pages |
-| `.github/workflows/research_alerts.yml` | weekdays 23:05 UTC | `research_alerts.py`: one Discord digest a day from [Research Deck](https://github.com/ZycaZel/Research-Deck): earnings and high-impact events on the next trading day, and stocks whose close crossed the DCF bear, base or bull value |
+| `.github/workflows/research_alerts.yml` | weekdays 23:05 UTC | `research_refresh.py` (latest quarterly numbers, recalculated checklist, out-of-date flags → `data/research/live.json`), `sec_watch.py` (SEC filings → `data/research/filings.json`, needs the `SEC_CONTACT` secret), then `research_alerts.py`: one Discord digest a day from [Research Deck](https://github.com/ZycaZel/Research-Deck): earnings and high-impact events on the next trading day, DCF fair-value crossings, your own buy/stop/target levels, new SEC filings, research that went out of date, thesis checkpoints coming due and data-health warnings |
 
 Both scripts know New York time, DST, NYSE holidays and early closes, and exit
 immediately outside the session.
@@ -42,6 +42,13 @@ these workflows on its own schedule (see *Cloudflare trigger* below).
 with a **bull** or **watch** stance in Research Deck's public library below a
 marker line in `data/alerts/watchlist.txt`. Your own lines above the marker are
 kept. Only public stances are used, never portfolio positions.
+
+### SEC filing watch
+
+The SEC asks automated tools to send a contact email in the User-Agent header.
+Add it as the repository secret **`SEC_CONTACT`** (Settings → Secrets and variables →
+Actions → New repository secret). It is never written in the code; without it the
+watch is skipped.
 
 ### Cloudflare trigger
 
