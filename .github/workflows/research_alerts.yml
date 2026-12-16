@@ -23,6 +23,22 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Buy and sell signals on today's close (the stock-page rules), saved right away for phone alerts
+        run: |
+          set +e
+          git clone -q --depth 1 https://github.com/ZycaZel/Research-Deck.git /tmp/rd && cd /tmp/rd
+          node scripts/fetch-prices.mjs data/prices > /tmp/prices.log 2>&1; tail -1 /tmp/prices.log
+          node scripts/signals.mjs data && mkdir -p "$GITHUB_WORKSPACE/data/research" && cp data/signals.json "$GITHUB_WORKSPACE/data/research/signals.json"
+          cd "$GITHUB_WORKSPACE"
+          git add data/research/signals.json 2>/dev/null || exit 0
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "zycascan-bot"; git config user.email "zycascan-bot@users.noreply.github.com"
+          git commit -q -m "Signals $(date -u +%Y-%m-%d)"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done
+          exit 0
       - name: Refresh the numbers behind Research Deck
         run: python scripts/research_refresh.py || echo "Numbers refresh failed; the digest will warn."
       - name: Check SEC EDGAR for new filings
