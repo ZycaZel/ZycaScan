@@ -794,8 +794,28 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-16-QMCO-orb",
+   "s": "QMCO",
+   "type": "orb",
+   "n": "Quantum Corporation",
+   "set": [],
+   "why": "your list",
+   "bar": "2:45 PM",
+   "bar_end": "14:50",
+   "at": "2026-12-16T14:45",
+   "at_utc": "2026-12-16T19:50:00Z",
+   "close": 16.37,
+   "level": 16.25,
+   "over": 0.74,
+   "vol": 2.99,
+   "last": 16.37,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-16T19:10:14Z",
+ "checked_at": "2026-12-16T19:50:12Z",
  "failed": []
 }
