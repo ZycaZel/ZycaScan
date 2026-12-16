@@ -14,6 +14,8 @@ and 13D activist stakes. 'new' lists filings first seen in this run.
 Form 4 insider filings from the last --insider-days days are read once each (cached in
 the file) and summarised per stock: open-market buys (code P) and sales (code S), with
 whether sales were pre-planned under a 10b5-1 plan. 'new_buys' lists new open-market buys.
+'earnings_dates' lists every results release (8-K item 2.02) with its acceptance time, used by
+earnings_reactions.py.
 Uses data.sec.gov's public JSON (at most about 8 requests a second). Standard library only.
 """
 import argparse
@@ -180,7 +182,7 @@ def main():
     rows, new, missing, failed = {}, [], [], []
     ins_since = (today - datetime.timedelta(days=a.insider_days)).isoformat()
     cache = old.get("form4") or {}   # accession -> parsed trades (so each Form 4 is read once)
-    insiders, new_buys, cur4 = {}, [], set()
+    insiders, new_buys, cur4, earn = {}, [], set(), {}
     for sym in syms:
         c = cik.get(sym) or cik.get(sym.replace("-", ""))
         if not c:
@@ -196,6 +198,9 @@ def main():
         rec = (doc.get("filings") or {}).get("recent") or {}
         out = []
         trades, read = [], 0
+        # every results release (8-K item 2.02) in the filing history, with the exact time it was accepted
+        earn[sym] = [{"date": rec["filingDate"][i], "accepted": (rec.get("acceptanceDateTime") or [""] * (i + 1))[i], "acc": rec["accessionNumber"][i]}
+                     for i, f in enumerate(rec.get("form", [])) if f in ("8-K", "8-K/A") and "2.02" in (rec.get("items", [""] * (i + 1))[i] or "")]
         for i, form in enumerate(rec.get("form", [])):
             d = rec["filingDate"][i]
             if form == "4" and d >= ins_since:
@@ -233,7 +238,7 @@ def main():
         time.sleep(0.13)
     keep = {k: cache[k] for k in cur4 if k in cache}  # Form 4s still in the window, so they are not fetched again
     write_json(OUT, {"asof": today.isoformat(), "since": since, "rows": rows, "new": new, "missing": missing,
-                     "insiders": insiders, "new_buys": new_buys, "form4": keep,
+                     "insiders": insiders, "new_buys": new_buys, "form4": keep, "earnings_dates": earn,
                      "failed": failed, "seen": sorted(seen)[-5000:],
                      "note": "Filings from SEC EDGAR. Labels are the 8-K item titles in plain English."}, compact=True)
     log("filings.json: %d stocks, %d new filings, %d not on EDGAR (%s), %d failed" % (

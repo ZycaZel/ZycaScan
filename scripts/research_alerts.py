@@ -216,6 +216,14 @@ def main():
     nb = [x for x in fil.get("new_buys", []) if x.get("value", 0) >= 100000 and not x.get("planned")]
     nb.sort(key=lambda x: -x["value"])
     ins_lines = ["**%s** %s (%s) bought %s on %s" % (x["sym"], x["owner"], x["role"], money(x["value"]), x["date"]) for x in nb]
+    # earnings reactions measured since the last digest
+    er = read_json(os.path.join(os.path.dirname(ALERTS), "research", "earnings.json")) or {}
+    er_lines = []
+    for x in sorted(er.get("new", []), key=lambda x: -abs(x["move"])):
+        big = abs(x["move"]) >= 1.5 * x["avg_abs"] if x.get("avg_abs") else False
+        er_lines.append("%s**%s** reported %s (%s): %+.1f%% on %s vs a typical ±%.1f%%%s" % (
+            "⚡ " if big else "", x["sym"], x["date"], x["timing"], x["move"] * 100, x["session"], x["avg_abs"] * 100,
+            "" if x.get("spx") is None else " (S&P 500 %+.1f%%)" % (x["spx"] * 100)))
     # (6) your own price levels, (7) thesis checkpoints coming due
     lvl_lines = level_hits(lib, prices) if price_date > state.get("price_date", "") else []
     due_lines, due_keys = thesis_due(theses, today, set(state.get("reminded", [])))
@@ -236,7 +244,7 @@ def main():
         lines = ["**%s** %s our %s value (%s); close %s" % (s, how, k, money(lvl), money(last)) for s, how, k, lvl, last in cr]
         fields.append({"name": "Fair-value crossings (close of %s)" % price_date, "value": "\n".join(lines)[:1000]})
 
-    for f in (chunk("Your price levels", lvl_lines), chunk("New SEC filings", fil_lines), chunk("Insider buying ($100k+, open market)", ins_lines),
+    for f in (chunk("Your price levels", lvl_lines), chunk("New SEC filings", fil_lines), chunk("Insider buying ($100k+, open market)", ins_lines), chunk("Earnings reactions", er_lines),
               chunk("Research out of date (needs a refresh)", stale_lines), chunk("Checklist changes with new numbers", chk_lines),
               chunk("Thesis checkpoints coming due", due_lines), chunk("⚠️ Data health", warn_lines)):
         if f:

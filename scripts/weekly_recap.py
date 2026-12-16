@@ -115,6 +115,13 @@ def main():
                 buys.append((x["value"], "**%s** %s (%s) bought %s on %s" % (s, x["owner"], x["role"], money(x["value"]), x["date"])))
     buys = [b for _, b in sorted(buys, reverse=True)]
 
+    er = read_json(os.path.join(DATA, "research", "earnings.json")) or {}
+    reacts = []
+    for s, r in (er.get("rows") or {}).items():
+        x = r.get("last") or {}
+        if x.get("session", "") >= wk_ago:
+            reacts.append((abs(x["move"]), "**%s** %+.0f%% after results (typical ±%.0f%%)" % (s, x["move"] * 100, r["avg_abs"] * 100)))
+    reacts = [l for _, l in sorted(reacts, reverse=True)]
     live = read_json(os.path.join(DATA, "research", "live.json")) or {}
     stale = sorted(s for s, r in (live.get("rows") or {}).items() if r.get("fresh") in ("new results", "results announced"))
     want = last_complete_session(now).isoformat()
@@ -131,6 +138,7 @@ def main():
         chunk("Biggest gains this week", up), chunk("Biggest drops this week", down),
         chunk("Your bullish stocks this week", bull), chunk("Fair-value crossings this week", cross),
         chunk("Next week (%s to %s)" % (nice(mon), nice(fri)), ev), chunk("Thesis checkpoints due in the next 2 weeks", due),
+        chunk("Earnings reactions this week", reacts),
         chunk("Insider buying this week (open market, not pre-planned)", buys),
         chunk("Research to refresh (%d)" % len(stale), [", ".join(stale)] if stale else []),
         chunk("⚠️ Data health", health)) if f]

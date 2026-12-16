@@ -30,6 +30,8 @@ jobs:
           # Your contact email for the SEC's User-Agent rule. Kept as a secret, never in this public repo.
           SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
         run: python scripts/sec_watch.py || echo "SEC watch failed; the digest will warn."
+      - name: Measure price reactions to earnings releases
+        run: python scripts/earnings_reactions.py || echo "Earnings reactions failed."
       - name: Post the daily digest
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
