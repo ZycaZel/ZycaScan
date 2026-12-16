@@ -620,8 +620,31 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-16-MGY-orb",
+   "s": "MGY",
+   "type": "orb",
+   "n": "Magnolia Oil & Gas Corporation",
+   "set": [
+    "oversold",
+    "oversold_bounce"
+   ],
+   "why": "2+ setups",
+   "bar": "12:35 PM",
+   "bar_end": "12:40",
+   "at": "2026-12-16T12:35",
+   "at_utc": "2026-12-16T17:40:00Z",
+   "close": 20.93,
+   "level": 20.89,
+   "over": 0.19,
+   "vol": 1.6,
+   "last": 20.92,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-16T17:15:13Z",
+ "checked_at": "2026-12-16T17:45:18Z",
  "failed": []
 }
