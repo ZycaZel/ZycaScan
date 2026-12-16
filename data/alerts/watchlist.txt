@@ -6,3 +6,18 @@
 TSLA
 NVDA
 AAPL
+
+# --- synced from Research Deck stances (bull, watch); edit above this line ---
+ADTN
+ATEN
+CRDO
+FFIV
+FPS
+IAM
+LAES
+LSCC
+NAUT
+PENG
+QMCO
+SILC
+VICR
