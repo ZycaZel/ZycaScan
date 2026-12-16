@@ -705,8 +705,54 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-16-MOS-orb",
+   "s": "MOS",
+   "type": "orb",
+   "n": "Mosaic Company (The)",
+   "set": [
+    "bull_flag",
+    "reclaim_ma20"
+   ],
+   "why": "2+ setups",
+   "bar": "1:50 PM",
+   "bar_end": "13:55",
+   "at": "2026-12-16T13:50",
+   "at_utc": "2026-12-16T18:55:00Z",
+   "close": 21.07,
+   "level": 20.99,
+   "over": 0.36,
+   "vol": 1.79,
+   "last": 21.07,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-16-SF-orb",
+   "s": "SF",
+   "type": "orb",
+   "n": "Stifel Financial Corporation",
+   "set": [
+    "oversold",
+    "oversold_bounce"
+   ],
+   "why": "2+ setups",
+   "bar": "1:50 PM",
+   "bar_end": "13:55",
+   "at": "2026-12-16T13:50",
+   "at_utc": "2026-12-16T18:55:00Z",
+   "close": 62.78,
+   "level": 62.55,
+   "over": 0.37,
+   "vol": 1.54,
+   "last": 62.78,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-16T18:50:22Z",
+ "checked_at": "2026-12-16T18:55:14Z",
  "failed": []
 }
