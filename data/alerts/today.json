@@ -597,8 +597,31 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-16-TKO-20d",
+   "s": "TKO",
+   "type": "20d",
+   "n": "TKO Group Holdings, Inc.",
+   "set": [
+    "breakout_20d",
+    "bull_flag"
+   ],
+   "why": "2+ setups",
+   "bar": "12:10 PM",
+   "bar_end": "12:15",
+   "at": "2026-12-16T12:10",
+   "at_utc": "2026-12-16T17:15:00Z",
+   "close": 220.73,
+   "level": 219.93,
+   "over": 0.36,
+   "vol": 6.1,
+   "last": 220.73,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-16T17:05:22Z",
+ "checked_at": "2026-12-16T17:15:13Z",
  "failed": []
 }
