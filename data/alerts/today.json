@@ -154,8 +154,52 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-16-KOD-20d",
+   "s": "KOD",
+   "type": "20d",
+   "n": "Kodiak Sciences Inc",
+   "set": [
+    "bull_flag"
+   ],
+   "why": "bull flag",
+   "bar": "9:40 AM",
+   "bar_end": "09:45",
+   "at": "2026-12-16T09:40",
+   "at_utc": "2026-12-16T14:45:00Z",
+   "close": 123.44,
+   "level": 123.0,
+   "over": 0.36,
+   "vol": 1.56,
+   "last": 123.44,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-16-LQDA-20d",
+   "s": "LQDA",
+   "type": "20d",
+   "n": "Liquidia Corporation",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "9:40 AM",
+   "bar_end": "09:45",
+   "at": "2026-12-16T09:40",
+   "at_utc": "2026-12-16T14:45:00Z",
+   "close": 67.46,
+   "level": 67.15,
+   "over": 0.47,
+   "vol": 1.85,
+   "last": 67.46,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-16T14:40:16Z",
+ "checked_at": "2026-12-16T14:45:15Z",
  "failed": []
 }
