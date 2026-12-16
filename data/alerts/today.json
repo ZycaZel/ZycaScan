@@ -878,8 +878,30 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-16-TLS-20d",
+   "s": "TLS",
+   "type": "20d",
+   "n": "Telos Corporation",
+   "set": [
+    "bull_flag"
+   ],
+   "why": "bull flag",
+   "bar": "3:35 PM",
+   "bar_end": "15:40",
+   "at": "2026-12-16T15:35",
+   "at_utc": "2026-12-16T20:40:00Z",
+   "close": 10.77,
+   "level": 10.75,
+   "over": 0.14,
+   "vol": 1.81,
+   "last": 10.77,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-16T20:25:14Z",
+ "checked_at": "2026-12-16T20:40:18Z",
  "failed": []
 }
