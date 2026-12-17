@@ -20,8 +20,54 @@
    "gap": true,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-17-MGNI-20d",
+   "s": "MGNI",
+   "type": "20d",
+   "n": "Magnite, Inc.",
+   "set": [
+    "breakout_20d",
+    "bull_flag"
+   ],
+   "why": "2+ setups",
+   "bar": "9:35 AM",
+   "bar_end": "09:40",
+   "at": "2026-12-17T09:35",
+   "at_utc": "2026-12-17T14:40:00Z",
+   "close": 31.77,
+   "level": 31.65,
+   "over": 0.38,
+   "vol": 1.51,
+   "last": 31.77,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-17-LBTYA-20d",
+   "s": "LBTYA",
+   "type": "20d",
+   "n": "Liberty Global Ltd.",
+   "set": [
+    "breakout_20d",
+    "bull_flag"
+   ],
+   "why": "2+ setups",
+   "bar": "9:35 AM",
+   "bar_end": "09:40",
+   "at": "2026-12-17T09:35",
+   "at_utc": "2026-12-17T14:40:00Z",
+   "close": 11.77,
+   "level": 11.74,
+   "over": 0.21,
+   "vol": 1.66,
+   "last": 11.77,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-17T14:35:14Z",
+ "checked_at": "2026-12-17T14:40:18Z",
  "failed": []
 }
