@@ -416,8 +416,31 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-17-SLB-orb",
+   "s": "SLB",
+   "type": "orb",
+   "n": "SLB Limited",
+   "set": [
+    "oversold",
+    "oversold_bounce"
+   ],
+   "why": "2+ setups",
+   "bar": "10:10 AM",
+   "bar_end": "10:15",
+   "at": "2026-12-17T10:10",
+   "at_utc": "2026-12-17T15:15:00Z",
+   "close": 43.2,
+   "level": 42.83,
+   "over": 0.86,
+   "vol": 1.89,
+   "last": 43.2,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-17T15:10:15Z",
+ "checked_at": "2026-12-17T15:15:16Z",
  "failed": []
 }
