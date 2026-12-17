@@ -873,8 +873,31 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-17-COP-orb",
+   "s": "COP",
+   "type": "orb",
+   "n": "ConocoPhillips",
+   "set": [
+    "oversold",
+    "oversold_bounce"
+   ],
+   "why": "2+ setups",
+   "bar": "1:20 PM",
+   "bar_end": "13:25",
+   "at": "2026-12-17T13:20",
+   "at_utc": "2026-12-17T18:25:00Z",
+   "close": 126.83,
+   "level": 125.91,
+   "over": 0.73,
+   "vol": 1.57,
+   "last": 126.83,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-17T17:55:15Z",
+ "checked_at": "2026-12-17T18:25:13Z",
  "failed": []
 }
