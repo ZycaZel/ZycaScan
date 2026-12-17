@@ -939,8 +939,28 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-17-ATEN-20d",
+   "s": "ATEN",
+   "type": "20d",
+   "n": "A10 Networks, Inc.",
+   "set": [],
+   "why": "your list",
+   "bar": "3:20 PM",
+   "bar_end": "15:25",
+   "at": "2026-12-17T15:20",
+   "at_utc": "2026-12-17T20:25:00Z",
+   "close": 40.92,
+   "level": 40.85,
+   "over": 0.18,
+   "vol": 2.73,
+   "last": 40.92,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-17T18:55:13Z",
+ "checked_at": "2026-12-17T20:25:20Z",
  "failed": []
 }
