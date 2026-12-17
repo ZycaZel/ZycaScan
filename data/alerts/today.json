@@ -919,8 +919,28 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-17-VICR-orb",
+   "s": "VICR",
+   "type": "orb",
+   "n": "Vicor Corporation",
+   "set": [],
+   "why": "your list",
+   "bar": "1:50 PM",
+   "bar_end": "13:55",
+   "at": "2026-12-17T13:50",
+   "at_utc": "2026-12-17T18:55:00Z",
+   "close": 148.37,
+   "level": 147.77,
+   "over": 0.41,
+   "vol": 2.13,
+   "last": 148.37,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-17T18:40:13Z",
+ "checked_at": "2026-12-17T18:55:13Z",
  "failed": []
 }
