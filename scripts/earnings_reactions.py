@@ -91,9 +91,12 @@ def main():
             d = datetime.date.fromisoformat(e["date"])
             t = None
             if e.get("accepted"):
-                # EDGAR's acceptanceDateTime is New York wall-clock time even though it ends in "Z"
+                # EDGAR's acceptanceDateTime is UTC (NVDA's 4:20 pm releases show 20:21 in summer and 21:20 in
+                # winter), so convert it to New York time; the New York date also beats filingDate, which
+                # moves to the next business day for filings accepted late in the evening
                 try:
-                    t = datetime.datetime.fromisoformat(e["accepted"].replace("Z", "")).time()
+                    et = to_eastern(datetime.datetime.fromisoformat(e["accepted"].replace("Z", "")))
+                    d, t = et.date(), et.time()
                 except ValueError:
                     t = None
             r = reaction(ss, d, t)
@@ -103,7 +106,7 @@ def main():
             sb = [c for dd, c in spd if dd <= ss[base][0]]
             sx = spx.get(sess)
             sm = (sx / sb[-1] - 1) if (sx and sb) else None
-            out.append({"date": e["date"], "acc": e["acc"], "timing": timing, "session": sess.isoformat(), "move": round(m1, 4),
+            out.append({"date": d.isoformat(), "acc": e["acc"], "timing": timing, "session": sess.isoformat(), "move": round(m1, 4),
                         "move5": None if m5 is None else round(m5, 4), "spx": None if sm is None else round(sm, 4),
                         "excess": None if sm is None else round(m1 - sm, 4)})
         if not out:

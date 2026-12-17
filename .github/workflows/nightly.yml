@@ -82,7 +82,9 @@ jobs:
           git config user.email "zycascan-bot@users.noreply.github.com"
           git add data
           if git diff --cached --quiet; then echo "No data changes."; exit 0; fi
-          git commit -m "Nightly scan $(date -u +%Y-%m-%d)"
+          # name the commit after the session it scanned (a late catch-up run can happen the next day)
+          ASOF=$(python3 -c "import json; print(json.load(open('data/latest.json')).get('as_of', ''))" 2>/dev/null || true)
+          git commit -m "Nightly scan ${ASOF:-$(date -u +%Y-%m-%d)}"
           for i in 1 2 3; do
             if git pull --rebase && git push; then echo "committed=true" >> "$GITHUB_OUTPUT"; exit 0; fi
             sleep 5
