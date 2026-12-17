@@ -828,8 +828,53 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-17-C-orb",
+   "s": "C",
+   "type": "orb",
+   "n": "Citigroup, Inc.",
+   "set": [
+    "oversold",
+    "oversold_bounce"
+   ],
+   "why": "2+ setups",
+   "bar": "12:50 PM",
+   "bar_end": "12:55",
+   "at": "2026-12-17T12:50",
+   "at_utc": "2026-12-17T17:55:00Z",
+   "close": 108.51,
+   "level": 107.03,
+   "over": 1.38,
+   "vol": 1.98,
+   "last": 108.51,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-17-PLTR-20d",
+   "s": "PLTR",
+   "type": "20d",
+   "n": "Palantir Technologies Inc.",
+   "set": [
+    "bull_flag"
+   ],
+   "why": "bull flag",
+   "bar": "12:50 PM",
+   "bar_end": "12:55",
+   "at": "2026-12-17T12:50",
+   "at_utc": "2026-12-17T17:55:00Z",
+   "close": 192.99,
+   "level": 192.22,
+   "over": 0.4,
+   "vol": 2.39,
+   "last": 192.99,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-17T17:20:14Z",
+ "checked_at": "2026-12-17T17:55:15Z",
  "failed": []
 }
