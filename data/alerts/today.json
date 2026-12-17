@@ -568,8 +568,31 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-17-FITB-orb",
+   "s": "FITB",
+   "type": "orb",
+   "n": "Fifth Third Bancorp",
+   "set": [
+    "oversold",
+    "oversold_bounce"
+   ],
+   "why": "2+ setups",
+   "bar": "10:30 AM",
+   "bar_end": "10:35",
+   "at": "2026-12-17T10:30",
+   "at_utc": "2026-12-17T15:35:00Z",
+   "close": 45.86,
+   "level": 45.65,
+   "over": 0.46,
+   "vol": 1.61,
+   "last": 45.86,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-17T15:30:36Z",
+ "checked_at": "2026-12-17T15:35:14Z",
  "failed": []
 }
