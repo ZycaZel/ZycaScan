@@ -505,8 +505,28 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-17-AAPL-orb",
+   "s": "AAPL",
+   "type": "orb",
+   "n": "Apple Inc.",
+   "set": [],
+   "why": "your list",
+   "bar": "10:20 AM",
+   "bar_end": "10:25",
+   "at": "2026-12-17T10:20",
+   "at_utc": "2026-12-17T15:25:00Z",
+   "close": 327.99,
+   "level": 327.33,
+   "over": 0.2,
+   "vol": 1.7,
+   "last": 327.99,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-17T15:20:15Z",
+ "checked_at": "2026-12-17T15:25:15Z",
  "failed": []
 }
