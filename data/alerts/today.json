@@ -744,8 +744,30 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-17-CSCO-20d",
+   "s": "CSCO",
+   "type": "20d",
+   "n": "Cisco Systems, Inc.",
+   "set": [
+    "bull_flag"
+   ],
+   "why": "bull flag",
+   "bar": "11:15 AM",
+   "bar_end": "11:20",
+   "at": "2026-12-17T11:15",
+   "at_utc": "2026-12-17T16:20:00Z",
+   "close": 124.81,
+   "level": 124.49,
+   "over": 0.26,
+   "vol": 2.86,
+   "last": 124.81,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-17T16:10:15Z",
+ "checked_at": "2026-12-17T16:20:17Z",
  "failed": []
 }
