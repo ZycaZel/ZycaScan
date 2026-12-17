@@ -721,8 +721,31 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-17-BA-orb",
+   "s": "BA",
+   "type": "orb",
+   "n": "Boeing Company (The)",
+   "set": [
+    "oversold",
+    "oversold_bounce"
+   ],
+   "why": "2+ setups",
+   "bar": "11:05 AM",
+   "bar_end": "11:10",
+   "at": "2026-12-17T11:05",
+   "at_utc": "2026-12-17T16:10:00Z",
+   "close": 152.74,
+   "level": 151.98,
+   "over": 0.5,
+   "vol": 2.01,
+   "last": 152.74,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-17T15:50:14Z",
+ "checked_at": "2026-12-17T16:10:15Z",
  "failed": []
 }
