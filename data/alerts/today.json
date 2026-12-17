@@ -262,8 +262,28 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-17-CRDO-orb",
+   "s": "CRDO",
+   "type": "orb",
+   "n": "Credo Technology Group Holding Ltd",
+   "set": [],
+   "why": "your list",
+   "bar": "9:50 AM",
+   "bar_end": "09:55",
+   "at": "2026-12-17T09:50",
+   "at_utc": "2026-12-17T14:55:00Z",
+   "close": 100.08,
+   "level": 99.33,
+   "over": 0.76,
+   "vol": 2.22,
+   "last": 100.08,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-17T14:50:20Z",
+ "checked_at": "2026-12-17T14:55:15Z",
  "failed": []
 }
