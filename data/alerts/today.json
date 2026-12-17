@@ -766,8 +766,30 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-17-FPS-orb",
+   "s": "FPS",
+   "type": "orb",
+   "n": "Forgent Power Solutions, Inc.",
+   "set": [
+    "reclaim_ma20"
+   ],
+   "why": "your list",
+   "bar": "11:35 AM",
+   "bar_end": "11:40",
+   "at": "2026-12-17T11:35",
+   "at_utc": "2026-12-17T16:40:00Z",
+   "close": 23.86,
+   "level": 23.75,
+   "over": 0.46,
+   "vol": 1.63,
+   "last": 23.86,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-17T16:20:17Z",
+ "checked_at": "2026-12-17T16:40:15Z",
  "failed": []
 }
