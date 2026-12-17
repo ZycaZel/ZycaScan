@@ -591,8 +591,31 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-17-TFC-orb",
+   "s": "TFC",
+   "type": "orb",
+   "n": "Truist Financial Corporation",
+   "set": [
+    "oversold",
+    "oversold_bounce"
+   ],
+   "why": "2+ setups",
+   "bar": "10:35 AM",
+   "bar_end": "10:40",
+   "at": "2026-12-17T10:35",
+   "at_utc": "2026-12-17T15:40:00Z",
+   "close": 41.61,
+   "level": 41.29,
+   "over": 0.78,
+   "vol": 1.59,
+   "last": 41.61,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-17T15:35:14Z",
+ "checked_at": "2026-12-17T15:40:14Z",
  "failed": []
 }
