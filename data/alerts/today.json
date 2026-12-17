@@ -896,8 +896,31 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-17-XOM-orb",
+   "s": "XOM",
+   "type": "orb",
+   "n": "ExxonMobil Holdings Corporation",
+   "set": [
+    "oversold",
+    "oversold_bounce"
+   ],
+   "why": "2+ setups",
+   "bar": "1:20 PM",
+   "bar_end": "13:25",
+   "at": "2026-12-17T13:20",
+   "at_utc": "2026-12-17T18:25:00Z",
+   "close": 149.65,
+   "level": 149.48,
+   "over": 0.11,
+   "vol": 52.29,
+   "last": 149.53,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-17T18:25:13Z",
+ "checked_at": "2026-12-17T18:40:13Z",
  "failed": []
 }
