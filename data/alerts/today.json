@@ -525,8 +525,51 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-17-SILC-orb",
+   "s": "SILC",
+   "type": "orb",
+   "n": "Silicom Ltd",
+   "set": [],
+   "why": "your list",
+   "bar": "10:25 AM",
+   "bar_end": "10:30",
+   "at": "2026-12-17T10:25",
+   "at_utc": "2026-12-17T15:30:00Z",
+   "close": 45.72,
+   "level": 44.79,
+   "over": 2.07,
+   "vol": 1.51,
+   "last": 45.72,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-17-BAC-orb",
+   "s": "BAC",
+   "type": "orb",
+   "n": "Bank of America Corporation",
+   "set": [
+    "oversold",
+    "oversold_bounce"
+   ],
+   "why": "2+ setups",
+   "bar": "10:25 AM",
+   "bar_end": "10:30",
+   "at": "2026-12-17T10:25",
+   "at_utc": "2026-12-17T15:30:00Z",
+   "close": 45.53,
+   "level": 45.43,
+   "over": 0.23,
+   "vol": 1.6,
+   "last": 45.53,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-17T15:25:15Z",
+ "checked_at": "2026-12-17T15:30:36Z",
  "failed": []
 }
