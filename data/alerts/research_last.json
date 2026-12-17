@@ -1,5 +1,5 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "price_date": "2026-12-16",
  "fresh": {
   "AAOI": "current",
@@ -21,14 +21,14 @@
   "APLD": "current",
   "APP": "current",
   "ARM": "current",
-  "ARQQ": "current",
+  "ARQQ": "results announced",
   "ASTS": "current",
   "AVAV": "current",
   "AVGO": "current",
   "AVPT": "current",
   "AXTI": "current",
   "BAC": "current",
-  "BB": "current",
+  "BB": "results announced",
   "BE": "current",
   "BFLY": "current",
   "BLDP": "current",
@@ -46,7 +46,7 @@
   "CVX": "current",
   "DGXX": "current",
   "ERII": "current",
-  "FCEL": "current",
+  "FCEL": "results announced",
   "FLNC": "current",
   "FLY": "current",
   "FPS": "current",
@@ -88,7 +88,7 @@
   "MRK": "current",
   "MRVL": "current",
   "MSFT": "current",
-  "MU": "current",
+  "MU": "results announced",
   "MXL": "current",
   "NAUT": "current",
   "NBIS": "current",
@@ -160,8 +160,7 @@
    "fina"
   ],
   "APLD": [
-   "grow",
-   "reas"
+   "grow"
   ],
   "APP": [
    "grow"
@@ -232,6 +231,9 @@
   "IREN": [
    "grow"
   ],
+  "LAES": [
+   "reas"
+  ],
   "LEU": [
    "grow"
   ],
@@ -272,7 +274,8 @@
    "grow"
   ],
   "NOW": [
-   "grow"
+   "grow",
+   "reas"
   ],
   "ONDS": [
    "grow"
@@ -300,6 +303,9 @@
   ],
   "STX": [
    "grow"
+  ],
+  "USAR": [
+   "reas"
   ],
   "UUUU": [
    "grow"
