@@ -350,8 +350,51 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-17-ADTN-orb",
+   "s": "ADTN",
+   "type": "orb",
+   "n": "ADTRAN Holdings, Inc.",
+   "set": [],
+   "why": "your list",
+   "bar": "10:00 AM",
+   "bar_end": "10:05",
+   "at": "2026-12-17T10:00",
+   "at_utc": "2026-12-17T15:05:00Z",
+   "close": 6.6,
+   "level": 6.54,
+   "over": 0.92,
+   "vol": 2.06,
+   "last": 6.6,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-17-JPM-orb",
+   "s": "JPM",
+   "type": "orb",
+   "n": "JP Morgan Chase & Co.",
+   "set": [
+    "oversold",
+    "oversold_bounce"
+   ],
+   "why": "2+ setups",
+   "bar": "10:00 AM",
+   "bar_end": "10:05",
+   "at": "2026-12-17T10:00",
+   "at_utc": "2026-12-17T15:05:00Z",
+   "close": 296.46,
+   "level": 295.9,
+   "over": 0.19,
+   "vol": 1.57,
+   "last": 296.46,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-17T15:00:16Z",
+ "checked_at": "2026-12-17T15:05:14Z",
  "failed": []
 }
