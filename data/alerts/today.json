@@ -282,8 +282,76 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-17-QMCO-orb",
+   "s": "QMCO",
+   "type": "orb",
+   "n": "Quantum Corporation",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "your list",
+   "bar": "9:55 AM",
+   "bar_end": "10:00",
+   "at": "2026-12-17T09:55",
+   "at_utc": "2026-12-17T15:00:00Z",
+   "close": 17.47,
+   "level": 17.22,
+   "over": 1.45,
+   "vol": 2.35,
+   "last": 17.47,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-17-JBL-20d",
+   "s": "JBL",
+   "type": "20d",
+   "n": "Jabil Inc.",
+   "set": [
+    "breakout_20d",
+    "reclaim_ma20"
+   ],
+   "why": "2+ setups",
+   "bar": "9:55 AM",
+   "bar_end": "10:00",
+   "at": "2026-12-17T09:55",
+   "at_utc": "2026-12-17T15:00:00Z",
+   "close": 299.26,
+   "level": 293.5,
+   "over": 1.96,
+   "vol": 2.27,
+   "last": 299.26,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-17-JBL-orb",
+   "s": "JBL",
+   "type": "orb",
+   "n": "Jabil Inc.",
+   "set": [
+    "breakout_20d",
+    "reclaim_ma20"
+   ],
+   "why": "2+ setups",
+   "bar": "9:55 AM",
+   "bar_end": "10:00",
+   "at": "2026-12-17T09:55",
+   "at_utc": "2026-12-17T15:00:00Z",
+   "close": 299.26,
+   "level": 297.47,
+   "over": 0.6,
+   "vol": 2.27,
+   "last": 299.26,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-17T14:55:15Z",
+ "checked_at": "2026-12-17T15:00:16Z",
  "failed": []
 }
