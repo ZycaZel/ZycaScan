@@ -66,8 +66,30 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-17-QMCO-20d",
+   "s": "QMCO",
+   "type": "20d",
+   "n": "Quantum Corporation",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "your list",
+   "bar": "9:40 AM",
+   "bar_end": "09:45",
+   "at": "2026-12-17T09:40",
+   "at_utc": "2026-12-17T14:45:00Z",
+   "close": 17.1,
+   "level": 17.05,
+   "over": 0.29,
+   "vol": 1.85,
+   "last": 17.1,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-17T14:40:18Z",
+ "checked_at": "2026-12-17T14:45:13Z",
  "failed": []
 }
