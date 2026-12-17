@@ -439,8 +439,74 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-17-WOR-20d",
+   "s": "WOR",
+   "type": "20d",
+   "n": "Worthington Enterprises, Inc.",
+   "set": [
+    "breakout_20d",
+    "reclaim_ma20"
+   ],
+   "why": "2+ setups",
+   "bar": "10:10 AM",
+   "bar_end": "10:15",
+   "at": "2026-12-17T10:10",
+   "at_utc": "2026-12-17T15:15:00Z",
+   "close": 66.0,
+   "level": 65.55,
+   "over": 0.69,
+   "vol": 1.51,
+   "last": 66.61,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-17-TSLA-orb",
+   "s": "TSLA",
+   "type": "orb",
+   "n": "Tesla, Inc.",
+   "set": [],
+   "why": "your list",
+   "bar": "10:15 AM",
+   "bar_end": "10:20",
+   "at": "2026-12-17T10:15",
+   "at_utc": "2026-12-17T15:20:00Z",
+   "close": 378.39,
+   "level": 376.08,
+   "over": 0.61,
+   "vol": 16.25,
+   "last": 378.39,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-17-NTRA-20d",
+   "s": "NTRA",
+   "type": "20d",
+   "n": "Natera, Inc.",
+   "set": [
+    "breakout_20d",
+    "reclaim_ma20"
+   ],
+   "why": "2+ setups",
+   "bar": "10:15 AM",
+   "bar_end": "10:20",
+   "at": "2026-12-17T10:15",
+   "at_utc": "2026-12-17T15:20:00Z",
+   "close": 331.5,
+   "level": 329.7,
+   "over": 0.55,
+   "vol": 1.65,
+   "last": 331.5,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-17T15:15:16Z",
+ "checked_at": "2026-12-17T15:20:15Z",
  "failed": []
 }
