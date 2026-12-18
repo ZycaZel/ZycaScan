@@ -1034,8 +1034,31 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-18-KRMN-20d",
+   "s": "KRMN",
+   "type": "20d",
+   "n": "Karman Holdings Inc.",
+   "set": [
+    "breakout_20d",
+    "bull_flag"
+   ],
+   "why": "2+ setups",
+   "bar": "12:20 PM",
+   "bar_end": "12:25",
+   "at": "2026-12-18T12:20",
+   "at_utc": "2026-12-18T17:25:00Z",
+   "close": 37.31,
+   "level": 37.27,
+   "over": 0.11,
+   "vol": 1.86,
+   "last": 37.3,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-18T17:00:21Z",
+ "checked_at": "2026-12-18T17:30:19Z",
  "failed": []
 }
