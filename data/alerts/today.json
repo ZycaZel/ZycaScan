@@ -925,8 +925,30 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-18-COHR-20d",
+   "s": "COHR",
+   "type": "20d",
+   "n": "Coherent Corp.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "11:45 AM",
+   "bar_end": "11:50",
+   "at": "2026-12-18T11:45",
+   "at_utc": "2026-12-18T16:50:00Z",
+   "close": 293.47,
+   "level": 289.11,
+   "over": 1.51,
+   "vol": 1.89,
+   "last": 293.47,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-18T16:45:40Z",
+ "checked_at": "2026-12-18T16:50:18Z",
  "failed": []
 }
