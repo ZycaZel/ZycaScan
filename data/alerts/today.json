@@ -199,8 +199,75 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-18-APP-20d",
+   "s": "APP",
+   "type": "20d",
+   "n": "Applovin Corporation",
+   "set": [
+    "breakout_20d",
+    "bull_flag"
+   ],
+   "why": "2+ setups",
+   "bar": "9:40 AM",
+   "bar_end": "09:45",
+   "at": "2026-12-18T09:40",
+   "at_utc": "2026-12-18T14:45:00Z",
+   "close": 469.29,
+   "level": 463.0,
+   "over": 1.36,
+   "vol": 2.44,
+   "last": 469.29,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-18-LOAR-20d",
+   "s": "LOAR",
+   "type": "20d",
+   "n": "Loar Holdings Inc.",
+   "set": [
+    "bull_flag"
+   ],
+   "why": "bull flag",
+   "bar": "9:40 AM",
+   "bar_end": "09:45",
+   "at": "2026-12-18T09:40",
+   "at_utc": "2026-12-18T14:45:00Z",
+   "close": 78.36,
+   "level": 78.25,
+   "over": 0.14,
+   "vol": 10.45,
+   "last": 78.36,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-18-ANET-20d",
+   "s": "ANET",
+   "type": "20d",
+   "n": "Arista Networks, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "9:40 AM",
+   "bar_end": "09:45",
+   "at": "2026-12-18T09:40",
+   "at_utc": "2026-12-18T14:45:00Z",
+   "close": 225.59,
+   "level": 219.93,
+   "over": 2.57,
+   "vol": 1.64,
+   "last": 225.59,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-18T14:40:16Z",
+ "checked_at": "2026-12-18T14:45:18Z",
  "failed": []
 }
