@@ -678,8 +678,53 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-18-RF-orb",
+   "s": "RF",
+   "type": "orb",
+   "n": "Regions Financial Corporation",
+   "set": [
+    "oversold",
+    "oversold_bounce"
+   ],
+   "why": "2+ setups",
+   "bar": "10:55 AM",
+   "bar_end": "11:00",
+   "at": "2026-12-18T10:55",
+   "at_utc": "2026-12-18T16:00:00Z",
+   "close": 24.28,
+   "level": 24.23,
+   "over": 0.22,
+   "vol": 1.9,
+   "last": 24.28,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-18-TENB-20d",
+   "s": "TENB",
+   "type": "20d",
+   "n": "Tenable Holdings, Inc.",
+   "set": [
+    "bull_flag"
+   ],
+   "why": "bull flag",
+   "bar": "10:55 AM",
+   "bar_end": "11:00",
+   "at": "2026-12-18T10:55",
+   "at_utc": "2026-12-18T16:00:00Z",
+   "close": 58.6,
+   "level": 58.43,
+   "over": 0.3,
+   "vol": 4.64,
+   "last": 58.6,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-18T15:50:33Z",
+ "checked_at": "2026-12-18T16:00:22Z",
  "failed": []
 }
