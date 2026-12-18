@@ -1121,8 +1121,31 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-18-IBKR-20d",
+   "s": "IBKR",
+   "type": "20d",
+   "n": "Interactive Brokers Group, Inc.",
+   "set": [
+    "breakout_20d",
+    "reclaim_ma20"
+   ],
+   "why": "2+ setups",
+   "bar": "12:55 PM",
+   "bar_end": "13:00",
+   "at": "2026-12-18T12:55",
+   "at_utc": "2026-12-18T18:00:00Z",
+   "close": 81.92,
+   "level": 81.49,
+   "over": 0.52,
+   "vol": 4.82,
+   "last": 81.92,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-18T17:45:18Z",
+ "checked_at": "2026-12-18T18:00:22Z",
  "failed": []
 }
