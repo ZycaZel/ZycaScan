@@ -634,8 +634,52 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-18-LSCC-orb",
+   "s": "LSCC",
+   "type": "orb",
+   "n": "Lattice Semiconductor Corporation",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "your list",
+   "bar": "10:45 AM",
+   "bar_end": "10:50",
+   "at": "2026-12-18T10:45",
+   "at_utc": "2026-12-18T15:50:00Z",
+   "close": 188.19,
+   "level": 187.44,
+   "over": 0.4,
+   "vol": 1.53,
+   "last": 188.19,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-18-PENG-orb",
+   "s": "PENG",
+   "type": "orb",
+   "n": "Penguin Solutions, Inc.",
+   "set": [
+    "reclaim_ma20"
+   ],
+   "why": "your list",
+   "bar": "10:45 AM",
+   "bar_end": "10:50",
+   "at": "2026-12-18T10:45",
+   "at_utc": "2026-12-18T15:50:00Z",
+   "close": 42.94,
+   "level": 42.87,
+   "over": 0.17,
+   "vol": 1.53,
+   "last": 42.94,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-18T15:45:18Z",
+ "checked_at": "2026-12-18T15:50:33Z",
  "failed": []
 }
