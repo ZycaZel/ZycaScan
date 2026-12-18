@@ -1275,8 +1275,30 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-18-SPCX-20d",
+   "s": "SPCX",
+   "type": "20d",
+   "n": "Space Exploration Technologies Corp.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "3:50 PM",
+   "bar_end": "15:55",
+   "at": "2026-12-18T15:50",
+   "at_utc": "2026-12-18T20:55:00Z",
+   "close": 154.63,
+   "level": 152.71,
+   "over": 1.26,
+   "vol": 6.75,
+   "last": 154.63,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-18T20:45:18Z",
+ "checked_at": "2026-12-18T20:55:30Z",
  "failed": []
 }
