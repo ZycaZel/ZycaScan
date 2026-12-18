@@ -947,8 +947,52 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-18-ATI-20d",
+   "s": "ATI",
+   "type": "20d",
+   "n": "ATI Inc.",
+   "set": [
+    "bull_flag"
+   ],
+   "why": "bull flag",
+   "bar": "11:50 AM",
+   "bar_end": "11:55",
+   "at": "2026-12-18T11:50",
+   "at_utc": "2026-12-18T16:55:00Z",
+   "close": 212.75,
+   "level": 211.99,
+   "over": 0.36,
+   "vol": 1.59,
+   "last": 212.75,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-18-ALAB-20d",
+   "s": "ALAB",
+   "type": "20d",
+   "n": "Astera Labs, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "11:50 AM",
+   "bar_end": "11:55",
+   "at": "2026-12-18T11:50",
+   "at_utc": "2026-12-18T16:55:00Z",
+   "close": 241.79,
+   "level": 240.05,
+   "over": 0.72,
+   "vol": 2.65,
+   "last": 241.79,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-18T16:50:18Z",
+ "checked_at": "2026-12-18T16:55:16Z",
  "failed": []
 }
