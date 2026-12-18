@@ -441,8 +441,31 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-18-WRB-orb",
+   "s": "WRB",
+   "type": "orb",
+   "n": "W.R. Berkley Corporation",
+   "set": [
+    "oversold",
+    "oversold_bounce"
+   ],
+   "why": "2+ setups",
+   "bar": "9:45 AM",
+   "bar_end": "09:50",
+   "at": "2026-12-18T09:45",
+   "at_utc": "2026-12-18T14:50:00Z",
+   "close": 72.25,
+   "level": 72.08,
+   "over": 0.24,
+   "vol": 1.5,
+   "last": 72.21,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-18T14:55:18Z",
+ "checked_at": "2026-12-18T15:05:18Z",
  "failed": []
 }
