@@ -1231,8 +1231,30 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-18-ARM-20d",
+   "s": "ARM",
+   "type": "20d",
+   "n": "Arm Holdings plc",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "3:20 PM",
+   "bar_end": "15:25",
+   "at": "2026-12-18T15:20",
+   "at_utc": "2026-12-18T20:25:00Z",
+   "close": 193.96,
+   "level": 192.77,
+   "over": 0.61,
+   "vol": 1.6,
+   "last": 193.96,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-18T19:30:43Z",
+ "checked_at": "2026-12-18T20:25:19Z",
  "failed": []
 }
