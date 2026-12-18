@@ -769,8 +769,50 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-18-SILC-20d",
+   "s": "SILC",
+   "type": "20d",
+   "n": "Silicom Ltd",
+   "set": [],
+   "why": "your list",
+   "bar": "11:10 AM",
+   "bar_end": "11:15",
+   "at": "2026-12-18T11:10",
+   "at_utc": "2026-12-18T16:15:00Z",
+   "close": 51.47,
+   "level": 49.8,
+   "over": 3.36,
+   "vol": 1.64,
+   "last": 51.47,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-18-CHTR-20d",
+   "s": "CHTR",
+   "type": "20d",
+   "n": "Charter Communications, Inc.",
+   "set": [
+    "bull_flag"
+   ],
+   "why": "bull flag",
+   "bar": "11:10 AM",
+   "bar_end": "11:15",
+   "at": "2026-12-18T11:10",
+   "at_utc": "2026-12-18T16:15:00Z",
+   "close": 185.73,
+   "level": 184.39,
+   "over": 0.73,
+   "vol": 2.47,
+   "last": 185.73,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-18T16:05:19Z",
+ "checked_at": "2026-12-18T16:15:17Z",
  "failed": []
 }
