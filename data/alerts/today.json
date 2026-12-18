@@ -1253,8 +1253,30 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-18-FTAI-20d",
+   "s": "FTAI",
+   "type": "20d",
+   "n": "FTAI Aviation Ltd.",
+   "set": [
+    "bull_flag"
+   ],
+   "why": "bull flag",
+   "bar": "3:40 PM",
+   "bar_end": "15:45",
+   "at": "2026-12-18T15:40",
+   "at_utc": "2026-12-18T20:45:00Z",
+   "close": 191.18,
+   "level": 190.94,
+   "over": 0.13,
+   "vol": 2.0,
+   "last": 191.18,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-18T20:25:19Z",
+ "checked_at": "2026-12-18T20:45:18Z",
  "failed": []
 }
