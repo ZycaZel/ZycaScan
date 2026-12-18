@@ -1057,8 +1057,50 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-18-NVDA-orb",
+   "s": "NVDA",
+   "type": "orb",
+   "n": "NVIDIA Corporation",
+   "set": [],
+   "why": "your list",
+   "bar": "12:35 PM",
+   "bar_end": "12:40",
+   "at": "2026-12-18T12:35",
+   "at_utc": "2026-12-18T17:40:00Z",
+   "close": 139.63,
+   "level": 137.69,
+   "over": 1.41,
+   "vol": 87.82,
+   "last": 139.63,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-18-CBRS-20d",
+   "s": "CBRS",
+   "type": "20d",
+   "n": "Cerebras Systems Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "12:35 PM",
+   "bar_end": "12:40",
+   "at": "2026-12-18T12:35",
+   "at_utc": "2026-12-18T17:40:00Z",
+   "close": 144.66,
+   "level": 142.04,
+   "over": 1.84,
+   "vol": 2.14,
+   "last": 144.66,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-18T17:30:19Z",
+ "checked_at": "2026-12-18T17:40:19Z",
  "failed": []
 }
