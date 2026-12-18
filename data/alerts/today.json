@@ -856,8 +856,54 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-18-HIG-orb",
+   "s": "HIG",
+   "type": "orb",
+   "n": "The Hartford Insurance Group, Inc.",
+   "set": [
+    "oversold",
+    "oversold_bounce"
+   ],
+   "why": "2+ setups",
+   "bar": "11:35 AM",
+   "bar_end": "11:40",
+   "at": "2026-12-18T11:35",
+   "at_utc": "2026-12-18T16:40:00Z",
+   "close": 125.83,
+   "level": 125.56,
+   "over": 0.22,
+   "vol": 1.93,
+   "last": 125.83,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-18-ZION-orb",
+   "s": "ZION",
+   "type": "orb",
+   "n": "Zions Bancorporation N.A.",
+   "set": [
+    "oversold",
+    "oversold_bounce"
+   ],
+   "why": "2+ setups",
+   "bar": "11:35 AM",
+   "bar_end": "11:40",
+   "at": "2026-12-18T11:35",
+   "at_utc": "2026-12-18T16:40:00Z",
+   "close": 56.0,
+   "level": 55.85,
+   "over": 0.27,
+   "vol": 2.19,
+   "last": 56.0,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-18T16:30:38Z",
+ "checked_at": "2026-12-18T16:40:19Z",
  "failed": []
 }
