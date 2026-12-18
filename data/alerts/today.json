@@ -1164,8 +1164,31 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-18-HSBC-orb",
+   "s": "HSBC",
+   "type": "orb",
+   "n": "HSBC Holdings, plc.",
+   "set": [
+    "oversold",
+    "oversold_bounce"
+   ],
+   "why": "2+ setups",
+   "bar": "1:25 PM",
+   "bar_end": "13:30",
+   "at": "2026-12-18T13:25",
+   "at_utc": "2026-12-18T18:30:00Z",
+   "close": 76.5,
+   "level": 76.25,
+   "over": 0.32,
+   "vol": 1.55,
+   "last": 76.5,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-18T18:15:19Z",
+ "checked_at": "2026-12-18T18:30:17Z",
  "failed": []
 }
