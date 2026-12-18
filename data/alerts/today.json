@@ -588,8 +588,54 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-18-TEM-20d",
+   "s": "TEM",
+   "type": "20d",
+   "n": "Tempus AI, Inc.",
+   "set": [
+    "breakout_20d",
+    "reclaim_ma20"
+   ],
+   "why": "2+ setups",
+   "bar": "10:40 AM",
+   "bar_end": "10:45",
+   "at": "2026-12-18T10:40",
+   "at_utc": "2026-12-18T15:45:00Z",
+   "close": 67.82,
+   "level": 67.0,
+   "over": 1.22,
+   "vol": 2.94,
+   "last": 67.82,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-18-TEM-orb",
+   "s": "TEM",
+   "type": "orb",
+   "n": "Tempus AI, Inc.",
+   "set": [
+    "breakout_20d",
+    "reclaim_ma20"
+   ],
+   "why": "2+ setups",
+   "bar": "10:40 AM",
+   "bar_end": "10:45",
+   "at": "2026-12-18T10:40",
+   "at_utc": "2026-12-18T15:45:00Z",
+   "close": 67.82,
+   "level": 66.97,
+   "over": 1.27,
+   "vol": 2.94,
+   "last": 67.82,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-18T15:40:18Z",
+ "checked_at": "2026-12-18T15:45:18Z",
  "failed": []
 }
