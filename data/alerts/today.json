@@ -1099,8 +1099,30 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-18-META-20d",
+   "s": "META",
+   "type": "20d",
+   "n": "Meta Platforms, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "12:40 PM",
+   "bar_end": "12:45",
+   "at": "2026-12-18T12:40",
+   "at_utc": "2026-12-18T17:45:00Z",
+   "close": 714.02,
+   "level": 712.32,
+   "over": 0.24,
+   "vol": 1.58,
+   "last": 714.02,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-18T17:40:19Z",
+ "checked_at": "2026-12-18T17:45:18Z",
  "failed": []
 }
