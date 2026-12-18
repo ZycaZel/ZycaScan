@@ -811,8 +811,31 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-18-MTB-orb",
+   "s": "MTB",
+   "type": "orb",
+   "n": "M&T Bank Corporation",
+   "set": [
+    "oversold",
+    "oversold_bounce"
+   ],
+   "why": "2+ setups",
+   "bar": "11:00 AM",
+   "bar_end": "11:05",
+   "at": "2026-12-18T11:00",
+   "at_utc": "2026-12-18T16:05:00Z",
+   "close": 190.63,
+   "level": 190.27,
+   "over": 0.19,
+   "vol": 65.7,
+   "last": 190.45,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-18T16:15:17Z",
+ "checked_at": "2026-12-18T16:20:19Z",
  "failed": []
 }
