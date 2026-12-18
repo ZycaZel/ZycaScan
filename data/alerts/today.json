@@ -566,8 +566,30 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-18-CEG-20d",
+   "s": "CEG",
+   "type": "20d",
+   "n": "Constellation Energy Corporation",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "10:35 AM",
+   "bar_end": "10:40",
+   "at": "2026-12-18T10:35",
+   "at_utc": "2026-12-18T15:40:00Z",
+   "close": 272.0,
+   "level": 271.5,
+   "over": 0.18,
+   "vol": 2.06,
+   "last": 272.0,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-18T15:25:22Z",
+ "checked_at": "2026-12-18T15:40:18Z",
  "failed": []
 }
