@@ -991,8 +991,51 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-18-SILC-orb",
+   "s": "SILC",
+   "type": "orb",
+   "n": "Silicom Ltd",
+   "set": [],
+   "why": "your list",
+   "bar": "11:55 AM",
+   "bar_end": "12:00",
+   "at": "2026-12-18T11:55",
+   "at_utc": "2026-12-18T17:00:00Z",
+   "close": 52.62,
+   "level": 52.01,
+   "over": 1.17,
+   "vol": 9.85,
+   "last": 52.62,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-18-PLD-20d",
+   "s": "PLD",
+   "type": "20d",
+   "n": "Prologis, Inc.",
+   "set": [
+    "breakout_20d",
+    "reclaim_ma20"
+   ],
+   "why": "2+ setups",
+   "bar": "11:55 AM",
+   "bar_end": "12:00",
+   "at": "2026-12-18T11:55",
+   "at_utc": "2026-12-18T17:00:00Z",
+   "close": 130.64,
+   "level": 130.48,
+   "over": 0.12,
+   "vol": 1.53,
+   "last": 130.64,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-18T16:55:16Z",
+ "checked_at": "2026-12-18T17:00:21Z",
  "failed": []
 }
