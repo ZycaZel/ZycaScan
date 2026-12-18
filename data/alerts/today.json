@@ -377,8 +377,72 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-18-ATEN-orb",
+   "s": "ATEN",
+   "type": "orb",
+   "n": "A10 Networks, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "your list",
+   "bar": "9:50 AM",
+   "bar_end": "09:55",
+   "at": "2026-12-18T09:50",
+   "at_utc": "2026-12-18T14:55:00Z",
+   "close": 43.08,
+   "level": 42.88,
+   "over": 0.48,
+   "vol": 2.27,
+   "last": 43.08,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-18-FPS-orb",
+   "s": "FPS",
+   "type": "orb",
+   "n": "Forgent Power Solutions, Inc.",
+   "set": [],
+   "why": "your list",
+   "bar": "9:50 AM",
+   "bar_end": "09:55",
+   "at": "2026-12-18T09:50",
+   "at_utc": "2026-12-18T14:55:00Z",
+   "close": 24.12,
+   "level": 23.92,
+   "over": 0.84,
+   "vol": 1.75,
+   "last": 24.12,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-18-LSCC-20d",
+   "s": "LSCC",
+   "type": "20d",
+   "n": "Lattice Semiconductor Corporation",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "your list",
+   "bar": "9:50 AM",
+   "bar_end": "09:55",
+   "at": "2026-12-18T09:50",
+   "at_utc": "2026-12-18T14:55:00Z",
+   "close": 186.7,
+   "level": 184.95,
+   "over": 0.95,
+   "vol": 1.71,
+   "last": 186.7,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-18T14:50:19Z",
+ "checked_at": "2026-12-18T14:55:18Z",
  "failed": []
 }
