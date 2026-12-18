@@ -723,8 +723,54 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-18-PLD-orb",
+   "s": "PLD",
+   "type": "orb",
+   "n": "Prologis, Inc.",
+   "set": [
+    "breakout_20d",
+    "reclaim_ma20"
+   ],
+   "why": "2+ setups",
+   "bar": "11:00 AM",
+   "bar_end": "11:05",
+   "at": "2026-12-18T11:00",
+   "at_utc": "2026-12-18T16:05:00Z",
+   "close": 130.29,
+   "level": 129.62,
+   "over": 0.52,
+   "vol": 1.69,
+   "last": 130.29,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-18-IBKR-orb",
+   "s": "IBKR",
+   "type": "orb",
+   "n": "Interactive Brokers Group, Inc.",
+   "set": [
+    "breakout_20d",
+    "reclaim_ma20"
+   ],
+   "why": "2+ setups",
+   "bar": "11:00 AM",
+   "bar_end": "11:05",
+   "at": "2026-12-18T11:00",
+   "at_utc": "2026-12-18T16:05:00Z",
+   "close": 81.49,
+   "level": 81.29,
+   "over": 0.25,
+   "vol": 1.65,
+   "last": 81.49,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-18T16:00:22Z",
+ "checked_at": "2026-12-18T16:05:19Z",
  "failed": []
 }
