@@ -133,8 +133,74 @@
    "gap": true,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-18-ADTN-20d",
+   "s": "ADTN",
+   "type": "20d",
+   "n": "ADTRAN Holdings, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "your list",
+   "bar": "9:35 AM",
+   "bar_end": "09:40",
+   "at": "2026-12-18T09:35",
+   "at_utc": "2026-12-18T14:40:00Z",
+   "close": 6.9,
+   "level": 6.76,
+   "over": 2.07,
+   "vol": 1.77,
+   "last": 6.9,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-18-QMCO-20d",
+   "s": "QMCO",
+   "type": "20d",
+   "n": "Quantum Corporation",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "your list",
+   "bar": "9:35 AM",
+   "bar_end": "09:40",
+   "at": "2026-12-18T09:35",
+   "at_utc": "2026-12-18T14:40:00Z",
+   "close": 19.15,
+   "level": 18.82,
+   "over": 1.74,
+   "vol": 2.36,
+   "last": 19.15,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-18-AKAM-20d",
+   "s": "AKAM",
+   "type": "20d",
+   "n": "Akamai Technologies, Inc.",
+   "set": [
+    "bull_flag"
+   ],
+   "why": "bull flag",
+   "bar": "9:35 AM",
+   "bar_end": "09:40",
+   "at": "2026-12-18T09:35",
+   "at_utc": "2026-12-18T14:40:00Z",
+   "close": 115.88,
+   "level": 114.84,
+   "over": 0.9,
+   "vol": 1.55,
+   "last": 115.88,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-18T14:35:19Z",
+ "checked_at": "2026-12-18T14:40:16Z",
  "failed": []
 }
