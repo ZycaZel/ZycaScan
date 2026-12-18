@@ -834,8 +834,30 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-18-GRND-20d",
+   "s": "GRND",
+   "type": "20d",
+   "n": "Grindr Inc.",
+   "set": [
+    "bull_flag"
+   ],
+   "why": "bull flag",
+   "bar": "11:25 AM",
+   "bar_end": "11:30",
+   "at": "2026-12-18T11:25",
+   "at_utc": "2026-12-18T16:30:00Z",
+   "close": 18.21,
+   "level": 18.14,
+   "over": 0.39,
+   "vol": 4.47,
+   "last": 18.21,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-18T16:20:19Z",
+ "checked_at": "2026-12-18T16:30:38Z",
  "failed": []
 }
