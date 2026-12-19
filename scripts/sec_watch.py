@@ -115,11 +115,19 @@ def get_text(url, agent):
     raise RuntimeError("SEC kept refusing %s" % url)
 
 
+def norm(s):
+    return "".join(ch for ch in s.lower() if ch.isalnum())
+
+
 def parse_form4(xml):
     """Open-market purchases (code P) and sales (code S) from a Form 4 XML document."""
     root = ET.fromstring(xml)
     v = lambda el, path: (el.findtext(path) or "").strip()
     owner = v(root, "reportingOwner/reportingOwnerId/rptOwnerName")
+    try:
+        issuer = int(v(root, "issuer/issuerCik") or 0) or None   # the company whose shares were traded
+    except ValueError:
+        issuer = None
     rel = root.find("reportingOwner/reportingOwnerRelationship")
     role = []
     if rel is not None:
@@ -142,7 +150,7 @@ def parse_form4(xml):
         except ValueError:
             continue
         out.append({"date": v(tx, "transactionDate/value")[:10], "code": code, "shares": sh, "price": px,
-                    "value": round(sh * px), "owner": owner.title(), "role": ", ".join(role) or "Insider", "planned": planned})
+                    "value": round(sh * px), "owner": owner.title(), "role": ", ".join(role) or "Insider", "planned": planned, "issuer": issuer})
     return out
 
 
@@ -211,13 +219,16 @@ def main():
                     try:
                         cache[acc] = parse_form4(get_text("https://www.sec.gov/Archives/edgar/data/%d/%s/%s" % (c, acc.replace("-", ""), doc_path), agent))
                         if old:
-                            new_buys.extend(dict(x, sym=sym) for x in cache[acc] if x["code"] == "P")
+                            new_buys.extend(dict(x, sym=sym) for x in cache[acc] if x["code"] == "P" and x.get("issuer") in (None, c))
                     except Exception as e:  # noqa: BLE001
                         log("%s Form 4 %s: %s" % (sym, acc, e))
                         cache[acc] = []
                     read += 1
                     time.sleep(0.13)
-                trades.extend(cache.get(acc, []))
+                # a company's filing list also holds Form 4s it files as an owner of OTHER companies
+                # (Berkshire buying another stock): keep only trades in this company's own shares
+                own = norm(doc.get("name") or "")[:12]
+                trades.extend(x for x in cache.get(acc, []) if (x.get("issuer") == c) or (x.get("issuer") is None and not (own and norm(x.get("owner", "")).startswith(own))))
                 continue
             if d < since:
                 if d < ins_since:
