@@ -10,16 +10,24 @@ AAPL
 # --- synced from Research Deck stances (bull, watch); edit above this line ---
 ADTN
 ATEN
+BB
+CPER
 CRDO
+DGXX
+FBLG
 FFIV
 FPS
 IAM
+KODK
 LAES
 LSCC
 NAUT
+NU
 NUAI
+P
 PENG
 QMCO
 SILC
+TLN
 VELO
 VICR

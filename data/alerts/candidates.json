@@ -1,31 +1,27 @@
 {
- "as_of": "2026-12-18",
- "generated_at": "2026-12-18T21:49:09Z",
+ "as_of": "2026-12-21",
+ "generated_at": "2026-12-21T21:49:37Z",
  "lookback": 20,
  "levels": [
   {
    "s": "TSLA",
    "n": "Tesla, Inc.",
-   "set": [
-    "reclaim_ma20"
-   ],
+   "set": [],
    "why": "your list",
    "level": 430.5,
    "level_day": "2026-12-03",
-   "close": 393.33,
-   "dist": 9.45
+   "close": 391.54,
+   "dist": 9.95
   },
   {
    "s": "NVDA",
    "n": "NVIDIA Corporation",
-   "set": [
-    "reclaim_ma20"
-   ],
+   "set": [],
    "why": "your list",
    "level": 171.5,
    "level_day": "2026-11-23",
-   "close": 141.22,
-   "dist": 21.44
+   "close": 141.44,
+   "dist": 21.25
   },
   {
    "s": "AAPL",
@@ -34,8 +30,8 @@
    "why": "your list",
    "level": 359.5,
    "level_day": "2026-11-27",
-   "close": 337.76,
-   "dist": 6.44
+   "close": 342.01,
+   "dist": 5.11
   },
   {
    "s": "ADTN",
@@ -44,10 +40,10 @@
     "breakout_20d"
    ],
    "why": "your list",
-   "level": 7.17,
-   "level_day": "2026-12-18",
-   "close": 6.77,
-   "dist": 5.86
+   "level": 7.28,
+   "level_day": "2026-12-21",
+   "close": 7.25,
+   "dist": 0.48
   },
   {
    "s": "ATEN",
@@ -56,10 +52,32 @@
     "breakout_20d"
    ],
    "why": "your list",
-   "level": 44.72,
+   "level": 45.8,
+   "level_day": "2026-12-21",
+   "close": 45.69,
+   "dist": 0.24
+  },
+  {
+   "s": "BB",
+   "n": "BlackBerry Limited",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "your list",
+   "level": 13.62,
    "level_day": "2026-12-18",
-   "close": 44.19,
-   "dist": 1.21
+   "close": 13.39,
+   "dist": 1.72
+  },
+  {
+   "s": "CPER",
+   "n": "",
+   "set": [],
+   "why": "your list",
+   "level": 34.85,
+   "level_day": "2026-11-23",
+   "close": 32.64,
+   "dist": 6.77
   },
   {
    "s": "CRDO",
@@ -68,20 +86,38 @@
    "why": "your list",
    "level": 127.5,
    "level_day": "2026-12-01",
-   "close": 102.41,
-   "dist": 24.5
+   "close": 100.83,
+   "dist": 26.45
+  },
+  {
+   "s": "DGXX",
+   "n": "Digi Power X Inc. - Common",
+   "set": [],
+   "why": "your list",
+   "level": 2.62,
+   "level_day": "2026-12-03",
+   "close": 2.16,
+   "dist": 21.3
+  },
+  {
+   "s": "FBLG",
+   "n": "FibroBiologics, Inc.",
+   "set": [],
+   "why": "your list",
+   "level": 0.86,
+   "level_day": "2026-11-25",
+   "close": 0.04,
+   "dist": 2026.55
   },
   {
    "s": "FFIV",
    "n": "F5, Inc.",
-   "set": [
-    "breakout_20d"
-   ],
+   "set": [],
    "why": "your list",
    "level": 478.25,
    "level_day": "2026-12-18",
-   "close": 453.9,
-   "dist": 5.36
+   "close": 453.54,
+   "dist": 5.45
   },
   {
    "s": "FPS",
@@ -90,22 +126,30 @@
     "breakout_20d"
    ],
    "why": "your list",
-   "level": 24.63,
-   "level_day": "2026-12-03",
-   "close": 24.56,
-   "dist": 0.29
+   "level": 25.66,
+   "level_day": "2026-12-21",
+   "close": 25.54,
+   "dist": 0.47
   },
   {
    "s": "IAM",
    "n": "Iambic Therapeutics, Inc.",
-   "set": [
-    "breakout_20d"
-   ],
+   "set": [],
    "why": "your list",
-   "level": 25.91,
-   "level_day": "2026-12-18",
-   "close": 24.58,
-   "dist": 5.41
+   "level": 26.46,
+   "level_day": "2026-12-21",
+   "close": 23.56,
+   "dist": 12.31
+  },
+  {
+   "s": "KODK",
+   "n": "Eastman Kodak Company Common New",
+   "set": [],
+   "why": "your list",
+   "level": 10.87,
+   "level_day": "2026-12-21",
+   "close": 10.2,
+   "dist": 6.57
   },
   {
    "s": "LAES",
@@ -114,8 +158,8 @@
    "why": "your list",
    "level": 4.65,
    "level_day": "2026-12-15",
-   "close": 3.26,
-   "dist": 42.64
+   "close": 2.95,
+   "dist": 57.63
   },
   {
    "s": "LSCC",
@@ -124,20 +168,30 @@
     "breakout_20d"
    ],
    "why": "your list",
-   "level": 190.11,
-   "level_day": "2026-12-18",
-   "close": 185.09,
-   "dist": 2.71
+   "level": 190.79,
+   "level_day": "2026-12-21",
+   "close": 190.08,
+   "dist": 0.37
   },
   {
    "s": "NAUT",
    "n": "Nautilus Biotechnology, Inc.",
    "set": [],
    "why": "your list",
-   "level": 2.74,
-   "level_day": "2026-12-18",
-   "close": 2.66,
-   "dist": 3.08
+   "level": 2.95,
+   "level_day": "2026-12-21",
+   "close": 2.68,
+   "dist": 10.07
+  },
+  {
+   "s": "NU",
+   "n": "Nu Holdings Ltd.",
+   "set": [],
+   "why": "your list",
+   "level": 13.52,
+   "level_day": "2026-11-27",
+   "close": 12.87,
+   "dist": 5.01
   },
   {
    "s": "NUAI",
@@ -146,8 +200,20 @@
    "why": "your list",
    "level": 5.99,
    "level_day": "2026-12-07",
-   "close": 5.51,
-   "dist": 8.71
+   "close": 5.0,
+   "dist": 19.8
+  },
+  {
+   "s": "P",
+   "n": "Everpure, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "your list",
+   "level": 137.94,
+   "level_day": "2026-12-21",
+   "close": 137.17,
+   "dist": 0.56
   },
   {
    "s": "PENG",
@@ -156,8 +222,8 @@
    "why": "your list",
    "level": 47.65,
    "level_day": "2026-12-03",
-   "close": 43.42,
-   "dist": 9.74
+   "close": 42.0,
+   "dist": 13.45
   },
   {
    "s": "QMCO",
@@ -166,10 +232,10 @@
     "breakout_20d"
    ],
    "why": "your list",
-   "level": 19.68,
-   "level_day": "2026-12-18",
-   "close": 19.1,
-   "dist": 3.04
+   "level": 20.48,
+   "level_day": "2026-12-21",
+   "close": 20.37,
+   "dist": 0.54
   },
   {
    "s": "SILC",
@@ -178,8 +244,20 @@
    "why": "your list",
    "level": 53.99,
    "level_day": "2026-12-18",
-   "close": 53.28,
-   "dist": 1.33
+   "close": 51.15,
+   "dist": 5.55
+  },
+  {
+   "s": "TLN",
+   "n": "Talen Energy Corporation",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "your list",
+   "level": 423.33,
+   "level_day": "2026-12-21",
+   "close": 422.12,
+   "dist": 0.29
   },
   {
    "s": "VELO",
@@ -188,8 +266,8 @@
    "why": "your list",
    "level": 3.91,
    "level_day": "2026-12-01",
-   "close": 2.72,
-   "dist": 43.93
+   "close": 2.68,
+   "dist": 46.08
   },
   {
    "s": "VICR",
@@ -198,60 +276,21 @@
    "why": "your list",
    "level": 163.78,
    "level_day": "2026-12-03",
-   "close": 145.01,
-   "dist": 12.94
+   "close": 140.42,
+   "dist": 16.64
   },
   {
-   "s": "CVNA",
-   "n": "Carvana Co.",
+   "s": "SHOP",
+   "n": "Shopify Inc.",
    "set": [
     "breakout_20d",
     "bull_flag"
    ],
    "why": "2+ setups",
-   "level": 80.74,
-   "level_day": "2026-12-18",
-   "close": 79.66,
-   "dist": 1.36
-  },
-  {
-   "s": "DRI",
-   "n": "Darden Restaurants, Inc.",
-   "set": [
-    "breakout_20d",
-    "reclaim_ma20"
-   ],
-   "why": "2+ setups",
-   "level": 250.53,
-   "level_day": "2026-12-18",
-   "close": 245.37,
-   "dist": 2.1
-  },
-  {
-   "s": "RBLX",
-   "n": "Roblox Corporation",
-   "set": [
-    "breakout_20d",
-    "bull_flag"
-   ],
-   "why": "2+ setups",
-   "level": 74.37,
-   "level_day": "2026-12-14",
-   "close": 71.85,
-   "dist": 3.51
-  },
-  {
-   "s": "OTIS",
-   "n": "Otis Worldwide Corporation",
-   "set": [
-    "oversold",
-    "oversold_bounce"
-   ],
-   "why": "2+ setups",
-   "level": 80.6,
-   "level_day": "2026-12-04",
-   "close": 68.69,
-   "dist": 17.34
+   "level": 174.18,
+   "level_day": "2026-12-21",
+   "close": 173.65,
+   "dist": 0.31
   },
   {
    "s": "LYB",
@@ -261,75 +300,10 @@
     "oversold_bounce"
    ],
    "why": "2+ setups",
-   "level": 58.85,
-   "level_day": "2026-11-20",
-   "close": 46.99,
-   "dist": 25.24
-  },
-  {
-   "s": "ATI",
-   "n": "ATI Inc.",
-   "set": [
-    "breakout_20d",
-    "bull_flag"
-   ],
-   "why": "2+ setups",
-   "level": 213.15,
-   "level_day": "2026-12-18",
-   "close": 212.02,
-   "dist": 0.53
-  },
-  {
-   "s": "HIG",
-   "n": "The Hartford Insurance Group, Inc.",
-   "set": [
-    "oversold",
-    "oversold_bounce"
-   ],
-   "why": "2+ setups",
-   "level": 140.74,
-   "level_day": "2026-11-25",
-   "close": 124.31,
-   "dist": 13.22
-  },
-  {
-   "s": "MTB",
-   "n": "M&T Bank Corporation",
-   "set": [
-    "oversold",
-    "oversold_bounce"
-   ],
-   "why": "2+ setups",
-   "level": 218.18,
-   "level_day": "2026-11-27",
-   "close": 188.84,
-   "dist": 15.54
-  },
-  {
-   "s": "PATH",
-   "n": "UiPath, Inc.",
-   "set": [
-    "oversold",
-    "oversold_bounce"
-   ],
-   "why": "2+ setups",
-   "level": 12.97,
-   "level_day": "2026-11-27",
-   "close": 9.12,
-   "dist": 42.16
-  },
-  {
-   "s": "JXN",
-   "n": "Jackson Financial Inc.",
-   "set": [
-    "oversold",
-    "oversold_bounce"
-   ],
-   "why": "2+ setups",
-   "level": 135.67,
-   "level_day": "2026-12-02",
-   "close": 108.21,
-   "dist": 25.38
+   "level": 58.47,
+   "level_day": "2026-11-30",
+   "close": 47.3,
+   "dist": 23.62
   },
   {
    "s": "EMBJ",
@@ -341,151 +315,86 @@
    "why": "2+ setups",
    "level": 20.47,
    "level_day": "2026-12-09",
-   "close": 19.51,
-   "dist": 4.92
+   "close": 19.72,
+   "dist": 3.8
   },
   {
-   "s": "RH",
-   "n": "RH",
+   "s": "FHB",
+   "n": "First Hawaiian, Inc.",
    "set": [
     "oversold",
     "oversold_bounce"
    ],
    "why": "2+ setups",
-   "level": 115.41,
+   "level": 23.6,
    "level_day": "2026-11-27",
-   "close": 60.92,
-   "dist": 89.45
+   "close": 21.09,
+   "dist": 11.9
   },
   {
-   "s": "SGRY",
-   "n": "Surgery Partners, Inc.",
+   "s": "DLB",
+   "n": "Dolby Laboratories",
+   "set": [
+    "oversold",
+    "oversold_bounce"
+   ],
+   "why": "2+ setups",
+   "level": 58.71,
+   "level_day": "2026-11-30",
+   "close": 51.47,
+   "dist": 14.07
+  },
+  {
+   "s": "GTX",
+   "n": "Garrett Motion Inc.",
    "set": [
     "breakout_20d",
     "reclaim_ma20"
    ],
    "why": "2+ setups",
-   "level": 27.27,
-   "level_day": "2026-12-18",
-   "close": 27.09,
-   "dist": 0.66
+   "level": 22.85,
+   "level_day": "2026-12-21",
+   "close": 22.8,
+   "dist": 0.22
   },
   {
-   "s": "COLB",
-   "n": "Columbia Banking System, Inc.",
+   "s": "EBC",
+   "n": "Eastern Bankshares, Inc.",
    "set": [
     "oversold",
     "oversold_bounce"
    ],
    "why": "2+ setups",
-   "level": 29.61,
-   "level_day": "2026-11-25",
-   "close": 25.51,
-   "dist": 16.07
-  },
-  {
-   "s": "PB",
-   "n": "Prosperity Bancshares, Inc.",
-   "set": [
-    "oversold",
-    "oversold_bounce"
-   ],
-   "why": "2+ setups",
-   "level": 72.0,
-   "level_day": "2026-11-24",
-   "close": 61.9,
-   "dist": 16.32
-  },
-  {
-   "s": "FNB",
-   "n": "F.N.B. Corporation",
-   "set": [
-    "oversold",
-    "oversold_bounce"
-   ],
-   "why": "2+ setups",
-   "level": 17.53,
+   "level": 22.36,
    "level_day": "2026-11-27",
-   "close": 15.03,
-   "dist": 16.63
+   "close": 18.47,
+   "dist": 21.06
   },
   {
-   "s": "NFG",
-   "n": "National Fuel Gas Company",
-   "set": [
-    "oversold",
-    "oversold_bounce"
-   ],
-   "why": "2+ setups",
-   "level": 76.84,
-   "level_day": "2026-11-27",
-   "close": 67.84,
-   "dist": 13.27
-  },
-  {
-   "s": "MRP",
-   "n": "Millrose Properties, Inc.",
-   "set": [
-    "oversold",
-    "oversold_bounce"
-   ],
-   "why": "2+ setups",
-   "level": 26.37,
-   "level_day": "2026-11-27",
-   "close": 22.26,
-   "dist": 18.46
-  },
-  {
-   "s": "BPOP",
-   "n": "Popular, Inc.",
-   "set": [
-    "oversold",
-    "oversold_bounce"
-   ],
-   "why": "2+ setups",
-   "level": 150.22,
-   "level_day": "2026-11-20",
-   "close": 129.96,
-   "dist": 15.59
-  },
-  {
-   "s": "CVI",
-   "n": "CVR Energy Inc.",
-   "set": [
-    "oversold",
-    "oversold_bounce"
-   ],
-   "why": "2+ setups",
-   "level": 34.49,
-   "level_day": "2026-11-23",
-   "close": 25.79,
-   "dist": 33.73
-  },
-  {
-   "s": "SSB",
-   "n": "SouthState Bank Corporation",
-   "set": [
-    "oversold",
-    "oversold_bounce"
-   ],
-   "why": "2+ setups",
-   "level": 104.62,
-   "level_day": "2026-11-27",
-   "close": 86.72,
-   "dist": 20.64
-  },
-  {
-   "s": "IRTC",
-   "n": "iRhythm Holdings, Inc.",
+   "s": "VOD",
+   "n": "Vodafone Group Plc",
    "set": [
     "breakout_20d",
     "bull_flag"
    ],
    "why": "2+ setups",
-   "level": 120.0,
-   "level_day": "2026-12-15",
-   "close": 117.74,
-   "dist": 1.92
+   "level": 16.07,
+   "level_day": "2026-12-21",
+   "close": 16.07,
+   "dist": 0.0
+  },
+  {
+   "s": "AAP",
+   "n": "Advance Auto Parts Inc.",
+   "set": [
+    "oversold",
+    "oversold_bounce"
+   ],
+   "why": "2+ setups",
+   "level": 46.8,
+   "level_day": "2026-11-24",
+   "close": 35.65,
+   "dist": 31.28
   },
   {
    "s": "OZK",
@@ -497,112 +406,34 @@
    "why": "2+ setups",
    "level": 49.69,
    "level_day": "2026-11-27",
-   "close": 43.08,
-   "dist": 15.34
-  },
-  {
-   "s": "HOMB",
-   "n": "Home BancShares, Inc.",
-   "set": [
-    "oversold",
-    "oversold_bounce"
-   ],
-   "why": "2+ setups",
-   "level": 29.16,
-   "level_day": "2026-11-30",
-   "close": 25.46,
-   "dist": 14.53
-  },
-  {
-   "s": "AUB",
-   "n": "Atlantic Union Bankshares Corporation",
-   "set": [
-    "oversold",
-    "oversold_bounce"
-   ],
-   "why": "2+ setups",
-   "level": 38.0,
-   "level_day": "2026-11-27",
-   "close": 32.09,
-   "dist": 18.42
-  },
-  {
-   "s": "CRC",
-   "n": "California Resources Corporation",
-   "set": [
-    "oversold",
-    "oversold_bounce"
-   ],
-   "why": "2+ setups",
-   "level": 47.28,
-   "level_day": "2026-12-02",
-   "close": 39.06,
-   "dist": 21.04
-  },
-  {
-   "s": "MC",
-   "n": "Moelis & Company",
-   "set": [
-    "oversold",
-    "oversold_bounce"
-   ],
-   "why": "2+ setups",
-   "level": 54.43,
-   "level_day": "2026-11-30",
-   "close": 45.55,
-   "dist": 19.5
-  },
-  {
-   "s": "FBP",
-   "n": "First BanCorp. New",
-   "set": [
-    "oversold",
-    "oversold_bounce"
-   ],
-   "why": "2+ setups",
-   "level": 24.64,
-   "level_day": "2026-11-20",
-   "close": 21.47,
+   "close": 43.3,
    "dist": 14.76
   },
   {
-   "s": "FFIN",
-   "n": "First Financial Bankshares, Inc.",
+   "s": "PRGS",
+   "n": "Progress Software Corporation",
    "set": [
     "oversold",
     "oversold_bounce"
    ],
    "why": "2+ setups",
-   "level": 29.87,
-   "level_day": "2026-11-20",
-   "close": 25.23,
-   "dist": 18.39
-  },
-  {
-   "s": "UCB",
-   "n": "United Community Banks, Inc.",
-   "set": [
-    "oversold",
-    "oversold_bounce"
-   ],
-   "why": "2+ setups",
-   "level": 36.48,
+   "level": 44.21,
    "level_day": "2026-11-27",
-   "close": 29.95,
-   "dist": 21.8
+   "close": 29.52,
+   "dist": 49.76
   },
   {
-   "s": "FIBK",
-   "n": "First Interstate BancSystem, Inc.",
+   "s": "WGO",
+   "n": "Winnebago Industries, Inc.",
    "set": [
     "oversold",
     "oversold_bounce"
    ],
    "why": "2+ setups",
-   "level": 36.96,
-   "level_day": "2026-11-30",
-   "close": 31.12,
-   "dist": 18.77
+   "level": 33.06,
+   "level_day": "2026-11-27",
+   "close": 22.61,
+   "dist": 46.22
   },
   {
    "s": "SFNC",
@@ -614,47 +445,8 @@
    "why": "2+ setups",
    "level": 22.48,
    "level_day": "2026-11-23",
-   "close": 17.73,
-   "dist": 26.79
-  },
-  {
-   "s": "CATY",
-   "n": "Cathay General Bancorp",
-   "set": [
-    "oversold",
-    "oversold_bounce"
-   ],
-   "why": "2+ setups",
-   "level": 64.24,
-   "level_day": "2026-11-27",
-   "close": 53.96,
-   "dist": 19.05
-  },
-  {
-   "s": "WSFS",
-   "n": "WSFS Financial Corporation",
-   "set": [
-    "oversold",
-    "oversold_bounce"
-   ],
-   "why": "2+ setups",
-   "level": 78.3,
-   "level_day": "2026-11-30",
-   "close": 68.1,
-   "dist": 14.98
-  },
-  {
-   "s": "ACIW",
-   "n": "ACI Worldwide, Inc.",
-   "set": [
-    "oversold",
-    "oversold_bounce"
-   ],
-   "why": "2+ setups",
-   "level": 53.07,
-   "level_day": "2026-11-24",
-   "close": 43.44,
-   "dist": 22.17
+   "close": 17.77,
+   "dist": 26.51
   },
   {
    "s": "ASB",
@@ -666,138 +458,112 @@
    "why": "2+ setups",
    "level": 30.0,
    "level_day": "2026-11-30",
-   "close": 25.49,
-   "dist": 17.69
+   "close": 25.56,
+   "dist": 17.37
   },
   {
-   "s": "GNW",
-   "n": "Genworth Financial Inc",
-   "set": [
-    "oversold",
-    "oversold_bounce"
-   ],
-   "why": "2+ setups",
-   "level": 8.06,
-   "level_day": "2026-11-24",
-   "close": 6.94,
-   "dist": 16.14
-  },
-  {
-   "s": "MUR",
-   "n": "Murphy Oil Corporation",
-   "set": [
-    "oversold",
-    "oversold_bounce"
-   ],
-   "why": "2+ setups",
-   "level": 34.29,
-   "level_day": "2026-12-02",
-   "close": 27.8,
-   "dist": 23.35
-  },
-  {
-   "s": "KLAR",
-   "n": "Klarna Group plc",
+   "s": "BILI",
+   "n": "Bilibili Inc.",
    "set": [
     "breakout_20d",
     "bull_flag"
    ],
    "why": "2+ setups",
-   "level": 15.81,
-   "level_day": "2026-12-14",
-   "close": 15.39,
-   "dist": 2.73
+   "level": 13.3,
+   "level_day": "2026-12-21",
+   "close": 13.02,
+   "dist": 2.15
   },
   {
-   "s": "BKU",
-   "n": "BankUnited, Inc.",
+   "s": "AUB",
+   "n": "Atlantic Union Bankshares Corporation",
    "set": [
     "oversold",
     "oversold_bounce"
    ],
    "why": "2+ setups",
-   "level": 43.11,
+   "level": 38.0,
    "level_day": "2026-11-27",
-   "close": 37.25,
-   "dist": 15.73
+   "close": 32.15,
+   "dist": 18.2
   },
   {
-   "s": "CBU",
-   "n": "Community Financial System, Inc.",
+   "s": "NUVB",
+   "n": "Nuvation Bio Inc.",
+   "set": [
+    "breakout_20d",
+    "bull_flag"
+   ],
+   "why": "2+ setups",
+   "level": 5.66,
+   "level_day": "2026-12-21",
+   "close": 5.57,
+   "dist": 1.53
+  },
+  {
+   "s": "AMSF",
+   "n": "AMERISAFE, Inc.",
+   "set": [
+    "breakout_20d",
+    "reclaim_ma20"
+   ],
+   "why": "2+ setups",
+   "level": 19.96,
+   "level_day": "2026-12-21",
+   "close": 19.38,
+   "dist": 2.99
+  },
+  {
+   "s": "MLKN",
+   "n": "MillerKnoll, Inc.",
    "set": [
     "oversold",
     "oversold_bounce"
    ],
    "why": "2+ setups",
-   "level": 63.84,
-   "level_day": "2026-11-23",
-   "close": 53.02,
-   "dist": 20.41
+   "level": 20.89,
+   "level_day": "2026-11-25",
+   "close": 13.1,
+   "dist": 59.47
   },
   {
-   "s": "PFS",
-   "n": "Provident Financial Services, Inc",
+   "s": "CVBF",
+   "n": "CVB Financial Corporation",
    "set": [
     "oversold",
     "oversold_bounce"
    ],
    "why": "2+ setups",
-   "level": 22.25,
+   "level": 22.06,
    "level_day": "2026-11-27",
-   "close": 19.04,
-   "dist": 16.86
+   "close": 19.54,
+   "dist": 12.9
   },
   {
-   "s": "BLBD",
-   "n": "Blue Bird Corporation",
+   "s": "TAC",
+   "n": "TransAlta Corporation",
+   "set": [
+    "breakout_20d",
+    "bull_flag"
+   ],
+   "why": "2+ setups",
+   "level": 15.67,
+   "level_day": "2026-12-03",
+   "close": 15.4,
+   "dist": 1.75
+  },
+  {
+   "s": "JAGX",
+   "n": "Jaguar Health, Inc.",
    "set": [
     "oversold",
     "oversold_bounce"
    ],
    "why": "2+ setups",
-   "level": 59.37,
-   "level_day": "2026-12-02",
-   "close": 37.99,
-   "dist": 56.28
-  },
-  {
-   "s": "FCF",
-   "n": "First Commonwealth Financial Corporation",
-   "set": [
-    "oversold",
-    "oversold_bounce"
-   ],
-   "why": "2+ setups",
-   "level": 20.49,
+   "level": 16.66,
    "level_day": "2026-11-27",
-   "close": 17.69,
-   "dist": 15.83
-  },
-  {
-   "s": "SMG",
-   "n": "Scotts Miracle-Gro Company (The)",
-   "set": [
-    "oversold",
-    "oversold_bounce"
-   ],
-   "why": "2+ setups",
-   "level": 63.99,
-   "level_day": "2026-11-27",
-   "close": 51.36,
-   "dist": 24.59
-  },
-  {
-   "s": "ACT",
-   "n": "Enact Holdings, Inc.",
-   "set": [
-    "oversold",
-    "oversold_bounce"
-   ],
-   "why": "2+ setups",
-   "level": 45.68,
-   "level_day": "2026-11-30",
-   "close": 41.05,
-   "dist": 11.28
+   "close": 7.07,
+   "dist": 135.64
   },
   {
    "s": "BKV",
@@ -809,135 +575,86 @@
    "why": "2+ setups",
    "level": 19.25,
    "level_day": "2026-12-02",
-   "close": 10.66,
-   "dist": 80.58
+   "close": 10.69,
+   "dist": 80.07
   },
   {
-   "s": "CFFN",
-   "n": "Capitol Federal Financial, Inc.",
-   "set": [
-    "oversold",
-    "oversold_bounce"
-   ],
-   "why": "2+ setups",
-   "level": 8.15,
-   "level_day": "2026-11-23",
-   "close": 7.06,
-   "dist": 15.44
-  },
-  {
-   "s": "LBTYK",
-   "n": "Liberty Global Ltd.",
+   "s": "QFIN",
+   "n": "Qfin Holdings, Inc.",
    "set": [
     "breakout_20d",
     "bull_flag"
    ],
    "why": "2+ setups",
-   "level": 11.74,
-   "level_day": "2026-12-18",
-   "close": 11.57,
-   "dist": 1.47
+   "level": 7.02,
+   "level_day": "2026-12-21",
+   "close": 6.91,
+   "dist": 1.58
   },
   {
-   "s": "ZGN",
-   "n": "Ermenegildo Zegna N.V.",
+   "s": "HOPE",
+   "n": "Hope Bancorp, Inc.",
    "set": [
     "oversold",
     "oversold_bounce"
    ],
    "why": "2+ setups",
-   "level": 14.22,
-   "level_day": "2026-11-23",
-   "close": 10.7,
-   "dist": 32.9
+   "level": 12.47,
+   "level_day": "2026-11-30",
+   "close": 10.69,
+   "dist": 16.65
   },
   {
-   "s": "MYI",
-   "n": "Blackrock MuniYield Quality Fund III, Inc",
-   "set": [
-    "oversold",
-    "oversold_bounce"
-   ],
-   "why": "2+ setups",
-   "level": 10.12,
-   "level_day": "2026-11-25",
-   "close": 9.38,
-   "dist": 7.89
-  },
-  {
-   "s": "VTS",
-   "n": "Vitesse Energy, Inc.",
-   "set": [
-    "oversold",
-    "oversold_bounce"
-   ],
-   "why": "2+ setups",
-   "level": 14.86,
-   "level_day": "2026-12-01",
-   "close": 12.18,
-   "dist": 22.0
-  },
-  {
-   "s": "FNKO",
-   "n": "Funko, Inc.",
+   "s": "ERII",
+   "n": "Energy Recovery, Inc.",
    "set": [
     "breakout_20d",
-    "bull_flag"
+    "reclaim_ma20"
    ],
    "why": "2+ setups",
-   "level": 7.31,
-   "level_day": "2026-12-18",
-   "close": 7.15,
-   "dist": 2.22
-  },
-  {
-   "s": "LOVE",
-   "n": "The Lovesac Company",
-   "set": [
-    "oversold",
-    "oversold_bounce"
-   ],
-   "why": "2+ setups",
-   "level": 14.52,
-   "level_day": "2026-11-27",
-   "close": 5.92,
-   "dist": 145.32
-  },
-  {
-   "s": "IBM",
-   "n": "International Business Machines Corporation",
-   "set": [
-    "bull_flag"
-   ],
-   "why": "bull flag",
-   "level": 290.34,
-   "level_day": "2026-12-09",
-   "close": 276.58,
-   "dist": 4.98
-  },
-  {
-   "s": "SHOP",
-   "n": "Shopify Inc.",
-   "set": [
-    "bull_flag"
-   ],
-   "why": "bull flag",
-   "level": 172.05,
-   "level_day": "2026-12-15",
-   "close": 165.71,
-   "dist": 3.83
-  },
-  {
-   "s": "BIIB",
-   "n": "Biogen Inc.",
-   "set": [
-    "bull_flag"
-   ],
-   "why": "bull flag",
-   "level": 310.84,
+   "level": 7.47,
    "level_day": "2026-12-04",
-   "close": 298.74,
-   "dist": 4.05
+   "close": 7.43,
+   "dist": 0.54
+  },
+  {
+   "s": "DGNX",
+   "n": "Diginex Limited",
+   "set": [
+    "reclaim_ma20",
+    "oversold_bounce"
+   ],
+   "why": "2+ setups",
+   "level": 13.91,
+   "level_day": "2026-12-21",
+   "close": 9.53,
+   "dist": 45.96
+  },
+  {
+   "s": "XIFR",
+   "n": "XPLR Infrastructure, LP",
+   "set": [
+    "oversold",
+    "oversold_bounce"
+   ],
+   "why": "2+ setups",
+   "level": 6.93,
+   "level_day": "2026-11-30",
+   "close": 5.5,
+   "dist": 26.0
+  },
+  {
+   "s": "SMWB",
+   "n": "Similarweb Ltd.",
+   "set": [
+    "breakout_20d",
+    "reclaim_ma20"
+   ],
+   "why": "2+ setups",
+   "level": 8.96,
+   "level_day": "2026-12-21",
+   "close": 8.72,
+   "dist": 2.75
   },
   {
    "s": "MOD",
@@ -948,8 +665,8 @@
    "why": "bull flag",
    "level": 254.36,
    "level_day": "2026-12-14",
-   "close": 252.0,
-   "dist": 0.94
+   "close": 252.4,
+   "dist": 0.78
   },
   {
    "s": "BAH",
@@ -960,44 +677,8 @@
    "why": "bull flag",
    "level": 112.59,
    "level_day": "2026-12-08",
-   "close": 107.1,
-   "dist": 5.13
-  },
-  {
-   "s": "CRS",
-   "n": "Carpenter Technology Corporation",
-   "set": [
-    "bull_flag"
-   ],
-   "why": "bull flag",
-   "level": 325.8,
-   "level_day": "2026-12-15",
-   "close": 312.81,
-   "dist": 4.15
-  },
-  {
-   "s": "CELH",
-   "n": "Celsius Holdings, Inc.",
-   "set": [
-    "bull_flag"
-   ],
-   "why": "bull flag",
-   "level": 37.2,
-   "level_day": "2026-12-14",
-   "close": 35.8,
-   "dist": 3.91
-  },
-  {
-   "s": "VKTX",
-   "n": "Viking Therapeutics, Inc.",
-   "set": [
-    "bull_flag"
-   ],
-   "why": "bull flag",
-   "level": 41.7,
-   "level_day": "2026-12-14",
-   "close": 38.78,
-   "dist": 7.53
+   "close": 107.32,
+   "dist": 4.91
   },
   {
    "s": "SMMT",
@@ -1008,44 +689,8 @@
    "why": "bull flag",
    "level": 29.15,
    "level_day": "2026-12-04",
-   "close": 23.44,
-   "dist": 24.36
-  },
-  {
-   "s": "MRCY",
-   "n": "Mercury Systems Inc",
-   "set": [
-    "bull_flag"
-   ],
-   "why": "bull flag",
-   "level": 91.94,
-   "level_day": "2026-12-14",
-   "close": 87.33,
-   "dist": 5.28
-  },
-  {
-   "s": "CALY",
-   "n": "Callaway Golf Company",
-   "set": [
-    "bull_flag"
-   ],
-   "why": "bull flag",
-   "level": 18.49,
-   "level_day": "2026-12-07",
-   "close": 17.3,
-   "dist": 6.88
-  },
-  {
-   "s": "SG",
-   "n": "Sweetgreen, Inc.",
-   "set": [
-    "bull_flag"
-   ],
-   "why": "bull flag",
-   "level": 14.49,
-   "level_day": "2026-12-02",
-   "close": 12.34,
-   "dist": 17.42
+   "close": 22.51,
+   "dist": 29.5
   },
   {
    "s": "LIND",
@@ -1056,32 +701,20 @@
    "why": "bull flag",
    "level": 40.75,
    "level_day": "2026-11-30",
-   "close": 40.39,
-   "dist": 0.89
+   "close": 40.44,
+   "dist": 0.77
   },
   {
-   "s": "SKM",
-   "n": "SK Telecom Co., Ltd.",
+   "s": "FNKO",
+   "n": "Funko, Inc.",
    "set": [
     "bull_flag"
    ],
    "why": "bull flag",
-   "level": 31.45,
-   "level_day": "2026-12-09",
-   "close": 30.51,
-   "dist": 3.08
-  },
-  {
-   "s": "NUVB",
-   "n": "Nuvation Bio Inc.",
-   "set": [
-    "bull_flag"
-   ],
-   "why": "bull flag",
-   "level": 5.63,
-   "level_day": "2026-12-11",
-   "close": 5.37,
-   "dist": 4.84
+   "level": 7.33,
+   "level_day": "2026-12-21",
+   "close": 6.89,
+   "dist": 6.42
   },
   {
    "s": "VNDA",
@@ -1092,104 +725,8 @@
    "why": "bull flag",
    "level": 6.08,
    "level_day": "2026-12-10",
-   "close": 5.18,
-   "dist": 17.37
-  },
-  {
-   "s": "QNST",
-   "n": "QuinStreet, Inc.",
-   "set": [
-    "bull_flag"
-   ],
-   "why": "bull flag",
-   "level": 22.64,
-   "level_day": "2026-12-10",
-   "close": 21.3,
-   "dist": 6.29
-  },
-  {
-   "s": "QFIN",
-   "n": "Qfin Holdings, Inc.",
-   "set": [
-    "bull_flag"
-   ],
-   "why": "bull flag",
-   "level": 6.95,
-   "level_day": "2026-12-17",
-   "close": 6.64,
-   "dist": 4.74
-  },
-  {
-   "s": "GTN",
-   "n": "Gray Media, Inc.",
-   "set": [
-    "bull_flag"
-   ],
-   "why": "bull flag",
-   "level": 7.63,
-   "level_day": "2026-12-17",
-   "close": 7.34,
-   "dist": 3.95
-  },
-  {
-   "s": "GLUE",
-   "n": "Monte Rosa Therapeutics, Inc.",
-   "set": [
-    "bull_flag"
-   ],
-   "why": "bull flag",
-   "level": 11.78,
-   "level_day": "2026-12-10",
-   "close": 10.1,
-   "dist": 16.63
-  },
-  {
-   "s": "NUS",
-   "n": "Nu Skin Enterprises, Inc.",
-   "set": [
-    "bull_flag"
-   ],
-   "why": "bull flag",
-   "level": 5.29,
-   "level_day": "2026-12-11",
-   "close": 5.18,
-   "dist": 2.12
-  },
-  {
-   "s": "BIOA",
-   "n": "BioAge Labs, Inc.",
-   "set": [
-    "bull_flag"
-   ],
-   "why": "bull flag",
-   "level": 7.84,
-   "level_day": "2026-12-11",
-   "close": 6.21,
-   "dist": 26.25
-  },
-  {
-   "s": "RXST",
-   "n": "RxSight, Inc.",
-   "set": [
-    "bull_flag"
-   ],
-   "why": "bull flag",
-   "level": 7.81,
-   "level_day": "2026-12-11",
-   "close": 6.78,
-   "dist": 15.19
-  },
-  {
-   "s": "SPCX",
-   "n": "Space Exploration Technologies Corp.",
-   "set": [
-    "breakout_20d"
-   ],
-   "why": "20-day breakout",
-   "level": 155.2,
-   "level_day": "2026-12-18",
-   "close": 154.0,
-   "dist": 0.78
+   "close": 5.06,
+   "dist": 20.16
   },
   {
    "s": "AVGO",
@@ -1198,10 +735,10 @@
     "breakout_20d"
    ],
    "why": "20-day breakout",
-   "level": 395.0,
-   "level_day": "2026-12-18",
-   "close": 391.05,
-   "dist": 1.01
+   "level": 403.0,
+   "level_day": "2026-12-21",
+   "close": 399.79,
+   "dist": 0.8
   },
   {
    "s": "AMZN",
@@ -1210,22 +747,10 @@
     "breakout_20d"
    ],
    "why": "20-day breakout",
-   "level": 267.0,
-   "level_day": "2026-12-02",
-   "close": 264.38,
-   "dist": 0.99
-  },
-  {
-   "s": "AMD",
-   "n": "Advanced Micro Devices, Inc.",
-   "set": [
-    "breakout_20d"
-   ],
-   "why": "20-day breakout",
-   "level": 515.64,
-   "level_day": "2026-12-18",
-   "close": 512.84,
-   "dist": 0.55
+   "level": 270.2,
+   "level_day": "2026-12-21",
+   "close": 269.62,
+   "dist": 0.22
   },
   {
    "s": "META",
@@ -1234,22 +759,10 @@
     "breakout_20d"
    ],
    "why": "20-day breakout",
-   "level": 716.38,
-   "level_day": "2026-12-18",
-   "close": 712.46,
-   "dist": 0.55
-  },
-  {
-   "s": "CSCO",
-   "n": "Cisco Systems, Inc.",
-   "set": [
-    "breakout_20d"
-   ],
-   "why": "20-day breakout",
-   "level": 132.32,
-   "level_day": "2026-12-18",
-   "close": 130.97,
-   "dist": 1.03
+   "level": 735.88,
+   "level_day": "2026-12-21",
+   "close": 722.49,
+   "dist": 1.85
   },
   {
    "s": "PLTR",
@@ -1258,22 +771,22 @@
     "breakout_20d"
    ],
    "why": "20-day breakout",
-   "level": 206.32,
-   "level_day": "2026-12-18",
-   "close": 204.26,
-   "dist": 1.01
+   "level": 210.97,
+   "level_day": "2026-12-21",
+   "close": 207.04,
+   "dist": 1.9
   },
   {
-   "s": "TXN",
-   "n": "Texas Instruments Incorporated",
+   "s": "CSCO",
+   "n": "Cisco Systems, Inc.",
    "set": [
     "breakout_20d"
    ],
    "why": "20-day breakout",
-   "level": 300.25,
-   "level_day": "2026-12-18",
-   "close": 299.9,
-   "dist": 0.12
+   "level": 132.36,
+   "level_day": "2026-12-21",
+   "close": 131.5,
+   "dist": 0.65
   },
   {
    "s": "PANW",
@@ -1284,32 +797,8 @@
    "why": "20-day breakout",
    "level": 503.5,
    "level_day": "2026-12-18",
-   "close": 487.45,
-   "dist": 3.29
-  },
-  {
-   "s": "APP",
-   "n": "Applovin Corporation",
-   "set": [
-    "breakout_20d"
-   ],
-   "why": "20-day breakout",
-   "level": 496.56,
-   "level_day": "2026-12-18",
-   "close": 491.71,
-   "dist": 0.99
-  },
-  {
-   "s": "CRWV",
-   "n": "CoreWeave, Inc.",
-   "set": [
-    "breakout_20d"
-   ],
-   "why": "20-day breakout",
-   "level": 56.93,
-   "level_day": "2026-12-03",
-   "close": 55.51,
-   "dist": 2.56
+   "close": 493.26,
+   "dist": 2.08
   },
   {
    "s": "ORCL",
@@ -1318,45 +807,57 @@
     "breakout_20d"
    ],
    "why": "20-day breakout",
-   "level": 121.46,
-   "level_day": "2026-12-18",
-   "close": 120.46,
-   "dist": 0.83
+   "level": 126.0,
+   "level_day": "2026-12-21",
+   "close": 120.98,
+   "dist": 4.15
   },
   {
-   "s": "ASML",
-   "n": "ASML Holding N.V. - New York Registry Shares",
+   "s": "NFLX",
+   "n": "Netflix, Inc.",
    "set": [
     "breakout_20d"
    ],
    "why": "20-day breakout",
-   "level": 1441.13,
-   "level_day": "2026-12-18",
-   "close": 1434.43,
-   "dist": 0.47
+   "level": 63.28,
+   "level_day": "2026-12-21",
+   "close": 63.07,
+   "dist": 0.33
   },
   {
-   "s": "FTNT",
-   "n": "Fortinet, Inc.",
+   "s": "APP",
+   "n": "Applovin Corporation",
    "set": [
     "breakout_20d"
    ],
    "why": "20-day breakout",
-   "level": 196.57,
-   "level_day": "2026-12-18",
-   "close": 189.82,
-   "dist": 3.56
+   "level": 502.27,
+   "level_day": "2026-12-21",
+   "close": 496.16,
+   "dist": 1.23
   },
   {
-   "s": "VZ",
-   "n": "Verizon Communications Inc.",
+   "s": "ASTS",
+   "n": "AST SpaceMobile, Inc.",
    "set": [
     "breakout_20d"
    ],
    "why": "20-day breakout",
-   "level": 50.11,
-   "level_day": "2026-12-18",
-   "close": 50.11,
+   "level": 35.46,
+   "level_day": "2026-12-21",
+   "close": 32.83,
+   "dist": 8.01
+  },
+  {
+   "s": "NET",
+   "n": "Cloudflare, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 398.0,
+   "level_day": "2026-12-21",
+   "close": 398.0,
    "dist": 0.0
   },
   {
@@ -1366,58 +867,94 @@
     "breakout_20d"
    ],
    "why": "20-day breakout",
-   "level": 229.68,
-   "level_day": "2026-12-18",
-   "close": 226.2,
-   "dist": 1.54
+   "level": 231.83,
+   "level_day": "2026-12-21",
+   "close": 230.67,
+   "dist": 0.5
   },
   {
-   "s": "CEG",
-   "n": "Constellation Energy Corporation",
+   "s": "RKLB",
+   "n": "Rocket Lab Corporation",
    "set": [
     "breakout_20d"
    ],
    "why": "20-day breakout",
-   "level": 275.37,
-   "level_day": "2026-12-18",
-   "close": 273.67,
+   "level": 65.17,
+   "level_day": "2026-12-21",
+   "close": 61.12,
+   "dist": 6.63
+  },
+  {
+   "s": "GE",
+   "n": "GE Aerospace",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 349.88,
+   "level_day": "2026-12-21",
+   "close": 349.22,
+   "dist": 0.19
+  },
+  {
+   "s": "RBLX",
+   "n": "Roblox Corporation",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 79.62,
+   "level_day": "2026-12-21",
+   "close": 78.08,
+   "dist": 1.97
+  },
+  {
+   "s": "VST",
+   "n": "Vistra Corp.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 150.01,
+   "level_day": "2026-12-21",
+   "close": 148.9,
+   "dist": 0.75
+  },
+  {
+   "s": "GM",
+   "n": "General Motors Company",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 92.0,
+   "level_day": "2026-12-21",
+   "close": 91.43,
    "dist": 0.62
   },
   {
-   "s": "CCL",
-   "n": "Carnival Corporation Ltd.",
+   "s": "TMO",
+   "n": "Thermo Fisher Scientific Inc",
    "set": [
     "breakout_20d"
    ],
    "why": "20-day breakout",
-   "level": 31.77,
-   "level_day": "2026-12-18",
-   "close": 31.25,
-   "dist": 1.66
-  },
-  {
-   "s": "COHR",
-   "n": "Coherent Corp.",
-   "set": [
-    "breakout_20d"
-   ],
-   "why": "20-day breakout",
-   "level": 295.19,
-   "level_day": "2026-12-18",
-   "close": 293.34,
+   "level": 726.14,
+   "level_day": "2026-12-21",
+   "close": 721.57,
    "dist": 0.63
   },
   {
-   "s": "T",
-   "n": "AT&T Inc.",
+   "s": "FTNT",
+   "n": "Fortinet, Inc.",
    "set": [
     "breakout_20d"
    ],
    "why": "20-day breakout",
-   "level": 23.64,
+   "level": 196.58,
    "level_day": "2026-12-18",
-   "close": 23.62,
-   "dist": 0.08
+   "close": 195.13,
+   "dist": 0.74
   },
   {
    "s": "VLO",
@@ -1426,34 +963,130 @@
     "breakout_20d"
    ],
    "why": "20-day breakout",
-   "level": 361.61,
-   "level_day": "2026-12-03",
-   "close": 357.36,
-   "dist": 1.19
+   "level": 362.86,
+   "level_day": "2026-12-21",
+   "close": 360.98,
+   "dist": 0.52
   },
   {
-   "s": "CBRS",
-   "n": "Cerebras Systems Inc.",
+   "s": "VZ",
+   "n": "Verizon Communications Inc.",
    "set": [
     "breakout_20d"
    ],
    "why": "20-day breakout",
-   "level": 144.91,
-   "level_day": "2026-12-18",
-   "close": 142.52,
-   "dist": 1.68
+   "level": 50.35,
+   "level_day": "2026-12-21",
+   "close": 50.18,
+   "dist": 0.35
   },
   {
-   "s": "SNPS",
-   "n": "Synopsys, Inc.",
+   "s": "ARM",
+   "n": "Arm Holdings plc",
    "set": [
     "breakout_20d"
    ],
    "why": "20-day breakout",
-   "level": 485.12,
+   "level": 199.58,
+   "level_day": "2026-12-21",
+   "close": 197.2,
+   "dist": 1.21
+  },
+  {
+   "s": "CEG",
+   "n": "Constellation Energy Corporation",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 283.33,
+   "level_day": "2026-12-21",
+   "close": 280.73,
+   "dist": 0.93
+  },
+  {
+   "s": "DHR",
+   "n": "Danaher Corporation",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 239.44,
+   "level_day": "2026-12-21",
+   "close": 238.5,
+   "dist": 0.39
+  },
+  {
+   "s": "F",
+   "n": "Ford Motor Company",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 12.56,
+   "level_day": "2026-12-21",
+   "close": 12.5,
+   "dist": 0.48
+  },
+  {
+   "s": "WELL",
+   "n": "Welltower Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 258.29,
+   "level_day": "2026-12-15",
+   "close": 255.56,
+   "dist": 1.07
+  },
+  {
+   "s": "RBRK",
+   "n": "Rubrik, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 139.83,
+   "level_day": "2026-12-21",
+   "close": 139.4,
+   "dist": 0.31
+  },
+  {
+   "s": "AMT",
+   "n": "American Tower Corporation (REIT)",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 199.89,
    "level_day": "2026-12-18",
-   "close": 480.88,
-   "dist": 0.88
+   "close": 199.07,
+   "dist": 0.41
+  },
+  {
+   "s": "SMCI",
+   "n": "Super Micro Computer, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 26.77,
+   "level_day": "2026-12-21",
+   "close": 26.45,
+   "dist": 1.21
+  },
+  {
+   "s": "RKT",
+   "n": "Rocket Companies, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 16.09,
+   "level_day": "2026-12-21",
+   "close": 15.79,
+   "dist": 1.9
   },
   {
    "s": "DDOG",
@@ -1464,56 +1097,8 @@
    "why": "20-day breakout",
    "level": 208.55,
    "level_day": "2026-12-18",
-   "close": 203.12,
-   "dist": 2.67
-  },
-  {
-   "s": "IONQ",
-   "n": "IonQ, Inc.",
-   "set": [
-    "breakout_20d"
-   ],
-   "why": "20-day breakout",
-   "level": 36.85,
-   "level_day": "2026-12-18",
-   "close": 36.72,
-   "dist": 0.37
-  },
-  {
-   "s": "AXON",
-   "n": "Axon Enterprise, Inc.",
-   "set": [
-    "breakout_20d"
-   ],
-   "why": "20-day breakout",
-   "level": 442.45,
-   "level_day": "2026-12-18",
-   "close": 440.81,
-   "dist": 0.37
-  },
-  {
-   "s": "ARM",
-   "n": "Arm Holdings plc",
-   "set": [
-    "breakout_20d"
-   ],
-   "why": "20-day breakout",
-   "level": 195.33,
-   "level_day": "2026-12-18",
-   "close": 195.25,
-   "dist": 0.04
-  },
-  {
-   "s": "CDNS",
-   "n": "Cadence Design Systems, Inc.",
-   "set": [
-    "breakout_20d"
-   ],
-   "why": "20-day breakout",
-   "level": 329.64,
-   "level_day": "2026-12-18",
-   "close": 324.33,
-   "dist": 1.64
+   "close": 204.14,
+   "dist": 2.16
   },
   {
    "s": "RDDT",
@@ -1522,22 +1107,82 @@
     "breakout_20d"
    ],
    "why": "20-day breakout",
-   "level": 109.1,
-   "level_day": "2026-12-18",
-   "close": 107.84,
-   "dist": 1.17
+   "level": 114.02,
+   "level_day": "2026-12-21",
+   "close": 113.44,
+   "dist": 0.51
   },
   {
-   "s": "ALAB",
-   "n": "Astera Labs, Inc.",
+   "s": "AXON",
+   "n": "Axon Enterprise, Inc.",
    "set": [
     "breakout_20d"
    ],
    "why": "20-day breakout",
-   "level": 244.0,
-   "level_day": "2026-12-18",
-   "close": 240.62,
-   "dist": 1.4
+   "level": 458.67,
+   "level_day": "2026-12-21",
+   "close": 445.76,
+   "dist": 2.9
+  },
+  {
+   "s": "RIVN",
+   "n": "Rivian Automotive, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 13.95,
+   "level_day": "2026-12-21",
+   "close": 13.86,
+   "dist": 0.69
+  },
+  {
+   "s": "CPRT",
+   "n": "Copart, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 33.63,
+   "level_day": "2026-12-21",
+   "close": 33.43,
+   "dist": 0.61
+  },
+  {
+   "s": "TWST",
+   "n": "Twist Bioscience Corporation",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 144.89,
+   "level_day": "2026-12-21",
+   "close": 139.03,
+   "dist": 4.21
+  },
+  {
+   "s": "CVNA",
+   "n": "Carvana Co.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 81.76,
+   "level_day": "2026-12-21",
+   "close": 81.05,
+   "dist": 0.88
+  },
+  {
+   "s": "AKAM",
+   "n": "Akamai Technologies, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 120.8,
+   "level_day": "2026-12-21",
+   "close": 119.34,
+   "dist": 1.22
   },
   {
    "s": "HPE",
@@ -1548,152 +1193,68 @@
    "why": "20-day breakout",
    "level": 51.0,
    "level_day": "2026-11-23",
-   "close": 48.32,
-   "dist": 5.55
+   "close": 48.46,
+   "dist": 5.24
   },
   {
-   "s": "EQIX",
-   "n": "Equinix, Inc.",
+   "s": "HWM",
+   "n": "Howmet Aerospace Inc.",
    "set": [
     "breakout_20d"
    ],
    "why": "20-day breakout",
-   "level": 1069.5,
-   "level_day": "2026-12-18",
-   "close": 1054.31,
-   "dist": 1.44
+   "level": 246.81,
+   "level_day": "2026-12-21",
+   "close": 246.51,
+   "dist": 0.12
   },
   {
-   "s": "FLEX",
-   "n": "Flex Ltd.",
+   "s": "NRG",
+   "n": "NRG Energy, Inc.",
    "set": [
     "breakout_20d"
    ],
    "why": "20-day breakout",
-   "level": 89.77,
-   "level_day": "2026-12-18",
-   "close": 88.81,
-   "dist": 1.08
+   "level": 109.92,
+   "level_day": "2026-12-21",
+   "close": 109.08,
+   "dist": 0.77
   },
   {
-   "s": "AMT",
-   "n": "American Tower Corporation (REIT)",
+   "s": "CHWY",
+   "n": "Chewy, Inc.",
    "set": [
     "breakout_20d"
    ],
    "why": "20-day breakout",
-   "level": 199.85,
-   "level_day": "2026-12-18",
-   "close": 198.26,
-   "dist": 0.8
+   "level": 28.3,
+   "level_day": "2026-12-21",
+   "close": 28.1,
+   "dist": 0.71
   },
   {
-   "s": "SMCI",
-   "n": "Super Micro Computer, Inc.",
+   "s": "CSBR",
+   "n": "Champions Oncology, Inc.",
    "set": [
     "breakout_20d"
    ],
    "why": "20-day breakout",
-   "level": 26.74,
-   "level_day": "2026-12-03",
-   "close": 26.06,
-   "dist": 2.61
+   "level": 18.03,
+   "level_day": "2026-12-21",
+   "close": 13.1,
+   "dist": 37.63
   },
   {
-   "s": "AKAM",
-   "n": "Akamai Technologies, Inc.",
+   "s": "FOXA",
+   "n": "Fox Corporation",
    "set": [
     "breakout_20d"
    ],
    "why": "20-day breakout",
-   "level": 119.58,
-   "level_day": "2026-12-18",
-   "close": 119.17,
-   "dist": 0.35
-  },
-  {
-   "s": "TLN",
-   "n": "Talen Energy Corporation",
-   "set": [
-    "breakout_20d"
-   ],
-   "why": "20-day breakout",
-   "level": 411.05,
-   "level_day": "2026-12-18",
-   "close": 409.15,
-   "dist": 0.47
-  },
-  {
-   "s": "JBL",
-   "n": "Jabil Inc.",
-   "set": [
-    "breakout_20d"
-   ],
-   "why": "20-day breakout",
-   "level": 316.87,
-   "level_day": "2026-12-18",
-   "close": 312.96,
-   "dist": 1.25
-  },
-  {
-   "s": "VST",
-   "n": "Vistra Corp.",
-   "set": [
-    "breakout_20d"
-   ],
-   "why": "20-day breakout",
-   "level": 140.07,
-   "level_day": "2026-12-18",
-   "close": 139.86,
-   "dist": 0.15
-  },
-  {
-   "s": "NTSK",
-   "n": "Netskope, Inc.",
-   "set": [
-    "breakout_20d"
-   ],
-   "why": "20-day breakout",
-   "level": 40.01,
-   "level_day": "2026-12-18",
-   "close": 39.29,
-   "dist": 1.83
-  },
-  {
-   "s": "RBRK",
-   "n": "Rubrik, Inc.",
-   "set": [
-    "breakout_20d"
-   ],
-   "why": "20-day breakout",
-   "level": 131.38,
-   "level_day": "2026-12-18",
-   "close": 131.25,
-   "dist": 0.1
-  },
-  {
-   "s": "CHTR",
-   "n": "Charter Communications, Inc.",
-   "set": [
-    "breakout_20d"
-   ],
-   "why": "20-day breakout",
-   "level": 186.62,
-   "level_day": "2026-12-18",
-   "close": 183.91,
-   "dist": 1.47
-  },
-  {
-   "s": "BB",
-   "n": "BlackBerry Limited",
-   "set": [
-    "breakout_20d"
-   ],
-   "why": "20-day breakout",
-   "level": 13.62,
-   "level_day": "2026-12-18",
-   "close": 12.72,
-   "dist": 7.09
+   "level": 72.24,
+   "level_day": "2026-12-08",
+   "close": 71.76,
+   "dist": 0.67
   },
   {
    "s": "ECHO",
@@ -1702,106 +1263,10 @@
     "breakout_20d"
    ],
    "why": "20-day breakout",
-   "level": 102.42,
-   "level_day": "2026-12-18",
-   "close": 102.04,
-   "dist": 0.37
-  },
-  {
-   "s": "SSNC",
-   "n": "SS&C Technologies Holdings, Inc.",
-   "set": [
-    "breakout_20d"
-   ],
-   "why": "20-day breakout",
-   "level": 83.1,
-   "level_day": "2026-12-18",
-   "close": 82.27,
-   "dist": 1.01
-  },
-  {
-   "s": "NCLH",
-   "n": "Norwegian Cruise Line Holdings Ltd.",
-   "set": [
-    "breakout_20d"
-   ],
-   "why": "20-day breakout",
-   "level": 19.65,
-   "level_day": "2026-12-18",
-   "close": 19.51,
-   "dist": 0.72
-  },
-  {
-   "s": "DG",
-   "n": "Dollar General Corporation",
-   "set": [
-    "breakout_20d"
-   ],
-   "why": "20-day breakout",
-   "level": 143.54,
-   "level_day": "2026-12-18",
-   "close": 141.21,
-   "dist": 1.65
-  },
-  {
-   "s": "P",
-   "n": "Everpure, Inc.",
-   "set": [
-    "breakout_20d"
-   ],
-   "why": "20-day breakout",
-   "level": 134.33,
-   "level_day": "2026-12-18",
-   "close": 133.66,
-   "dist": 0.5
-  },
-  {
-   "s": "KEYS",
-   "n": "Keysight Technologies Inc.",
-   "set": [
-    "breakout_20d"
-   ],
-   "why": "20-day breakout",
-   "level": 335.36,
-   "level_day": "2026-12-18",
-   "close": 332.78,
-   "dist": 0.78
-  },
-  {
-   "s": "S",
-   "n": "SentinelOne, Inc.",
-   "set": [
-    "breakout_20d"
-   ],
-   "why": "20-day breakout",
-   "level": 34.72,
-   "level_day": "2026-12-18",
-   "close": 34.01,
-   "dist": 2.07
-  },
-  {
-   "s": "THC",
-   "n": "Tenet Healthcare Corporation",
-   "set": [
-    "breakout_20d"
-   ],
-   "why": "20-day breakout",
-   "level": 303.45,
-   "level_day": "2026-12-18",
-   "close": 297.24,
-   "dist": 2.09
-  },
-  {
-   "s": "CPAY",
-   "n": "Corpay, Inc.",
-   "set": [
-    "breakout_20d"
-   ],
-   "why": "20-day breakout",
-   "level": 477.07,
-   "level_day": "2026-12-18",
-   "close": 471.49,
-   "dist": 1.18
+   "level": 102.71,
+   "level_day": "2026-12-21",
+   "close": 102.12,
+   "dist": 0.58
   },
   {
    "s": "NTAP",
@@ -1810,10 +1275,58 @@
     "breakout_20d"
    ],
    "why": "20-day breakout",
-   "level": 198.73,
-   "level_day": "2026-12-18",
-   "close": 198.07,
-   "dist": 0.33
+   "level": 201.07,
+   "level_day": "2026-12-21",
+   "close": 198.4,
+   "dist": 1.35
+  },
+  {
+   "s": "TEM",
+   "n": "Tempus AI, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 73.21,
+   "level_day": "2026-12-21",
+   "close": 71.22,
+   "dist": 2.79
+  },
+  {
+   "s": "NOK",
+   "n": "Nokia Corporation Sponsored",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 8.43,
+   "level_day": "2026-12-21",
+   "close": 8.37,
+   "dist": 0.72
+  },
+  {
+   "s": "ONDS",
+   "n": "Ondas Inc",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 5.4,
+   "level_day": "2026-12-21",
+   "close": 5.15,
+   "dist": 4.85
+  },
+  {
+   "s": "ILMN",
+   "n": "Illumina, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 241.13,
+   "level_day": "2026-12-21",
+   "close": 237.82,
+   "dist": 1.39
   },
   {
    "s": "IBKR",
@@ -1822,22 +1335,466 @@
     "breakout_20d"
    ],
    "why": "20-day breakout",
-   "level": 82.2,
-   "level_day": "2026-12-18",
-   "close": 81.37,
-   "dist": 1.02
+   "level": 83.74,
+   "level_day": "2026-12-21",
+   "close": 83.03,
+   "dist": 0.86
   },
   {
-   "s": "MTSI",
-   "n": "MACOM Technology Solutions Holdings, Inc.",
+   "s": "LHX",
+   "n": "L3Harris Technologies, Inc.",
    "set": [
     "breakout_20d"
    ],
    "why": "20-day breakout",
-   "level": 275.55,
+   "level": 273.42,
+   "level_day": "2026-12-04",
+   "close": 272.31,
+   "dist": 0.41
+  },
+  {
+   "s": "S",
+   "n": "SentinelOne, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 34.95,
+   "level_day": "2026-12-21",
+   "close": 34.05,
+   "dist": 2.63
+  },
+  {
+   "s": "IQV",
+   "n": "IQVIA Holdings, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 273.56,
+   "level_day": "2026-12-21",
+   "close": 272.0,
+   "dist": 0.57
+  },
+  {
+   "s": "MOS",
+   "n": "Mosaic Company (The)",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 22.4,
+   "level_day": "2026-12-21",
+   "close": 21.98,
+   "dist": 1.89
+  },
+  {
+   "s": "RAL",
+   "n": "Ralliant Corporation",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 79.9,
+   "level_day": "2026-12-21",
+   "close": 79.77,
+   "dist": 0.16
+  },
+  {
+   "s": "STM",
+   "n": "STMicroelectronics N.V.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 47.51,
+   "level_day": "2026-12-21",
+   "close": 47.11,
+   "dist": 0.85
+  },
+  {
+   "s": "A",
+   "n": "Agilent Technologies, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 188.99,
+   "level_day": "2026-11-24",
+   "close": 186.86,
+   "dist": 1.14
+  },
+  {
+   "s": "XE",
+   "n": "X-Energy, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 11.32,
+   "level_day": "2026-12-21",
+   "close": 10.39,
+   "dist": 8.95
+  },
+  {
+   "s": "PL",
+   "n": "Planet Labs PBC",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 14.19,
+   "level_day": "2026-12-21",
+   "close": 14.14,
+   "dist": 0.39
+  },
+  {
+   "s": "SE",
+   "n": "Sea Limited",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 76.65,
+   "level_day": "2026-12-21",
+   "close": 75.74,
+   "dist": 1.2
+  },
+  {
+   "s": "FROG",
+   "n": "JFrog Ltd.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 124.12,
    "level_day": "2026-12-18",
-   "close": 271.81,
-   "dist": 1.38
+   "close": 120.8,
+   "dist": 2.75
+  },
+  {
+   "s": "W",
+   "n": "Wayfair Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 101.91,
+   "level_day": "2026-12-01",
+   "close": 100.93,
+   "dist": 0.97
+  },
+  {
+   "s": "AVAV",
+   "n": "AeroVironment, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 147.6,
+   "level_day": "2026-12-10",
+   "close": 143.27,
+   "dist": 3.02
+  },
+  {
+   "s": "FTAI",
+   "n": "FTAI Aviation Ltd.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 197.43,
+   "level_day": "2026-12-21",
+   "close": 194.23,
+   "dist": 1.65
+  },
+  {
+   "s": "NLY",
+   "n": "Annaly Capital Management Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 18.11,
+   "level_day": "2026-12-21",
+   "close": 18.11,
+   "dist": 0.0
+  },
+  {
+   "s": "SAIL",
+   "n": "SailPoint, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 28.9,
+   "level_day": "2026-12-21",
+   "close": 28.73,
+   "dist": 0.59
+  },
+  {
+   "s": "SBAC",
+   "n": "SBA Communications Corporation",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 189.72,
+   "level_day": "2026-12-18",
+   "close": 188.45,
+   "dist": 0.67
+  },
+  {
+   "s": "CARS",
+   "n": "Cars.com Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 17.12,
+   "level_day": "2026-12-21",
+   "close": 16.93,
+   "dist": 1.12
+  },
+  {
+   "s": "CPNG",
+   "n": "Coupang, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 18.55,
+   "level_day": "2026-12-21",
+   "close": 18.46,
+   "dist": 0.49
+  },
+  {
+   "s": "MTCH",
+   "n": "Match Group, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 44.13,
+   "level_day": "2026-12-21",
+   "close": 43.97,
+   "dist": 0.36
+  },
+  {
+   "s": "SPXC",
+   "n": "SPX Technologies, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 160.25,
+   "level_day": "2026-12-21",
+   "close": 159.58,
+   "dist": 0.42
+  },
+  {
+   "s": "AHR",
+   "n": "American Healthcare REIT, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 64.18,
+   "level_day": "2026-12-21",
+   "close": 63.55,
+   "dist": 0.98
+  },
+  {
+   "s": "IRM",
+   "n": "Iron Mountain Incorporated (Delaware)",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 113.45,
+   "level_day": "2026-12-18",
+   "close": 112.17,
+   "dist": 1.14
+  },
+  {
+   "s": "TXG",
+   "n": "10x Genomics, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 77.66,
+   "level_day": "2026-12-17",
+   "close": 73.09,
+   "dist": 6.25
+  },
+  {
+   "s": "NYT",
+   "n": "New York Times Company (The)",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 77.29,
+   "level_day": "2026-12-21",
+   "close": 77.05,
+   "dist": 0.32
+  },
+  {
+   "s": "CDNA",
+   "n": "CareDx, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 93.53,
+   "level_day": "2026-12-21",
+   "close": 92.89,
+   "dist": 0.69
+  },
+  {
+   "s": "NVT",
+   "n": "nVent Electric plc",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 123.82,
+   "level_day": "2026-12-21",
+   "close": 121.46,
+   "dist": 1.94
+  },
+  {
+   "s": "RELY",
+   "n": "Remitly Global, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 27.77,
+   "level_day": "2026-12-21",
+   "close": 27.49,
+   "dist": 1.02
+  },
+  {
+   "s": "HNGE",
+   "n": "Hinge Health, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 133.49,
+   "level_day": "2026-12-21",
+   "close": 133.05,
+   "dist": 0.33
+  },
+  {
+   "s": "KTOS",
+   "n": "Kratos Defense & Security Solutions, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 35.33,
+   "level_day": "2026-12-21",
+   "close": 34.78,
+   "dist": 1.58
+  },
+  {
+   "s": "AGLT",
+   "n": "Agility Robotics, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 16.23,
+   "level_day": "2026-12-21",
+   "close": 16.17,
+   "dist": 0.37
+  },
+  {
+   "s": "DTM",
+   "n": "DT Midstream, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 124.71,
+   "level_day": "2026-12-21",
+   "close": 124.1,
+   "dist": 0.49
+  },
+  {
+   "s": "XPEV",
+   "n": "XPeng Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 10.21,
+   "level_day": "2026-12-21",
+   "close": 10.08,
+   "dist": 1.29
+  },
+  {
+   "s": "MGNI",
+   "n": "Magnite, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 33.9,
+   "level_day": "2026-12-21",
+   "close": 33.19,
+   "dist": 2.12
+  },
+  {
+   "s": "SUPN",
+   "n": "Supernus, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 34.05,
+   "level_day": "2026-12-21",
+   "close": 33.21,
+   "dist": 2.53
+  },
+  {
+   "s": "LOAR",
+   "n": "Loar Holdings Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 81.64,
+   "level_day": "2026-12-21",
+   "close": 80.8,
+   "dist": 1.04
+  },
+  {
+   "s": "CORT",
+   "n": "Corcept Therapeutics Incorporated",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 84.62,
+   "level_day": "2026-12-21",
+   "close": 83.99,
+   "dist": 0.75
+  },
+  {
+   "s": "MAIR",
+   "n": "Madison Air Solutions Corporation",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "level": 27.32,
+   "level_day": "2026-12-21",
+   "close": 27.24,
+   "dist": 0.29
   }
  ],
  "orb": [
@@ -1846,39 +1803,47 @@
   "AAPL",
   "ADTN",
   "ATEN",
+  "BB",
+  "CPER",
   "CRDO",
+  "DGXX",
+  "FBLG",
   "FFIV",
   "FPS",
   "IAM",
+  "KODK",
   "LAES",
   "LSCC",
   "NAUT",
+  "NU",
   "NUAI",
+  "P",
   "PENG",
   "QMCO",
   "SILC",
+  "TLN",
   "VELO",
   "VICR",
-  "CVNA",
-  "DRI",
-  "RBLX",
-  "OTIS",
+  "SHOP",
   "LYB",
-  "ATI",
-  "HIG",
-  "MTB",
-  "PATH",
-  "JXN",
   "EMBJ",
-  "RH",
-  "SGRY",
-  "COLB",
-  "PB",
-  "FNB",
-  "NFG",
-  "MRP",
-  "BPOP",
-  "CVI"
+  "FHB",
+  "DLB",
+  "GTX",
+  "EBC",
+  "VOD",
+  "AAP",
+  "OZK",
+  "PRGS",
+  "WGO",
+  "SFNC",
+  "ASB",
+  "BILI",
+  "AUB",
+  "NUVB",
+  "AMSF",
+  "MLKN",
+  "CVBF"
  ],
  "failed": []
 }
