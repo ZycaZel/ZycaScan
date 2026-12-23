@@ -231,11 +231,11 @@
    }
   }
  },
- "updated": "2026-12-23T03:20:01Z",
+ "updated": "2026-12-23T23:14:59Z",
  "first": "2026-10-20",
  "last": "2026-11-23",
  "scans": 25,
- "pending": 18,
+ "pending": 19,
  "method": "Buy at the next session's open after the scan; close 10 and 20 sessions later; compared with SPY over the same days. Before costs.",
  "setups": {
   "reclaim_ma20": {
