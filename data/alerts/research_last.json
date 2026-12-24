@@ -1,6 +1,6 @@
 {
- "date": "2026-12-23",
- "price_date": "2026-12-23",
+ "date": "2026-12-24",
+ "price_date": "2026-12-24",
  "fresh": {
   "AAOI": "current",
   "AAON": "current",
@@ -152,7 +152,8 @@
   "KODK": "current",
   "NU": "current",
   "PCG": "current",
-  "OSS": "current"
+  "OSS": "current",
+  "ETN": "current"
  },
  "reminded": [
   "DGXX|$200M project financing closes on fair terms|2026-12",
