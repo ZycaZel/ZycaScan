@@ -1,6 +1,6 @@
 {
- "date": "2026-12-24",
- "price_date": "2026-12-24",
+ "date": "2026-12-25",
+ "price_date": "2026-12-25",
  "fresh": {
   "AAOI": "current",
   "AAON": "current",
@@ -157,6 +157,8 @@
  },
  "reminded": [
   "DGXX|$200M project financing closes on fair terms|2026-12",
+  "DGXX|Cerebras Phase 1 (15 MW) ready for service|2027-Q1",
+  "IAM|Second drug (IAM217) enters the clinic|2027-Q1",
   "NAUT|AKT1 cancer assay enters Early Access|2026-12"
  ],
  "changed": {
@@ -234,9 +236,6 @@
   ],
   "HOOD": [
    "grow"
-  ],
-  "IAM": [
-   "reas"
   ],
   "IBRX": [
    "grow"
