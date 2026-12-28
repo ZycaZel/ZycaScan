@@ -699,8 +699,30 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-28-BRK.B-20d",
+   "s": "BRK.B",
+   "type": "20d",
+   "n": "Berkshire Hathaway Inc. New",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "1:40 PM",
+   "bar_end": "13:45",
+   "at": "2026-12-28T13:40",
+   "at_utc": "2026-12-28T18:45:00Z",
+   "close": 590.84,
+   "level": 588.5,
+   "over": 0.4,
+   "vol": 24.3,
+   "last": 590.47,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-28T18:41:21Z",
+ "checked_at": "2026-12-28T19:01:08Z",
  "failed": []
 }
