@@ -1,5 +1,5 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-28",
  "price_date": "2026-12-25",
  "fresh": {
   "AAOI": "current",
@@ -153,7 +153,9 @@
   "NU": "current",
   "PCG": "current",
   "OSS": "current",
-  "ETN": "current"
+  "ETN": "current",
+  "OSPN": "current",
+  "TWLO": "current"
  },
  "reminded": [
   "DGXX|$200M project financing closes on fair terms|2026-12",
@@ -162,11 +164,12 @@
   "NAUT|AKT1 cancer assay enters Early Access|2026-12"
  ],
  "changed": {
-  "AAPL": [
+  "AAON": [
    "reas"
   ],
   "AEHR": [
-   "grow"
+   "grow",
+   "reas"
   ],
   "AMKR": [
    "grow"
@@ -185,6 +188,9 @@
   ],
   "ASTS": [
    "grow"
+  ],
+  "AVAV": [
+   "reas"
   ],
   "AVGO": [
    "grow"
@@ -273,9 +279,6 @@
   "META": [
    "grow"
   ],
-  "MNTS": [
-   "reas"
-  ],
   "MP": [
    "grow"
   ],
@@ -294,8 +297,14 @@
   "NBIS": [
    "grow"
   ],
+  "NOK": [
+   "reas"
+  ],
   "NOW": [
    "grow"
+  ],
+  "NUAI": [
+   "reas"
   ],
   "ONDS": [
    "grow"
@@ -312,9 +321,6 @@
   "PLTR": [
    "grow"
   ],
-  "POWI": [
-   "reas"
-  ],
   "RBRK": [
    "grow"
   ],
@@ -325,7 +331,8 @@
    "grow"
   ],
   "STX": [
-   "grow"
+   "grow",
+   "reas"
   ],
   "UUUU": [
    "grow"
@@ -361,6 +368,12 @@
    "fina"
   ],
   "NU": [
+   "grow"
+  ],
+  "OSPN": [
+   "grow"
+  ],
+  "TWLO": [
    "grow"
   ]
  }
