@@ -654,8 +654,31 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-28-META-orb",
+   "s": "META",
+   "type": "orb",
+   "n": "Meta Platforms, Inc.",
+   "set": [
+    "breakout_20d",
+    "bull_flag"
+   ],
+   "why": "2+ setups",
+   "bar": "1:30 PM",
+   "bar_end": "13:35",
+   "at": "2026-12-28T13:30",
+   "at_utc": "2026-12-28T18:35:00Z",
+   "close": 732.48,
+   "level": 728.92,
+   "over": 0.49,
+   "vol": 1.86,
+   "last": 732.48,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-28T18:01:12Z",
+ "checked_at": "2026-12-28T18:36:09Z",
  "failed": []
 }
