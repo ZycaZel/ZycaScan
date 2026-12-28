@@ -763,8 +763,28 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-28-DGXX-orb",
+   "s": "DGXX",
+   "type": "orb",
+   "n": "Digi Power X Inc. - Common",
+   "set": [],
+   "why": "your list",
+   "bar": "2:40 PM",
+   "bar_end": "14:45",
+   "at": "2026-12-28T14:40",
+   "at_utc": "2026-12-28T19:45:00Z",
+   "close": 2.18,
+   "level": 2.18,
+   "over": 0.23,
+   "vol": 1.58,
+   "last": 2.18,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-28T19:41:13Z",
+ "checked_at": "2026-12-28T19:46:08Z",
  "failed": []
 }
