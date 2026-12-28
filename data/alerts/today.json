@@ -481,8 +481,28 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-28-VELO-orb",
+   "s": "VELO",
+   "type": "orb",
+   "n": "Velo3D, Inc.",
+   "set": [],
+   "why": "your list",
+   "bar": "11:45 AM",
+   "bar_end": "11:50",
+   "at": "2026-12-28T11:45",
+   "at_utc": "2026-12-28T16:50:00Z",
+   "close": 2.7,
+   "level": 2.7,
+   "over": 0.19,
+   "vol": 1.99,
+   "last": 2.7,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-28T16:46:10Z",
+ "checked_at": "2026-12-28T16:51:09Z",
  "failed": []
 }
