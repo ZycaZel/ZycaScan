@@ -588,8 +588,30 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-28-FR-20d",
+   "s": "FR",
+   "type": "20d",
+   "n": "First Industrial Realty Trust, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "12:35 PM",
+   "bar_end": "12:40",
+   "at": "2026-12-28T12:35",
+   "at_utc": "2026-12-28T17:40:00Z",
+   "close": 57.78,
+   "level": 57.66,
+   "over": 0.2,
+   "vol": 1.86,
+   "last": 57.78,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-28T17:21:08Z",
+ "checked_at": "2026-12-28T17:41:09Z",
  "failed": []
 }
