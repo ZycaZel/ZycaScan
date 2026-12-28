@@ -677,8 +677,30 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-28-DT-20d",
+   "s": "DT",
+   "type": "20d",
+   "n": "Dynatrace, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "1:35 PM",
+   "bar_end": "13:40",
+   "at": "2026-12-28T13:35",
+   "at_utc": "2026-12-28T18:40:00Z",
+   "close": 53.34,
+   "level": 53.2,
+   "over": 0.26,
+   "vol": 2.64,
+   "last": 53.34,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-28T18:36:09Z",
+ "checked_at": "2026-12-28T18:41:21Z",
  "failed": []
 }
