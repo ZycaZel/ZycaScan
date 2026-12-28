@@ -524,8 +524,50 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-28-NAUT-orb",
+   "s": "NAUT",
+   "type": "orb",
+   "n": "Nautilus Biotechnology, Inc.",
+   "set": [],
+   "why": "your list",
+   "bar": "12:05 PM",
+   "bar_end": "12:10",
+   "at": "2026-12-28T12:05",
+   "at_utc": "2026-12-28T17:10:00Z",
+   "close": 2.51,
+   "level": 2.49,
+   "over": 0.81,
+   "vol": 1.65,
+   "last": 2.51,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-28-ENB-20d",
+   "s": "ENB",
+   "type": "20d",
+   "n": "Enbridge Inc",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "12:05 PM",
+   "bar_end": "12:10",
+   "at": "2026-12-28T12:05",
+   "at_utc": "2026-12-28T17:10:00Z",
+   "close": 49.58,
+   "level": 49.49,
+   "over": 0.17,
+   "vol": 1.59,
+   "last": 49.58,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-28T17:06:09Z",
+ "checked_at": "2026-12-28T17:11:09Z",
  "failed": []
 }
