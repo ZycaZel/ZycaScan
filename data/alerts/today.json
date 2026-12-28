@@ -610,8 +610,30 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-28-FOXA-20d",
+   "s": "FOXA",
+   "type": "20d",
+   "n": "Fox Corporation",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "12:45 PM",
+   "bar_end": "12:50",
+   "at": "2026-12-28T12:45",
+   "at_utc": "2026-12-28T17:50:00Z",
+   "close": 74.33,
+   "level": 74.21,
+   "over": 0.17,
+   "vol": 1.81,
+   "last": 74.33,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-28T17:41:09Z",
+ "checked_at": "2026-12-28T17:51:07Z",
  "failed": []
 }
