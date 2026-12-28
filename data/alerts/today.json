@@ -632,8 +632,30 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-28-KODK-20d",
+   "s": "KODK",
+   "type": "20d",
+   "n": "Eastman Kodak Company Common New",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "your list",
+   "bar": "12:55 PM",
+   "bar_end": "13:00",
+   "at": "2026-12-28T12:55",
+   "at_utc": "2026-12-28T18:00:00Z",
+   "close": 11.33,
+   "level": 11.31,
+   "over": 0.18,
+   "vol": 2.97,
+   "last": 11.33,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-28T17:51:07Z",
+ "checked_at": "2026-12-28T18:01:12Z",
  "failed": []
 }
