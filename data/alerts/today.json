@@ -501,8 +501,31 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-28-FIG-orb",
+   "s": "FIG",
+   "type": "orb",
+   "n": "Figma, Inc.",
+   "set": [
+    "oversold",
+    "oversold_bounce"
+   ],
+   "why": "2+ setups",
+   "bar": "12:00 PM",
+   "bar_end": "12:05",
+   "at": "2026-12-28T12:00",
+   "at_utc": "2026-12-28T17:05:00Z",
+   "close": 13.99,
+   "level": 13.92,
+   "over": 0.54,
+   "vol": 1.98,
+   "last": 13.99,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-28T16:51:09Z",
+ "checked_at": "2026-12-28T17:06:09Z",
  "failed": []
 }
