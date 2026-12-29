@@ -199,8 +199,97 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-29-RUN-20d",
+   "s": "RUN",
+   "type": "20d",
+   "n": "Sunrun Inc.",
+   "set": [
+    "breakout_20d",
+    "bull_flag"
+   ],
+   "why": "2+ setups",
+   "bar": "9:40 AM",
+   "bar_end": "09:45",
+   "at": "2026-12-29T09:40",
+   "at_utc": "2026-12-29T14:45:00Z",
+   "close": 8.52,
+   "level": 8.36,
+   "over": 1.85,
+   "vol": 2.55,
+   "last": 8.52,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-29-FRO-20d",
+   "s": "FRO",
+   "type": "20d",
+   "n": "Frontline Plc",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "9:40 AM",
+   "bar_end": "09:45",
+   "at": "2026-12-29T09:40",
+   "at_utc": "2026-12-29T14:45:00Z",
+   "close": 53.06,
+   "level": 52.32,
+   "over": 1.41,
+   "vol": 2.05,
+   "last": 53.06,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-29-ALOY-20d",
+   "s": "ALOY",
+   "type": "20d",
+   "n": "REalloys Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "9:40 AM",
+   "bar_end": "09:45",
+   "at": "2026-12-29T09:40",
+   "at_utc": "2026-12-29T14:45:00Z",
+   "close": 5.81,
+   "level": 5.26,
+   "over": 10.38,
+   "vol": 2.03,
+   "last": 5.81,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-29-TLS-20d",
+   "s": "TLS",
+   "type": "20d",
+   "n": "Telos Corporation",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "9:40 AM",
+   "bar_end": "09:45",
+   "at": "2026-12-29T09:40",
+   "at_utc": "2026-12-29T14:45:00Z",
+   "close": 12.24,
+   "level": 12.19,
+   "over": 0.41,
+   "vol": 2.46,
+   "last": 12.24,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-29T14:41:08Z",
+ "checked_at": "2026-12-29T14:46:09Z",
  "failed": []
 }
