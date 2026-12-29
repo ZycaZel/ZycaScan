@@ -694,8 +694,30 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-29-PLAY-20d",
+   "s": "PLAY",
+   "type": "20d",
+   "n": "Dave & Buster's Entertainment, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "10:30 AM",
+   "bar_end": "10:35",
+   "at": "2026-12-29T10:30",
+   "at_utc": "2026-12-29T15:35:00Z",
+   "close": 10.25,
+   "level": 10.15,
+   "over": 0.99,
+   "vol": 1.86,
+   "last": 10.25,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-29T15:31:08Z",
+ "checked_at": "2026-12-29T15:36:08Z",
  "failed": []
 }
