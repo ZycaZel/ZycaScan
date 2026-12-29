@@ -783,8 +783,30 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-29-ATEN-orb",
+   "s": "ATEN",
+   "type": "orb",
+   "n": "A10 Networks, Inc.",
+   "set": [
+    "bull_flag"
+   ],
+   "why": "your list",
+   "bar": "10:45 AM",
+   "bar_end": "10:50",
+   "at": "2026-12-29T10:45",
+   "at_utc": "2026-12-29T15:50:00Z",
+   "close": 47.28,
+   "level": 46.99,
+   "over": 0.61,
+   "vol": 2.02,
+   "last": 47.28,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-29T15:46:08Z",
+ "checked_at": "2026-12-29T15:51:08Z",
  "failed": []
 }
