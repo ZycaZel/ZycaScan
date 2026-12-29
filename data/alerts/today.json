@@ -847,8 +847,28 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-29-FFIV-orb",
+   "s": "FFIV",
+   "type": "orb",
+   "n": "F5, Inc.",
+   "set": [],
+   "why": "your list",
+   "bar": "11:40 AM",
+   "bar_end": "11:45",
+   "at": "2026-12-29T11:40",
+   "at_utc": "2026-12-29T16:45:00Z",
+   "close": 457.48,
+   "level": 455.68,
+   "over": 0.4,
+   "vol": 2.36,
+   "last": 457.48,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-29T16:11:11Z",
+ "checked_at": "2026-12-29T16:46:09Z",
  "failed": []
 }
