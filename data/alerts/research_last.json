@@ -1,6 +1,6 @@
 {
- "date": "2026-12-28",
- "price_date": "2026-12-25",
+ "date": "2026-12-29",
+ "price_date": "2026-12-29",
  "fresh": {
   "AAOI": "current",
   "AAON": "current",
@@ -164,9 +164,6 @@
   "NAUT|AKT1 cancer assay enters Early Access|2026-12"
  ],
  "changed": {
-  "AAON": [
-   "reas"
-  ],
   "AEHR": [
    "grow",
    "reas"
@@ -188,9 +185,6 @@
   ],
   "ASTS": [
    "grow"
-  ],
-  "AVAV": [
-   "reas"
   ],
   "AVGO": [
    "grow"
@@ -334,6 +328,9 @@
    "grow",
    "reas"
   ],
+  "USAR": [
+   "reas"
+  ],
   "UUUU": [
    "grow"
   ],
@@ -345,6 +342,9 @@
   ],
   "VICR": [
    "grow"
+  ],
+  "VPG": [
+   "reas"
   ],
   "WMT": [
    "grow"
