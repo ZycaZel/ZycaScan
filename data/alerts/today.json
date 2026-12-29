@@ -716,8 +716,75 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-29-UTI-orb",
+   "s": "UTI",
+   "type": "orb",
+   "n": "Universal Technical Institute Inc",
+   "set": [
+    "breakout_20d",
+    "bull_flag"
+   ],
+   "why": "2+ setups",
+   "bar": "10:40 AM",
+   "bar_end": "10:45",
+   "at": "2026-12-29T10:40",
+   "at_utc": "2026-12-29T15:45:00Z",
+   "close": 28.88,
+   "level": 28.85,
+   "over": 0.1,
+   "vol": 12.46,
+   "last": 28.88,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-29-CSCO-20d",
+   "s": "CSCO",
+   "type": "20d",
+   "n": "Cisco Systems, Inc.",
+   "set": [
+    "bull_flag"
+   ],
+   "why": "bull flag",
+   "bar": "10:40 AM",
+   "bar_end": "10:45",
+   "at": "2026-12-29T10:40",
+   "at_utc": "2026-12-29T15:45:00Z",
+   "close": 134.44,
+   "level": 133.97,
+   "over": 0.35,
+   "vol": 1.54,
+   "last": 134.44,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-29-NTSK-20d",
+   "s": "NTSK",
+   "type": "20d",
+   "n": "Netskope, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "10:40 AM",
+   "bar_end": "10:45",
+   "at": "2026-12-29T10:40",
+   "at_utc": "2026-12-29T15:45:00Z",
+   "close": 41.17,
+   "level": 40.75,
+   "over": 1.04,
+   "vol": 3.22,
+   "last": 41.17,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-29T15:36:08Z",
+ "checked_at": "2026-12-29T15:46:08Z",
  "failed": []
 }
