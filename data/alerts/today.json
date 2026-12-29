@@ -89,8 +89,118 @@
    "gap": true,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-29-CRWV-20d",
+   "s": "CRWV",
+   "type": "20d",
+   "n": "CoreWeave, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "9:35 AM",
+   "bar_end": "09:40",
+   "at": "2026-12-29T09:35",
+   "at_utc": "2026-12-29T14:40:00Z",
+   "close": 59.24,
+   "level": 58.08,
+   "over": 2.0,
+   "vol": 1.91,
+   "last": 59.24,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-29-RBRK-20d",
+   "s": "RBRK",
+   "type": "20d",
+   "n": "Rubrik, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "9:35 AM",
+   "bar_end": "09:40",
+   "at": "2026-12-29T09:35",
+   "at_utc": "2026-12-29T14:40:00Z",
+   "close": 145.21,
+   "level": 144.15,
+   "over": 0.74,
+   "vol": 1.71,
+   "last": 145.21,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-29-S-20d",
+   "s": "S",
+   "type": "20d",
+   "n": "SentinelOne, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "9:35 AM",
+   "bar_end": "09:40",
+   "at": "2026-12-29T09:35",
+   "at_utc": "2026-12-29T14:40:00Z",
+   "close": 35.19,
+   "level": 35.06,
+   "over": 0.37,
+   "vol": 2.63,
+   "last": 35.19,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-29-DHT-20d",
+   "s": "DHT",
+   "type": "20d",
+   "n": "DHT Holdings, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "9:35 AM",
+   "bar_end": "09:40",
+   "at": "2026-12-29T09:35",
+   "at_utc": "2026-12-29T14:40:00Z",
+   "close": 24.8,
+   "level": 24.44,
+   "over": 1.47,
+   "vol": 2.24,
+   "last": 24.8,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-29-NAT-20d",
+   "s": "NAT",
+   "type": "20d",
+   "n": "Nordic American Tankers Limited",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "9:35 AM",
+   "bar_end": "09:40",
+   "at": "2026-12-29T09:35",
+   "at_utc": "2026-12-29T14:40:00Z",
+   "close": 7.93,
+   "level": 7.82,
+   "over": 1.41,
+   "vol": 1.77,
+   "last": 7.93,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-29T14:36:08Z",
+ "checked_at": "2026-12-29T14:41:08Z",
  "failed": []
 }
