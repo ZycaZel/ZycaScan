@@ -672,8 +672,30 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-29-TENB-20d",
+   "s": "TENB",
+   "type": "20d",
+   "n": "Tenable Holdings, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "10:25 AM",
+   "bar_end": "10:30",
+   "at": "2026-12-29T10:25",
+   "at_utc": "2026-12-29T15:30:00Z",
+   "close": 58.87,
+   "level": 58.72,
+   "over": 0.26,
+   "vol": 3.22,
+   "last": 58.87,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-29T15:26:07Z",
+ "checked_at": "2026-12-29T15:31:08Z",
  "failed": []
 }
