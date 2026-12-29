@@ -889,8 +889,52 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-29-EPD-20d",
+   "s": "EPD",
+   "type": "20d",
+   "n": "Enterprise Products Partners L.P.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "2:20 PM",
+   "bar_end": "14:25",
+   "at": "2026-12-29T14:20",
+   "at_utc": "2026-12-29T19:25:00Z",
+   "close": 38.49,
+   "level": 38.39,
+   "over": 0.26,
+   "vol": 1.69,
+   "last": 38.49,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-29-CZR-20d",
+   "s": "CZR",
+   "type": "20d",
+   "n": "Caesars Entertainment, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "2:20 PM",
+   "bar_end": "14:25",
+   "at": "2026-12-29T14:20",
+   "at_utc": "2026-12-29T19:25:00Z",
+   "close": 29.85,
+   "level": 29.82,
+   "over": 0.1,
+   "vol": 2.26,
+   "last": 29.85,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-29T17:36:07Z",
+ "checked_at": "2026-12-29T19:26:08Z",
  "failed": []
 }
