@@ -523,8 +523,94 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-29-QMCO-20d",
+   "s": "QMCO",
+   "type": "20d",
+   "n": "Quantum Corporation",
+   "set": [],
+   "why": "your list",
+   "bar": "10:00 AM",
+   "bar_end": "10:05",
+   "at": "2026-12-29T10:00",
+   "at_utc": "2026-12-29T15:05:00Z",
+   "close": 21.99,
+   "level": 21.8,
+   "over": 0.85,
+   "vol": 2.27,
+   "last": 21.99,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-29-TRMD-20d",
+   "s": "TRMD",
+   "type": "20d",
+   "n": "TORM plc",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "10:00 AM",
+   "bar_end": "10:05",
+   "at": "2026-12-29T10:00",
+   "at_utc": "2026-12-29T15:05:00Z",
+   "close": 40.22,
+   "level": 39.53,
+   "over": 1.75,
+   "vol": 2.24,
+   "last": 40.22,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-29-ANGX-20d",
+   "s": "ANGX",
+   "type": "20d",
+   "n": "Angel Studios, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "10:00 AM",
+   "bar_end": "10:05",
+   "at": "2026-12-29T10:00",
+   "at_utc": "2026-12-29T15:05:00Z",
+   "close": 5.55,
+   "level": 5.54,
+   "over": 0.27,
+   "vol": 2.68,
+   "last": 5.55,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-29-NEXT-20d",
+   "s": "NEXT",
+   "type": "20d",
+   "n": "NextDecade Corporation",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "10:00 AM",
+   "bar_end": "10:05",
+   "at": "2026-12-29T10:00",
+   "at_utc": "2026-12-29T15:05:00Z",
+   "close": 6.97,
+   "level": 6.87,
+   "over": 1.46,
+   "vol": 1.56,
+   "last": 6.97,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-29T15:01:10Z",
+ "checked_at": "2026-12-29T15:06:09Z",
  "failed": []
 }
