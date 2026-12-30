@@ -511,8 +511,30 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-30-TSN-20d",
+   "s": "TSN",
+   "type": "20d",
+   "n": "Tyson Foods, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "9:40 AM",
+   "bar_end": "09:45",
+   "at": "2026-12-30T09:40",
+   "at_utc": "2026-12-30T14:45:00Z",
+   "close": 65.1,
+   "level": 64.98,
+   "over": 0.18,
+   "vol": 2.24,
+   "last": 65.1,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-30T14:41:09Z",
+ "checked_at": "2026-12-30T14:46:06Z",
  "failed": []
 }
