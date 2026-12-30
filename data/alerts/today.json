@@ -400,8 +400,119 @@
    "gap": true,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-30-PLTR-20d",
+   "s": "PLTR",
+   "type": "20d",
+   "n": "Palantir Technologies Inc.",
+   "set": [
+    "breakout_20d",
+    "bull_flag"
+   ],
+   "why": "2+ setups",
+   "bar": "9:35 AM",
+   "bar_end": "09:40",
+   "at": "2026-12-30T09:35",
+   "at_utc": "2026-12-30T14:40:00Z",
+   "close": 211.53,
+   "level": 210.97,
+   "over": 0.27,
+   "vol": 3.69,
+   "last": 211.53,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-30-BRK.B-20d",
+   "s": "BRK.B",
+   "type": "20d",
+   "n": "Berkshire Hathaway Inc. New",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "9:35 AM",
+   "bar_end": "09:40",
+   "at": "2026-12-30T09:35",
+   "at_utc": "2026-12-30T14:40:00Z",
+   "close": 592.74,
+   "level": 591.53,
+   "over": 0.21,
+   "vol": 2.35,
+   "last": 592.74,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-30-CME-20d",
+   "s": "CME",
+   "type": "20d",
+   "n": "CME Group Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "9:35 AM",
+   "bar_end": "09:40",
+   "at": "2026-12-30T09:35",
+   "at_utc": "2026-12-30T14:40:00Z",
+   "close": 325.01,
+   "level": 324.54,
+   "over": 0.14,
+   "vol": 1.74,
+   "last": 325.01,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-30-DT-20d",
+   "s": "DT",
+   "type": "20d",
+   "n": "Dynatrace, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "9:35 AM",
+   "bar_end": "09:40",
+   "at": "2026-12-30T09:35",
+   "at_utc": "2026-12-30T14:40:00Z",
+   "close": 54.64,
+   "level": 53.66,
+   "over": 1.83,
+   "vol": 1.95,
+   "last": 54.64,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-30-DHT-20d",
+   "s": "DHT",
+   "type": "20d",
+   "n": "DHT Holdings, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "9:35 AM",
+   "bar_end": "09:40",
+   "at": "2026-12-30T09:35",
+   "at_utc": "2026-12-30T14:40:00Z",
+   "close": 25.75,
+   "level": 25.51,
+   "over": 0.94,
+   "vol": 1.87,
+   "last": 25.75,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-30T14:36:09Z",
+ "checked_at": "2026-12-30T14:41:09Z",
  "failed": []
 }
