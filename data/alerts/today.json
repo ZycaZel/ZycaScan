@@ -665,8 +665,73 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-30-ADTN-orb",
+   "s": "ADTN",
+   "type": "orb",
+   "n": "ADTRAN Holdings, Inc.",
+   "set": [],
+   "why": "your list",
+   "bar": "9:50 AM",
+   "bar_end": "09:55",
+   "at": "2026-12-30T09:50",
+   "at_utc": "2026-12-30T14:55:00Z",
+   "close": 7.05,
+   "level": 7.02,
+   "over": 0.5,
+   "vol": 1.75,
+   "last": 7.05,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-30-CRM-orb",
+   "s": "CRM",
+   "type": "orb",
+   "n": "Salesforce, Inc.",
+   "set": [
+    "oversold",
+    "oversold_bounce"
+   ],
+   "why": "2+ setups",
+   "bar": "9:50 AM",
+   "bar_end": "09:55",
+   "at": "2026-12-30T09:50",
+   "at_utc": "2026-12-30T14:55:00Z",
+   "close": 158.49,
+   "level": 157.84,
+   "over": 0.41,
+   "vol": 2.08,
+   "last": 158.49,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-30-FRO-20d",
+   "s": "FRO",
+   "type": "20d",
+   "n": "Frontline Plc",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "9:50 AM",
+   "bar_end": "09:55",
+   "at": "2026-12-30T09:50",
+   "at_utc": "2026-12-30T14:55:00Z",
+   "close": 54.75,
+   "level": 54.46,
+   "over": 0.53,
+   "vol": 2.07,
+   "last": 54.75,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-30T14:51:14Z",
+ "checked_at": "2026-12-30T14:56:08Z",
  "failed": []
 }
