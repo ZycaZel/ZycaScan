@@ -987,8 +987,54 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-30-EXTR-orb",
+   "s": "EXTR",
+   "type": "orb",
+   "n": "Extreme Networks, Inc.",
+   "set": [
+    "breakout_20d",
+    "bull_flag"
+   ],
+   "why": "2+ setups",
+   "bar": "11:50 AM",
+   "bar_end": "11:55",
+   "at": "2026-12-30T11:50",
+   "at_utc": "2026-12-30T16:55:00Z",
+   "close": 35.8,
+   "level": 35.66,
+   "over": 0.39,
+   "vol": 3.29,
+   "last": 35.8,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-30-GRPN-orb",
+   "s": "GRPN",
+   "type": "orb",
+   "n": "Groupon, Inc.",
+   "set": [
+    "breakout_20d",
+    "bull_flag"
+   ],
+   "why": "2+ setups",
+   "bar": "11:50 AM",
+   "bar_end": "11:55",
+   "at": "2026-12-30T11:50",
+   "at_utc": "2026-12-30T16:55:00Z",
+   "close": 14.23,
+   "level": 14.01,
+   "over": 1.61,
+   "vol": 1.91,
+   "last": 14.23,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-30T16:31:08Z",
+ "checked_at": "2026-12-30T16:56:07Z",
  "failed": []
 }
