@@ -730,8 +730,94 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-30-CRDO-orb",
+   "s": "CRDO",
+   "type": "orb",
+   "n": "Credo Technology Group Holding Ltd",
+   "set": [],
+   "why": "your list",
+   "bar": "9:55 AM",
+   "bar_end": "10:00",
+   "at": "2026-12-30T09:55",
+   "at_utc": "2026-12-30T15:00:00Z",
+   "close": 92.15,
+   "level": 91.61,
+   "over": 0.59,
+   "vol": 1.51,
+   "last": 92.15,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-30-LSCC-orb",
+   "s": "LSCC",
+   "type": "orb",
+   "n": "Lattice Semiconductor Corporation",
+   "set": [
+    "bull_flag"
+   ],
+   "why": "your list",
+   "bar": "9:55 AM",
+   "bar_end": "10:00",
+   "at": "2026-12-30T09:55",
+   "at_utc": "2026-12-30T15:00:00Z",
+   "close": 186.35,
+   "level": 185.98,
+   "over": 0.2,
+   "vol": 2.0,
+   "last": 186.35,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-30-P-orb",
+   "s": "P",
+   "type": "orb",
+   "n": "Everpure, Inc.",
+   "set": [
+    "bull_flag"
+   ],
+   "why": "your list",
+   "bar": "9:55 AM",
+   "bar_end": "10:00",
+   "at": "2026-12-30T09:55",
+   "at_utc": "2026-12-30T15:00:00Z",
+   "close": 138.65,
+   "level": 138.37,
+   "over": 0.21,
+   "vol": 2.51,
+   "last": 138.65,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-30-ROL-20d",
+   "s": "ROL",
+   "type": "20d",
+   "n": "Rollins, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "9:55 AM",
+   "bar_end": "10:00",
+   "at": "2026-12-30T09:55",
+   "at_utc": "2026-12-30T15:00:00Z",
+   "close": 39.18,
+   "level": 39.08,
+   "over": 0.26,
+   "vol": 3.8,
+   "last": 39.18,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-30T14:56:08Z",
+ "checked_at": "2026-12-30T15:01:08Z",
  "failed": []
 }
