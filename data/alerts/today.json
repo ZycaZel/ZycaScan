@@ -816,8 +816,51 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-30-FFIV-orb",
+   "s": "FFIV",
+   "type": "orb",
+   "n": "F5, Inc.",
+   "set": [],
+   "why": "your list",
+   "bar": "10:10 AM",
+   "bar_end": "10:15",
+   "at": "2026-12-30T10:10",
+   "at_utc": "2026-12-30T15:15:00Z",
+   "close": 476.04,
+   "level": 474.75,
+   "over": 0.27,
+   "vol": 2.03,
+   "last": 476.04,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-30-CSCO-orb",
+   "s": "CSCO",
+   "type": "orb",
+   "n": "Cisco Systems, Inc.",
+   "set": [
+    "breakout_20d",
+    "bull_flag"
+   ],
+   "why": "2+ setups",
+   "bar": "10:10 AM",
+   "bar_end": "10:15",
+   "at": "2026-12-30T10:10",
+   "at_utc": "2026-12-30T15:15:00Z",
+   "close": 138.5,
+   "level": 138.3,
+   "over": 0.14,
+   "vol": 1.93,
+   "last": 138.5,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-30T15:01:08Z",
+ "checked_at": "2026-12-30T15:16:09Z",
  "failed": []
 }
