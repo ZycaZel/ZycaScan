@@ -859,8 +859,28 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-30-FFIV-20d",
+   "s": "FFIV",
+   "type": "20d",
+   "n": "F5, Inc.",
+   "set": [],
+   "why": "your list",
+   "bar": "10:20 AM",
+   "bar_end": "10:25",
+   "at": "2026-12-30T10:20",
+   "at_utc": "2026-12-30T15:25:00Z",
+   "close": 479.48,
+   "level": 478.25,
+   "over": 0.26,
+   "vol": 2.97,
+   "last": 479.48,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-30T15:16:09Z",
+ "checked_at": "2026-12-30T15:26:22Z",
  "failed": []
 }
