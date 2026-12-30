@@ -945,8 +945,30 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-30-IOT-20d",
+   "s": "IOT",
+   "type": "20d",
+   "n": "Samsara Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "10:50 AM",
+   "bar_end": "10:55",
+   "at": "2026-12-30T10:50",
+   "at_utc": "2026-12-30T15:55:00Z",
+   "close": 44.76,
+   "level": 44.6,
+   "over": 0.36,
+   "vol": 2.01,
+   "last": 44.76,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-30T15:41:11Z",
+ "checked_at": "2026-12-30T15:56:08Z",
  "failed": []
 }
