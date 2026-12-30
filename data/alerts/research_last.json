@@ -1,6 +1,6 @@
 {
- "date": "2026-12-29",
- "price_date": "2026-12-29",
+ "date": "2026-12-30",
+ "price_date": "2026-12-30",
  "fresh": {
   "AAOI": "current",
   "AAON": "current",
@@ -161,15 +161,22 @@
   "DGXX|$200M project financing closes on fair terms|2026-12",
   "DGXX|Cerebras Phase 1 (15 MW) ready for service|2027-Q1",
   "IAM|Second drug (IAM217) enters the clinic|2027-Q1",
-  "NAUT|AKT1 cancer assay enters Early Access|2026-12"
+  "NAUT|AKT1 cancer assay enters Early Access|2026-12",
+  "PENG|Details from the original research (78% AI sales, 141% growth, Tier-1 bank)|2027-01-06",
+  "PENG|Q1 fiscal 2027 results confirm the trend|2027-01-06"
  ],
  "changed": {
-  "AEHR": [
-   "grow",
+  "AAOI": [
    "reas"
+  ],
+  "AEHR": [
+   "grow"
   ],
   "AMKR": [
    "grow"
+  ],
+  "AMPG": [
+   "reas"
   ],
   "AMPX": [
    "grow"
@@ -314,6 +321,9 @@
   ],
   "PLTR": [
    "grow"
+  ],
+  "QMCO": [
+   "reas"
   ],
   "RBRK": [
    "grow"
