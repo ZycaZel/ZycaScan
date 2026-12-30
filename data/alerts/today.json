@@ -879,8 +879,30 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-30-ANET-20d",
+   "s": "ANET",
+   "type": "20d",
+   "n": "Arista Networks, Inc.",
+   "set": [
+    "bull_flag"
+   ],
+   "why": "bull flag",
+   "bar": "10:25 AM",
+   "bar_end": "10:30",
+   "at": "2026-12-30T10:25",
+   "at_utc": "2026-12-30T15:30:00Z",
+   "close": 238.07,
+   "level": 237.46,
+   "over": 0.26,
+   "vol": 1.9,
+   "last": 238.07,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-30T15:26:22Z",
+ "checked_at": "2026-12-30T15:31:07Z",
  "failed": []
 }
