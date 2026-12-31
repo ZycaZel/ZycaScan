@@ -299,8 +299,30 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-31-NTNX-20d",
+   "s": "NTNX",
+   "type": "20d",
+   "n": "Nutanix, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "1:35 PM",
+   "bar_end": "13:40",
+   "at": "2026-12-31T13:35",
+   "at_utc": "2026-12-31T18:40:00Z",
+   "close": 52.74,
+   "level": 52.68,
+   "over": 0.11,
+   "vol": 2.68,
+   "last": 52.74,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-31T15:31:08Z",
+ "checked_at": "2026-12-31T18:41:05Z",
  "failed": []
 }
