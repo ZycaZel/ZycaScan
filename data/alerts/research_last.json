@@ -1,6 +1,6 @@
 {
- "date": "2026-12-30",
- "price_date": "2026-12-30",
+ "date": "2026-12-31",
+ "price_date": "2026-12-31",
  "fresh": {
   "AAOI": "current",
   "AAON": "current",
@@ -208,9 +208,6 @@
   "BFLY": [
    "grow"
   ],
-  "BLDP": [
-   "grow"
-  ],
   "BLZE": [
    "grow"
   ],
@@ -274,6 +271,9 @@
   "LSCC": [
    "grow"
   ],
+  "LUNR": [
+   "reas"
+  ],
   "MA": [
    "grow"
   ],
@@ -303,9 +303,6 @@
   ],
   "NOW": [
    "grow"
-  ],
-  "NUAI": [
-   "reas"
   ],
   "ONDS": [
    "grow"
@@ -353,9 +350,6 @@
   "VICR": [
    "grow"
   ],
-  "VPG": [
-   "reas"
-  ],
   "WMT": [
    "grow"
   ],
@@ -373,6 +367,9 @@
   ],
   "ANT": [
    "grow"
+  ],
+  "D": [
+   "fina"
   ],
   "ETR": [
    "fina"
