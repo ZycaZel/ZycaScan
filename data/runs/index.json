@@ -1,5 +1,18 @@
 [
  {
+  "as_of": "2026-12-31",
+  "matched": 160,
+  "scanned": 1221,
+  "confluence": 19,
+  "counts": {
+   "breakout_20d": 32,
+   "bull_flag": 41,
+   "reclaim_ma20": 44,
+   "oversold": 49,
+   "oversold_bounce": 13
+  }
+ },
+ {
   "as_of": "2026-12-30",
   "matched": 164,
   "scanned": 1180,
