@@ -84,8 +84,30 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-31-JLHL-20d",
+   "s": "JLHL",
+   "type": "20d",
+   "n": "Julong Holding Limited",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "9:50 AM",
+   "bar_end": "09:55",
+   "at": "2026-12-31T09:50",
+   "at_utc": "2026-12-31T14:55:00Z",
+   "close": 23.2,
+   "level": 21.35,
+   "over": 8.67,
+   "vol": 15.3,
+   "last": 23.2,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-31T14:51:04Z",
+ "checked_at": "2026-12-31T14:56:07Z",
  "failed": []
 }
