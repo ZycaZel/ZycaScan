@@ -277,8 +277,30 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-31-WEN-20d",
+   "s": "WEN",
+   "type": "20d",
+   "n": "Wendy's Company (The)",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "10:25 AM",
+   "bar_end": "10:30",
+   "at": "2026-12-31T10:25",
+   "at_utc": "2026-12-31T15:30:00Z",
+   "close": 9.98,
+   "level": 9.94,
+   "over": 0.35,
+   "vol": 6.56,
+   "last": 9.98,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-31T15:16:08Z",
+ "checked_at": "2026-12-31T15:31:08Z",
  "failed": []
 }
