@@ -106,8 +106,72 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-31-BB-orb",
+   "s": "BB",
+   "type": "orb",
+   "n": "BlackBerry Limited",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "your list",
+   "bar": "9:55 AM",
+   "bar_end": "10:00",
+   "at": "2026-12-31T09:55",
+   "at_utc": "2026-12-31T15:00:00Z",
+   "close": 14.85,
+   "level": 14.83,
+   "over": 0.17,
+   "vol": 1.53,
+   "last": 14.85,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-31-SILC-orb",
+   "s": "SILC",
+   "type": "orb",
+   "n": "Silicom Ltd",
+   "set": [],
+   "why": "your list",
+   "bar": "9:55 AM",
+   "bar_end": "10:00",
+   "at": "2026-12-31T09:55",
+   "at_utc": "2026-12-31T15:00:00Z",
+   "close": 53.91,
+   "level": 53.0,
+   "over": 1.72,
+   "vol": 4.46,
+   "last": 53.91,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-31-HESM-20d",
+   "s": "HESM",
+   "type": "20d",
+   "n": "Hess Midstream LP Class A Representing Limited Partner Interests",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "9:55 AM",
+   "bar_end": "10:00",
+   "at": "2026-12-31T09:55",
+   "at_utc": "2026-12-31T15:00:00Z",
+   "close": 31.58,
+   "level": 31.54,
+   "over": 0.14,
+   "vol": 2.64,
+   "last": 31.58,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-31T14:56:07Z",
+ "checked_at": "2026-12-31T15:01:09Z",
  "failed": []
 }
