@@ -232,8 +232,31 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-31-RBLX-orb",
+   "s": "RBLX",
+   "type": "orb",
+   "n": "Roblox Corporation",
+   "set": [
+    "breakout_20d",
+    "bull_flag"
+   ],
+   "why": "2+ setups",
+   "bar": "10:05 AM",
+   "bar_end": "10:10",
+   "at": "2026-12-31T10:05",
+   "at_utc": "2026-12-31T15:10:00Z",
+   "close": 79.53,
+   "level": 79.0,
+   "over": 0.67,
+   "vol": 1.51,
+   "last": 79.53,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-31T15:06:08Z",
+ "checked_at": "2026-12-31T15:11:08Z",
  "failed": []
 }
