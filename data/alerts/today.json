@@ -255,8 +255,30 @@
    "gap": false,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-31-CVLT-20d",
+   "s": "CVLT",
+   "type": "20d",
+   "n": "Commvault Systems, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "10:10 AM",
+   "bar_end": "10:15",
+   "at": "2026-12-31T10:10",
+   "at_utc": "2026-12-31T15:15:00Z",
+   "close": 202.88,
+   "level": 201.23,
+   "over": 0.82,
+   "vol": 1.89,
+   "last": 202.88,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-31T15:11:08Z",
+ "checked_at": "2026-12-31T15:16:08Z",
  "failed": []
 }
