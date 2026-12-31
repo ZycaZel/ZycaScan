@@ -20,8 +20,52 @@
    "gap": true,
    "late": false,
    "stale": false
+  },
+  {
+   "id": "2026-12-31-BB-20d",
+   "s": "BB",
+   "type": "20d",
+   "n": "BlackBerry Limited",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "your list",
+   "bar": "9:35 AM",
+   "bar_end": "09:40",
+   "at": "2026-12-31T09:35",
+   "at_utc": "2026-12-31T14:40:00Z",
+   "close": 14.78,
+   "level": 14.67,
+   "over": 0.75,
+   "vol": 1.71,
+   "last": 14.78,
+   "gap": false,
+   "late": false,
+   "stale": false
+  },
+  {
+   "id": "2026-12-31-RBRK-20d",
+   "s": "RBRK",
+   "type": "20d",
+   "n": "Rubrik, Inc.",
+   "set": [
+    "breakout_20d"
+   ],
+   "why": "20-day breakout",
+   "bar": "9:35 AM",
+   "bar_end": "09:40",
+   "at": "2026-12-31T09:35",
+   "at_utc": "2026-12-31T14:40:00Z",
+   "close": 167.92,
+   "level": 167.15,
+   "over": 0.46,
+   "vol": 3.24,
+   "last": 167.92,
+   "gap": false,
+   "late": false,
+   "stale": false
   }
  ],
- "checked_at": "2026-12-31T14:36:22Z",
+ "checked_at": "2026-12-31T14:41:06Z",
  "failed": []
 }
