@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "price_date": "2026-12-31",
  "fresh": {
   "AAOI": "current",
@@ -155,7 +155,13 @@
   "OSS": "current",
   "ETN": "current",
   "OSPN": "current",
-  "TWLO": "current"
+  "TWLO": "current",
+  "APO": "current",
+  "CRCL": "current",
+  "GS": "current",
+  "MELI": "current",
+  "SHOP": "current",
+  "TER": "current"
  },
  "reminded": [
   "DGXX|$200M project financing closes on fair terms|2026-12",
@@ -208,6 +214,9 @@
   "BFLY": [
    "grow"
   ],
+  "BLDP": [
+   "grow"
+  ],
   "BLZE": [
    "grow"
   ],
@@ -252,6 +261,9 @@
   ],
   "IREN": [
    "grow"
+  ],
+  "JPM": [
+   "fina"
   ],
   "LAES": [
    "reas"
@@ -335,9 +347,6 @@
    "grow",
    "reas"
   ],
-  "USAR": [
-   "reas"
-  ],
   "UUUU": [
    "grow"
   ],
@@ -366,10 +375,8 @@
    "grow"
   ],
   "ANT": [
-   "grow"
-  ],
-  "D": [
-   "fina"
+   "grow",
+   "reas"
   ],
   "ETR": [
    "fina"
@@ -381,6 +388,19 @@
    "grow"
   ],
   "TWLO": [
+   "grow"
+  ],
+  "APO": [
+   "fina",
+   "grow"
+  ],
+  "GS": [
+   "fina"
+  ],
+  "MELI": [
+   "fina"
+  ],
+  "SHOP": [
    "grow"
   ]
  }
