@@ -1,6 +1,6 @@
 {
  "as_of": "2026-12-31",
- "generated_at": "2026-12-31T21:49:42Z",
+ "generated_at": "2027-01-01T21:49:31Z",
  "lookback": 20,
  "levels": [
   {
@@ -101,9 +101,9 @@
    "set": [],
    "why": "your list",
    "level": 0.81,
-   "level_day": "2026-12-02",
-   "close": 0.01,
-   "dist": 6100.0
+   "level_day": "2026-12-03",
+   "close": 0.02,
+   "dist": 4136.84
   },
   {
    "s": "FFIV",
@@ -667,8 +667,8 @@
    "why": "bull flag",
    "level": 90.22,
    "level_day": "2026-12-21",
-   "close": 85.96,
-   "dist": 4.95
+   "close": 85.97,
+   "dist": 4.94
   },
   {
    "s": "RIVN",
@@ -1013,7 +1013,7 @@
     "breakout_20d"
    ],
    "why": "20-day breakout",
-   "level": 384.52,
+   "level": 384.53,
    "level_day": "2026-12-31",
    "close": 378.55,
    "dist": 1.58
@@ -1037,10 +1037,10 @@
     "breakout_20d"
    ],
    "why": "20-day breakout",
-   "level": 152.14,
+   "level": 153.0,
    "level_day": "2026-12-31",
    "close": 150.23,
-   "dist": 1.27
+   "dist": 1.84
   },
   {
    "s": "CVLT",
@@ -1064,7 +1064,7 @@
    "level": 53.21,
    "level_day": "2026-12-31",
    "close": 53.09,
-   "dist": 0.22
+   "dist": 0.23
   },
   {
    "s": "DFLI",
@@ -1124,7 +1124,7 @@
    "level": 65.92,
    "level_day": "2026-12-31",
    "close": 65.07,
-   "dist": 1.3
+   "dist": 1.31
   },
   {
    "s": "FRO",
@@ -1205,10 +1205,10 @@
     "breakout_20d"
    ],
    "why": "20-day breakout",
-   "level": 34.29,
+   "level": 34.3,
    "level_day": "2026-12-31",
    "close": 34.23,
-   "dist": 0.18
+   "dist": 0.2
   },
   {
    "s": "BWIN",
